@@ -535,6 +535,23 @@ Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
 SileoDepiction: https://apt.002599.xyz/web/codes.aurora.kayoko
 
+Package: com.0xkuj.safarix
+Architecture: iphoneos-arm64e
+Version: 1.9.9.1
+Section: 嗨-工具
+Maintainer: 0xkuj
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.0xkuj.safarix_1.9.9.1_iphoneos-arm64e.deb
+Size: 197420
+MD5sum: 42968771e475977eae7e54591072cac6
+SHA1: 871a9efa4f37c811bb61bd463f32d75659d62b8d
+SHA256: cb7390190660b024a39919c1b015a44eaf965371465e57d64785a85cbececfc3
+SHA512: 4f555674d39ce6ce6952c7ef9c1e742aec36ab3a2cd7c9cbdf4c864f0b68da7d91596fb68e8f5e3ae7e9ca23b35b14b6d946f73b4767935d3be5fc1c4f081cb8
+Description: Safari 浏览器多功能增强插件；源内有汉化包；SafariX后期加了验证，不能改包名。
+Name: SafariX-New(RootHide)
+Author: 0xkuj
+
 Package: com.25mao.leftpan
 Architecture: iphoneos-arm64e
 Version: 2.0-2
@@ -5384,23 +5401,6 @@ Description: 随心所欲地控制文字或翻译。
 Name: Hammer It
 Author: lclrc(SquidForce)
 Icon: https://huayuarc.github.io/icon/HammerIt.png
-
-Package: com.0xkuj.safarix
-Architecture: iphoneos-arm64e
-Version: 1.9.9.1
-Section: 嗨-工具
-Maintainer: 0xkuj
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/浏览器增强.deb
-Size: 252864
-MD5sum: 9332c4dabf45f1d4269f79027864f383
-SHA1: 7ac48c65a80db53072e587b9ac78e82929a18b48
-SHA256: e7fbd71ca194ce66f57900c6a9b0416fc54537d1b1e09a8c085fb7e2feadb2ff
-SHA512: 2f17c502b928857166be26386bde18f036c73d1b5ee1c71253a598599e1039f14136a7892f2089a919fa0ca035823e3173cb4866d137a96986bc69d8be721255
-Description: Safari 浏览器多功能增强插件；源内有汉化包；SafariX后期加了验证，不能改包名。
-Name: SafariX-New(RootHide)
-Author: 0xkuj
 
 Package: com.swing.tiktoknocreatbutton
 Architecture: iphoneos-arm64e
