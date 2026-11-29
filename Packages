@@ -789,6 +789,24 @@ Name: RounderLS
 Author: Azzou
 Icon: https://huayuarc.github.io/icon/RounderLS.png
 
+Package: com.b4db1r3.swipeawaynowplaying
+Architecture: iphoneos-arm64e
+Version: 0.1.1
+Section: Tweaks
+Maintainer: b4db1r3
+Installed-Size: 204
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 16.0)
+Filename: debs/com.b4db1r3.swipeawaynowplaying_0.1.1_iphoneos-arm64e.deb
+Size: 34418
+MD5sum: 2edbd7e471b7d02c2f490b64cd3da309
+SHA1: 4f75b15c3ab003058bd8908f18fce45ba3e59a5c
+SHA256: 48e2cd985c898551401075e5dd4870cf15146bd83fd877c0ba6b297621c89e8b
+SHA512: 5a3174c21064beac542c6c6f3a1947f1853e7c8c410ca91ac1407f86b5876d5e78431144ff0d96dce1985e560266adbfcbc6bc10eb779e1d24c178ec9d1db7df
+Description: 为您的锁定屏幕的“现在播放”卡片带来滑动关闭手势。向左滑动以暂停播放，关闭播放器及其动态岛活动，并将扩展的艺术品淡出回您的壁纸。完全滑动可立即清除，或部分滑动可显示“清除”按钮。旨在在恢复播放时恢复播放器。
+Name: Please Stop The Music
+Author: b4db1r3
+
 Package: com.bazik1337.ios27animsreborn
 Architecture: iphoneos-arm64e
 Version: 1.0.0~beta1+ningzh1
