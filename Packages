@@ -3184,11 +3184,11 @@ Maintainer: shepgoba
 Installed-Size: 512
 Depends: mobilesubstrate
 Filename: debs/com.shepgoba.settingswidgets_1.2.4_iphoneos-arm64e.deb
-Size: 61870
-MD5sum: b61c0321ec9131cffe1d78b3e7cfb908
-SHA1: a0cdb435c9c745190c152d326f3b93043f680c39
-SHA256: 35f0644daab30250e42b0cd8fb0abc3e5709c48491ce16e73bd18211af051cd5
-SHA512: 58b3a33de2fa2ce03fae6b04bf7d69e98dd40aa4063c466396897252f464ed4d84be532b6d86ac6efa75b2915702c868fdb49b1109c9fe1a44184174b1527982
+Size: 46590
+MD5sum: 3491cb383ef14581959adaa891fd605c
+SHA1: 83a7d9eeec4a683a931b30b6814c64b159102dd4
+SHA256: e70965096e916f6f75244a3799b53377748f9f210aaa3088190701a9738af257
+SHA512: 438a6ec2fedd65c526d9de028cd3469c609b3c42b434fb7c1feec05c7a555634f89be971ebae224436c0103a57a31b3af0bbe37068ade876d5d7b73a774a2c31
 Description: 将美观的小部件带到设置的首页！
 Name: SettingsWidgets
 Author: shepgoba
