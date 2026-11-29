@@ -789,6 +789,25 @@ Name: RounderLS
 Author: Azzou
 Icon: https://huayuarc.github.io/icon/RounderLS.png
 
+Package: com.b4db1r3.onenotificationlistffs
+Architecture: iphoneos-arm64e
+Version: 0.0.12
+Section: Tweaks
+Maintainer: b4db1r3
+Installed-Size: 500
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.p2kdev.keepitsimple, com.kingpuffdaddi.notif
+Filename: debs/com.b4db1r3.onenotificationlistffs_0.0.12_iphoneos-arm64e.deb
+Size: 74060
+MD5sum: 8052c84189a0e0342f19634f6a5039f3
+SHA1: eb1467adfec705b7f09c3eb53ec64d9b7521a802
+SHA256: a126e88a1a89aaade3d087029818edaa0509b7adad14bb5d41c33f6d2c989426
+SHA512: 8c2e5f86058893b406b538b0bffc3f6f4c1ec13b4dd38b3575b11fe1f07e9a294448343ff066e3deabac653739ee7ddbdc8bdcf28c442b7fa9663ff1a442ec80
+Description: 重新锁定后，保持锁屏通知可见。
+Name: OneNotificationListFFS
+Author: b4db1r3
+
 Package: com.b4db1r3.swipeawaynowplaying
 Architecture: iphoneos-arm64e
 Version: 0.1.1
