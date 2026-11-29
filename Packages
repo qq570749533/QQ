@@ -3689,6 +3689,22 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/quickactions.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/quickactions/js.json
 Author: Cameron Katri & SINI
 
+Package: com.sini921.quickappskill
+Architecture: iphoneos-arm64e
+Version: 0.0.1-16
+Section: 越狱插件
+Maintainer: SINI
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.sini921.quickappskill_0.0.1-16_iphoneos-arm64e.deb
+Size: 33000
+MD5sum: 82c8b9c05ca6f5cbdf53b0d1fe353708
+SHA1: a4cef8c7f2dd19d716b339af9027ad8b26509b59
+SHA256: ea7bb91a27f358b580f1a93f33a7500363368594a2f3c0b3e03ce2f8463c1fd1
+SHA512: 104f3265f3e35b11c7d01597e3a337eee618b100a558c5a87040d4034710c1fd2798fa506d8f95a749ca71c660269c2b9b1b4364bebca6d64f8b2f8282a6e74a
+Description: 后台界面添加可用内存显示
+Name: QuickAppsKill(roothide)
+Author: SINI
+
 Package: com.sini921.quickpowerbutton
 Architecture: iphoneos-arm64e
 Version: 0.0.1-39
