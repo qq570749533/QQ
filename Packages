@@ -1924,11 +1924,11 @@ Installed-Size: 436
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
 Filename: debs/com.fiore.calculatorhistory_1.3_iphoneos-arm64e.deb
-Size: 56572
-MD5sum: 006aa7a6026dc7bb19e3e7282fee3512
-SHA1: bf28f9084410163fc697d9638edd42dfe492d323
-SHA256: dcc11f1eb800ead8640899e710ffb5c01da6da0cb8e54e206ace44b17f94733a
-SHA512: eed05c6530ce88c8607d3916000b8d3d90b82088c7d977d47e14b1e3dff9560b9c6f5c5caf37bb7d12ea117a72cf260bd2d584a2ba8512c18c801ca560aaba4c
+Size: 54518
+MD5sum: c9205a9acd83117343ab6e84c9255df8
+SHA1: 61b1614194ddc4560e73e93c01e28ad101a5ff50
+SHA256: 675e7bb00f8920f2ea1c36262d8ed94d6c476de4d31fe5e103a59550be9d9068
+SHA512: ecc8e0c4203d85e420bd15afa595fff5d64bbbd474333f1c8d9c7f3a2d92bf2d87ab5be5c6cd83ded0d7945e8e54dd5ed2274e8af8c237d1023e3e15d0513602
 Description: 计算器历史记录！
 Name: 计算器历史记录
 Author: fiore
