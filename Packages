@@ -3593,25 +3593,6 @@ Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
 
-Package: com.sini921.lockscreenhelper
-Architecture: iphoneos-arm64e
-Version: 0.0.1-20
-Section: Tweaks
-Maintainer: SINI
-Installed-Size: 732
-Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
-Filename: debs/com.sini921.lockscreenhelper_0.0.1-20_iphoneos-arm64e.deb
-Size: 33990
-MD5sum: 29126b1af746515d38a1c19a5368dd01
-SHA1: 6a7665acbe75b35e1b2cb2af8c6f4e820c17a00f
-SHA256: 6009e89485dffd74ae6c038e34794a548550f6ec7574b26868f3d15b771ce13a
-SHA512: f20ff1d256d360b2c4d31e99c60dd853faa494d44f27d38d8196d34ed110d0387c1bca8cb3ebbc942d63e9acec9f1b418679507292e5d623177d30063ade24ab
-Description: 锁屏界面相关的简单优化
-Name: LockScreenHelper
-Author: SINI
-Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/js.json
-
 Package: com.sini921.pscamera
 Architecture: iphoneos-arm64e
 Version: 0.0.1-6
@@ -3667,25 +3648,6 @@ SHA256: 46f742259172dde1a085cca44b432a068228cfae333cc0ad4aaad738ef979b80
 SHA512: df70ac34225504768ea8f54c307d9cc6ff6f15907c2f479b66ea77061a0cf9951a740d7a9e21489509697aee713db697d4866ddfd828fa5ef644b9d14296b146
 Description: 后台界面添加可用内存显示
 Name: QuickAppsKill(roothide)
-Author: SINI
-
-Package: com.sini921.quickpowerbutton
-Architecture: iphoneos-arm64e
-Version: 0.0.1-39
-Section: 越狱插件
-Maintainer: SINI
-Installed-Size: 600
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.sini921.quickpowerbutton_0.0.1-39_iphoneos-arm64e.deb
-Size: 97100
-MD5sum: 99ed23b86696877f6c51883512747dd6
-SHA1: 5f30fc249cebecbe27f19de39464ddad123d976a
-SHA256: e9351885f6ea4f6e5ab0ce3c8ba284b6acb80208dac3a9b8e08ca5d3bef897ed
-SHA512: f7157822651e986c10bee09c2998dff6518cc58739734c3317eb060b3a9f315e61e1f39df400ee5fc08ae01be55ea325aae917847b7cc6147b7810f1dc2bf048
-Description: 在锁屏界面手电筒与相机中间添加一个快捷按钮，点击后弹出电源选项
-Name: QuickPowerButton(roothide)
-Icon: https://sini921.github.io/repo/sileodepiction/icon/quickpowerbutton.png
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/quickpowerbutton/js.json
 Author: SINI
 
 Package: com.sini921.smoothinstall
