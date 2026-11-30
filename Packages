@@ -3433,16 +3433,20 @@ Architecture: iphoneos-arm64e
 Version: 1.4
 Section: Tweaks
 Maintainer: MTAC
-Installed-Size: 7040
+Installed-Size: 7028
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Filename: debs/com.sini.vitreux_1.4_iphoneos-arm64e.deb
-Size: 211820
-MD5sum: 84c427c3786f951df91c518ba09209ea
-SHA1: ff0f95bdfe6d99e29219a5916bdf61d19fb14dc6
-SHA256: 00b5c933691ae86a59366cacd0404cba4656cb88e2bae628d80baeefec7f65db
-SHA512: 3c95702ed96e7c96291b0d2830d60efd74ae24fd3b2b785e9802df0b1b04079bdf82f99f0f34a3def13324f179649ee894dfc323da0c6260da4b4f1bdc1e4d8e
-Description: 仿iOS26液态玻璃。
-Name: Vitreux
+Size: 342788
+MD5sum: a378db7841d086d99dc70dc327e7aeac
+SHA1: 4a2f185ac9e0738d9db8b608fe45434b5bd4b9c6
+SHA256: db27fe9f3c01153dd88176adb48c52042282819df5241430f91a34dceddef925
+SHA512: 3b1f9c2efa4d289866a3caffd1da59f3f8f7083d03c97a950b29fed70ab855f18b136d6624cdefb63657959d0027a8ccd437e478fe29b1668acd69b118e2de7f
+Description: 仿iOS26液态玻璃
+Name: 液态玻璃
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/vitreux/js.json
 Author: MTAC
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
 
 Package: com.sini921.appstoretroller
 Architecture: iphoneos-arm64e
