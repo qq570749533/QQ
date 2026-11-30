@@ -2794,11 +2794,11 @@ Installed-Size: 132
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
 Filename: debs/com.netskao.ccswitchdata_1.1-4_iphoneos-arm64e.deb
-Size: 23760
-MD5sum: 33bc95b5b1940f201e3b7821d190a76b
-SHA1: 54473d72c2547d25d6c3d590917a6f26bd2d5492
-SHA256: 578cbe56b6f55547f8950ca9bde1a513cf99eda93a202793d6afb9497f32a206
-SHA512: d26fe105d83fbfd5e1567c181989aca08f9065f59c5af8a2d5b7cd5a6ee3a4210cc06723fae801baca326c9dea6279549693e47d1f065fef4591fb01db4dfe5e
+Size: 24706
+MD5sum: 513bef1f6517833cbc2df4e8b7d298ce
+SHA1: f49f64dffd979c1032eed4d782f313bdae602607
+SHA256: 0c3e32f671ea8d9bfdfd19db60dc66685e87817bac3c903318f2b248ac3c6173
+SHA512: 7435ad250001780e9d7b23dcb07884ba5b7017ecad3763ca7aeac6cdc5aa59e4ac33ec9bdde9462c02db37bfeadce74b7818db11245b6db0c4dccfd74a754243
 Description: 控制中心切换双卡流量
 Name: CCswitchdata
 Author: Netskao
