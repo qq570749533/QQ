@@ -3105,6 +3105,24 @@ Author: qq391160（基于 mlgm 的 PullOver X）
 dev: mlgm
 Icon: https://mlgm66.github.io/icon/pullover.png
 
+Package: com.raulsaeed.bhtiktok++
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: Tweaks
+Maintainer: raul saeed
+Installed-Size: 960
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/com.raulsaeed.bhtiktok++_2.0_iphoneos-arm64e.deb
+Size: 191646
+MD5sum: 3da79cdf6be4fad62ccba150974abb42
+SHA1: 5d11b499e67d613b1963cbaf1bee8d94affcf42d
+SHA256: b9ef4081ae7da489147fdeb8baadd416c03e29bd9a22f4bbfdad1d926620183d
+SHA512: 3210a6e8646a0058a6b5bb0e32cd56c8ecfe56873c2972c101ed576f3955419e58e0b5506e4761e0ee432ec5faed843a6dae297226b4441ac2c9be8093c9d724
+Description: TikTok的一个很棒的调整！
+Name: BHTikTok++
+Author: raul saeed
+
 Package: com.roothide.patcher
 Architecture: iphoneos-arm64e
 Version: 2.1.5
@@ -3252,22 +3270,6 @@ Author: P2KDev
 Sponsor: P2KDev
 icon: https://sini921.github.io/repo/sileodepiction/icon/sileopink.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/autofillfix/js.json
-
-Package: com.sini.bhtkplus
-Architecture: iphoneos-arm64e
-Version: 1.9.3-2
-Section: Tweaks
-Maintainer: doubao
-Installed-Size: 1200
-Filename: debs/com.sini.bhtkplus_1.9.3-2_iphoneos-arm64e.deb
-Size: 444382
-MD5sum: 87bf772ab034eb731f14e3217647de40
-SHA1: 2b1da6d8dd034fedd538174ec12176e2135432b5
-SHA256: c14ab14f8773f8c10f9bc44fbbc181e805b9a6040357ee311b858376dad7adfa
-SHA512: e3d994e89fe270565fc4fca9eefad05d5851396b9d8c00b603fe952988181f38ab701a50ed512a96b7fed4321d7ca5cd7f9d7984d83b1092557deb0f6308c38b
-Description: TikTok增强
-Name: BHTikTok++
-Author: raul saeed
 
 Package: com.sini.ccrespring
 Architecture: iphoneos-arm64e
