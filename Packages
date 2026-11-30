@@ -401,6 +401,26 @@ Name: Hello GradientSound
 Author: zqbb
 SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.gradientsound
 
+Package: cn.zqbb.hello.ips
+Architecture: iphoneos-arm64e
+Version: 1.6.2
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 1720
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: cn.zqbb.hello.diagnosticdata
+Replaces: cn.zqbb.hello.diagnosticdata
+Filename: debs/cn.zqbb.hello.ips_1.6.2_iphoneos-arm64e.deb
+Size: 462910
+MD5sum: e4ac8ec65976059092b47f3bf93645f9
+SHA1: 33346a55bfcf7ecabb3a0de81c8fda5744ee43ad
+SHA256: 4e57d69f6f192a86c998f2f5998c898492f596850956e261407bf5e253d67d74
+SHA512: a7aaa5e051708559d9ac81fdefcf06f36c32864ba30e9d8dc47488881ed91bd7f1617965a224dd20a1eb803ee547f7d02d609fbf5efadd6c2eb136a0268f061a
+Description: 分析数据快速分享、清理、搜索、过滤!
+Name: Hello IPS
+Author: zqbb
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.ips
+
 Package: cn.zqbb.hello.memorystatus
 Architecture: iphoneos-arm64e
 Version: 3.9.0-9
