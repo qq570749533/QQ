@@ -3547,12 +3547,12 @@ Section: 越狱插件
 Maintainer: SINI
 Installed-Size: 1580
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
-Filename: debs/com.sini921.appstoretroller_0.1.2-11_iphoneos-arm64e.deb
-Size: 274058
-MD5sum: a600ef433bc3794f7d1982e525c94e29
-SHA1: 94e9efb51b7db33f156ff1aed0368eedc0160c96
-SHA256: de66922cc592ad09f09246c3024c8969f564fc3d140b97c6fb45a88d77da1322
-SHA512: 1aee2abe0496c5c5f00cd665cf8346359725c36c38e584bd36e01a21096fce4dd7010ee1a03ada279b3b7d917c5914c37ae052642aed0e5004ec5557646ffc94
+Filename: debs/com.sini921.appstoretroller_0.1.2-11_去作者外链版权横幅_应用商店增强_固化默认.deb
+Size: 272712
+MD5sum: a891191c92939cecd875fa049edadf88
+SHA1: f0f6cf93c2bbaf975fde7f22c4541d28118dd909
+SHA256: f2e437ecc90ad70e8535f6970f50c16519ee58d9750a3cbc3fb4f26eca712729
+SHA512: aa1571c062badd3bec588c92b1e6d651a4a3c15b3f70d6498aa9cf3946e6c6e2d994cc4aae8e9b9d330c9ff8ddeac2e43457224ccdbb3388bb7a0e3849c08bbe
 Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
 Name: AppStoreTroller(roothide)
 Author: SINI
