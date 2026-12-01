@@ -2695,6 +2695,24 @@ Name: Filza Crack
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/FilzaCrack.png
 
+Package: com.mlgm.filzapatch
+Architecture: iphoneos-arm64e
+Version: 1.1.5
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 143
+Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (>> 5.0.1-5)
+Conflicts: roothide.patches.filza
+Filename: debs/com.mlgm.filzapatch_1.1.5_iphoneos-arm64e.deb
+Size: 10886
+MD5sum: 00b0280175955d4cd6b4c47f8e925675
+SHA1: 40e99e09da29464872f31e32932a5a6bf98beb7b
+SHA256: 14b7a854bb38d812e71ef80c0471ce4ef54be2519f70313dfed0697d1c01f7b6
+SHA512: b3d99bac8f32c00bcfae851ae7656dd9fd5d702111d36de202c0cde1263395fffe011131a9d8d651190ba56e8d8ecfaf1901fcf70527b54b2073e7938cc2bbc6
+Description: 为 RootHide 版 Filza 增加常用随机路径收藏，将原生 Applications 和 Documents 指向越狱根，并注册 filza:// 跳转。
+Name: Filza Patch
+Icon: https://mlgm66.github.io/icon/FilzaPatch.png
+
 Package: com.mlgm.prefnest
 Architecture: iphoneos-arm64e
 Version: 1.2.4
