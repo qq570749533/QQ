@@ -1516,20 +1516,20 @@ Author: mikifp
 Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/griddy/js.json
 
 Package: com.dao.infuseplus
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Version: 2.6.1
 Section: 嗨-工具
 Maintainer: dvntm
 Depends: mobilesubstrate
 Conflicts: com.dvntm.infuseplus
-Filename: debs/com.dao.infuseplus_2.6.1_iphoneos-arm64.deb
-Size: 511488
-MD5sum: 55855772300177db97021d7565e24158
-SHA1: e31ca4620c96b041a682793b2648f31147a55564
-SHA256: 50ec73575e4882badbd649a3c03fd0e0d0ce593d6c04ef0a85628558c292d513
-SHA512: 01852c188caa8e9be8c65a9ca8ab7d9427113c3e8c94ef32826abef4827cd90ddbba9b7a67b696091468aa52ce726102687b42bedeec79e24601cc76013589a3
+Filename: debs/com.dao.infuseplus_2.6.1_iphoneos-arm64e.deb
+Size: 510912
+MD5sum: b49b15f924a55a3dd8144d70dfcb00f1
+SHA1: 83e8d277f4cfa0a9cb738afdb35310e64c5683dd
+SHA256: 4604ad7bc2abed6c2bbd5dd33a63f3130043a8967257f3764bd6516a6411450a
+SHA512: 88e3e17052c2842606a06e9bd8bd29b3ce934b506f2e6b0489ba8a58765e498143f3a5a7a6f9463eca76a397341b618dde2a256f95d7c82001db34bf5434f01f
 Description: Infuse增强插件，开启Plus功能，新增更多实用功能。
-Name: Infuse Plus(rootless)
+Name: Infuse Plus(RootHide)
 Author: dvntm
 
 Package: com.dao.keybar
