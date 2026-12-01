@@ -286,6 +286,29 @@ Name: SquidExtender VH
 Author: SquidForce, Backup
 icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
 
+Package: cn.octoforce.squidgesturepro
+Architecture: iphoneos-arm64e
+Version: 2.7.6K
+Section: Tweaks
+Maintainer: SquidForce, Backup
+Installed-Size: 6620
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.lclrc.squidgesture, com.lclrc.squidgesturepro
+Filename: debs/cn.octoforce.squidgesturepro_2.7.6K_iphoneos-arm64e.deb
+Size: 2077732
+MD5sum: c8b41a7dfc12063f7a18f4a9335242c7
+SHA1: de6b70c6c5f64ac05443f2ed6ce220bee6067f3c
+SHA256: 166be2bcf78de8d4183223a01202c551e7cd6ef805602647e89c0f4ac0fd1cc1
+SHA512: 0218152d84342622d418305fa89b3f0b51ff270b2fe15af828b6d1da1e86f2ccd43f79377070117dc381df88e865088008c9259ae98e8b7fffd3e2774a3fbfc4
+Description: 一款手势增强插件。专业版支持将多项操作聚合到同一个手势，并以面板形式展示；后续还会支持动作流。
+ * 触发方式
+ * 底部边缘手势：逻辑和系统应用切换手势一致，根据滑动距离触发不同操作。
+ * 状态栏手势：单击、双击、长按、左滑、右滑。
+Name: SquidGesturePro
+Author: SquidForce, Backup
+icon: https://huayuarc.github.io/icon/SquidGesture@2x.png
+
 Package: cn.zqbb.3dtouch.inject.roothide
 Architecture: iphoneos-arm64e
 Version: 2.1
@@ -974,11 +997,11 @@ Architecture: iphoneos-arm64e
 Version: 1.0
 Depends: com.opa334.ccsupport
 Filename: debs/com.ccdnd_1.0_iphoneos-arm64e.deb
-Size: 62636
-MD5sum: 3c07e9c4dcf8aa8ed6d0b16f17c24ffe
-SHA1: 996f0c3644164e16255e550933e86346aeb64503
-SHA256: 37312b863027069aac6e2d90c1cddabcee9f635c5d63b81a0f9a1b953fc34d27
-SHA512: d3553c50aefd0ca5e8433fa13be880120b75dfaef53f3f96bb3db12f32ec173aa1d369f2d07d8f25411f68e7363b7b92751b3fdae2a2a9171d48fb77ba4e1a19
+Size: 45930
+MD5sum: e5ee644e112b788a77cea1776f21c2db
+SHA1: dcc1836cbe6f8f3c6774ec5a5f397cf6cff2f039
+SHA256: 96d22cf1c2587d88b60471885bae602ede5371bdfe851653a9877e14c45b9af9
+SHA512: d83e4d4276f042f72cf5feeef8f90147bff610366a885d8c07e6e233ad0f7025d28181a4f965575854ff77eb4f4f74d7f618c72fde1a8910e984daa3eb39fa0f
 Description: 控制中心专注模式单模块。
 Name: CCDND
 
