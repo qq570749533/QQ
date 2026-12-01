@@ -8,8 +8,8 @@ Components: main
 Description: qq570749533 的越狱软件源
 Support: https://qq570749533.github.io/QQ/
 MD5Sum:
- 8558633f39486b83ed8e8cde1e25e810  238299 Packages
- 7077faffbf0fdff3e025af3b30d1d8e0  94584 Packages.gz
+ fc67a3281f7cef45562c629e21262b05  238362 Packages
+ 7c36be7c250fa536839d66e5113118d5  94618 Packages.gz
 SHA256:
- 9fdd62f23964f8eebd7d3e5ac598ff43c25af1b74883a5ae84918d400cfdb839  238299 Packages
- d2f29dd3d1ea7bd91f56ce0d9b0706e845aff733c2ca3d25649d394b271c93f2  94584 Packages.gz
+ 56d2863e22ac0f4092f5a0f2671fdea2a94381a7369a76fedc4470a4adc5b4dd  238362 Packages
+ edda7c7bc18a028220ddb93f336fc5eb9eef402b4fdf9a091f326c8735c29db8  94618 Packages.gz
