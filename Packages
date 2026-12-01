@@ -4635,6 +4635,25 @@ Name: 原生键盘放大
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.zaire
+Architecture: iphoneos-arm64e
+Version: 0.9.0
+Section: Tweaks
+Maintainer: wkk
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/com.wkk.zaire_0.9.0_iphoneos-arm64e.deb
+Size: 5866
+MD5sum: 463cb808b2525ae516859079b0bc8f58
+SHA1: 6dd4192d1fa25f260586512b78a94e98400e3108
+SHA256: cfa7c79317fb3b4dd1a6d2ad27089fd48fd1a1ac98df202cdb280e347e4e694f
+SHA512: ab613e44140dd00661e71e6c930420c2f91b3284b4f6755151169aea83c10222c9c8c8f3f87cabf29f1db7138bc3c8b1627f307918f335d95087369a321deef1
+Description: 存储页面中右上角显示已安装的应用程序的数量。
+Name: Zaire
+Author: Luki
+Sponsor: ekk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
 Package: com.wkk.zmzhook
 Architecture: iphoneos-arm64e
 Version: 1.0-1
