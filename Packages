@@ -2103,18 +2103,18 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/HideKBSettings/js.jso
 
 Package: com.huami.WCPulse
 Architecture: iphoneos-arm64e
-Version: 1.7-7
-Section: Tweaks
+Version: 1.7-8
+Section: 微信插件
 Maintainer: huami
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.huami.WCPulse_1.7-7_iphoneos-arm64e.deb
-Size: 4933852
-MD5sum: dd58266e16bce92349cfad3937780732
-SHA1: 05efaaa92cb1023a805036aafcc039e2f25ccea6
-SHA256: b6a5a5355506f574af6745c2997ebfe8cc337c8381e1298954c0bb3ef27004a5
-SHA512: 777d2d49b5dad9bb62d784abbe0b0405e189aff2adfc061a8290a4304b72bd6b7652f0e5d8cfed05465807001809ad667a132d09181b2ac43303cad5f1627922
-Description: WCPulse
-Name: WCPulse
+Filename: debs/com.huami.WCPulse_1.7-8_iphoneos-arm64e.deb
+Size: 3563304
+MD5sum: 0b0cfc5cbcbbec001eb8b3961b2f69bd
+SHA1: 0ef9cc3bacaad55040672272b7350028415a08ea
+SHA256: d01f75b6a9a18313c3cfbc49acbf15988f244289e76af34bcef642b6830ce7f2
+SHA512: fc99864ac9fdaf80af98d460a32f71911360128f2ce7265dff0fe659dc66f5c60c2ca0a4ed873681d49af46220cddb7edc1b403917b76236e056d4e9d88f13ee
+Description: 微信插件，好用的分组、首页圆角、消息直达、消息合并、头像时间标签、视频倍数手势、消息超级防撤回、全屏返回手势等超多特色功能。
+Name: WCPulse-Roothide
 Author: huami
 
 Package: com.huami.dyyy
