@@ -3644,11 +3644,11 @@ Maintainer: SINI
 Installed-Size: 660
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
 Filename: debs/com.sini921.liquidglassswitch_0.0.1-9_iphoneos-arm64e.deb
-Size: 200784
-MD5sum: 0b622d250fbb64d2fa6b788ccdd3ba24
-SHA1: be2f9159ed27ddfefbb3afeb7a2421922f3bc562
-SHA256: e65753db5da4e1a5ad841014054ad142dca1d782611466b8c60ad09e716fcae8
-SHA512: 4a39b39e8b637e476492dc2771f1ff80c4709589d99ffe459f8d4d347e21fbc021c2fff51d88b9f3b993e642784b13e3e7d18203a222a5e00836e06f9708850f
+Size: 201292
+MD5sum: 4f6b76b8f666069d71943fb17d22e7d4
+SHA1: 4fea955e479d78e8896629d99b1c7220ad5b6bcd
+SHA256: 578d0a9e213aec71103a21cdc9984bc7dde003a812c0ce852ae852bdcec00ffc
+SHA512: 22c6466f00df05900b32f8a6be95a986cf7c46740ddf5eb54d5f81569c2efbbc88195a56d2c515a3adfb39953c0a1e7254ab835cc64ae8f1adaa474d7a0849c0
 Description: 液态玻璃开关
 Name: LiquidGlassSwitch(roothide)
 Author: SINI
@@ -4791,6 +4791,26 @@ SHA512: eb06d4aecd0757ede9d31489071eb5549ebeace7e78b0dbd7297df5e2f87f6482b09f79a
 Description: App Store 去广告（搜索 ads-result + PromotedContent XPC）
 Name: App Store 去广告
 Author: zero
+
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64e
+Version: 1.4.0
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 888
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.zhuifeng.dateinfo_1.4.0_iphoneos-arm64e.deb
+Size: 253406
+MD5sum: e405fe34f5e93f6f9966ec131f81a60e
+SHA1: 1e97617627f4c07fab8dd936ae3f52a763b47b8c
+SHA256: 0a1cef800ef9539549ea461f7752c9e1e2175add7aecf59d7cd6bac80e5e8885
+SHA512: 39212fbad64fa76067ce31deb1f505f44eb813449ee3d6df7f5e5c67040dfbfcf02cf09de3f7583a9b2844ba77e7e6a4f46340c8ac0fd80feeef991d984cbfcc
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 
 Package: com.zhuifeng.nobgalbumaccess
 Architecture: iphoneos-arm64e
