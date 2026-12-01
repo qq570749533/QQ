@@ -3218,11 +3218,11 @@ Maintainer: shepgoba
 Installed-Size: 512
 Depends: mobilesubstrate
 Filename: debs/com.shepgoba.settingswidgets_1.2.4_iphoneos-arm64e.deb
-Size: 46590
-MD5sum: 3491cb383ef14581959adaa891fd605c
-SHA1: 83a7d9eeec4a683a931b30b6814c64b159102dd4
-SHA256: e70965096e916f6f75244a3799b53377748f9f210aaa3088190701a9738af257
-SHA512: 438a6ec2fedd65c526d9de028cd3469c609b3c42b434fb7c1feec05c7a555634f89be971ebae224436c0103a57a31b3af0bbe37068ade876d5d7b73a774a2c31
+Size: 32048
+MD5sum: e482bfd0d36d652381d640296828e4c6
+SHA1: bb81f26491be425bb8cd37e79684439d8039dfa8
+SHA256: 4e584b73c35acd1109c1c6510c1ebbf6a5a6870b7f60cc8f21fb47142ed45a29
+SHA512: 72cc0793762189889b911347d59451b2809d89bc08b8070ef1fa6786a027176be0e233c7010b7131b4783b7cb944848ca871e3a13a0d99d481eb64b60693dcbf
 Description: 将美观的小部件带到设置的首页！
 Name: SettingsWidgets
 Author: shepgoba
@@ -3432,11 +3432,11 @@ Installed-Size: 7028
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Filename: debs/com.sini.vitreux_1.4_iphoneos-arm64e.deb
-Size: 343366
-MD5sum: 9bfcb07eeacf80032a632dd0ade95ab9
-SHA1: 648a0f714ad4c5ac2fd76f43af18e466ab8bef6e
-SHA256: 5742a58d16a54eb20cbe6086f737232ec85686d58ce9d4cdd2c1ad7c50c92389
-SHA512: 54044d097b830c2e435f403f1a1a9045754fbd91eee07e7db2cf655108a2b809a2cfd57eb0964853d696670a30f9ef83f45c1a20ebe9c85f18005c9dc0ee7267
+Size: 270184
+MD5sum: 441108705614982f8b1ecb0a7d944448
+SHA1: 09d029a1f3601af36e7d8cf39aa3deaf3000ade2
+SHA256: 2f9f88a57ca089eee3eba1b6f4378ca0ee97287124880b7bd9bcad1e71743a9f
+SHA512: fe3b0a563804eb40645b8a2a378a6bd8daee5fa9e928c9badc498483caf16280f7ae6bdf18ba04e762c873ab42b4355183941b8da5dcdbb436a996b70c743888
 Description: 仿iOS26液态玻璃
 Name: 液态玻璃
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/vitreux/js.json
@@ -3528,11 +3528,11 @@ Maintainer: Skitty & SINI
 Installed-Size: 408
 Depends: mobilesubstrate, preferenceloader
 Filename: debs/com.sini921.ersatz_1.0.1-2_iphoneos-arm64e.deb
-Size: 35182
-MD5sum: c43d73f234136e2e22b18da2f06852f0
-SHA1: 00dac62c7756c72f922f6180219c34c0e84ed8e4
-SHA256: a960e99e3501ccb4ad3017f4ea1c73c9a082baedb8b68808726de897ae04d4cf
-SHA512: d4528ef10f0f670d7a190c45d6c137175e8cd93d194ee4cd28ede91a03a24579bcc305e2c2b2eb72ca155e52ca488bdf4d1dbd1f9729821a190be7fb47901a48
+Size: 35062
+MD5sum: 1b2679a20d1c29a9b8c4e24f98ecf8a8
+SHA1: 987b7871d6cabea429f6a8caa5b8f60be01a1755
+SHA256: e1b2ebcbec98ef30ef7d5117687f49ea124439b7e5985b9b52009472747d4795
+SHA512: 7b30e2791065778145f34d071b83ed477c55d9eb8aeedb8af74ae69ce66b850d2c2fe0ffdc723e8ca7cecb586027645de8f76570477fb56e033a34dfde9d8cb4
 Description: 替换系统范围内的任何文本！基于开源直接编译适配roothide。
 Name: Ersatz(roothide)
 Icon: https://sini921.github.io/repo/sileodepiction/icon/ersatz.png
