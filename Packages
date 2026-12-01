@@ -2041,6 +2041,24 @@ Name: 键盘特效
 Author: 航
 Sileodepiction: https://hang1888.github.io/depictions/com.hang.keyboardeffects/depiction.json?v=1.7-ui
 
+Package: com.hang.zzzj
+Architecture: iphoneos-arm64e
+Version: 0.0.1-8+debug
+Section: Tweaks
+Maintainer: hang
+Installed-Size: 180
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.hang.zzzj_0.0.1-8+debug_iphoneos-arm64e.deb
+Size: 44894
+MD5sum: 983c23fcd06502018c4e3e176bcbaad6
+SHA1: 37564321f6ad442872f9c66cf0eab55d51eba027
+SHA256: 9e8f34b7049b2390e8b8914ab4508d9f5f7ccc4386c815951bf8ff9f8540dbfc
+SHA512: 0475954b4203c9701941e264458089fa267aa971e774cf1aa03b91c0987fc6e4ff18d440442067ed952f219ee228c44439343d31a2992992d7ac4d848678075d
+Description: 转转搜索筛选助手：悬浮球面板，按机型/电池/系统版本/成色筛选，带复制链接
+Name: 转转找鸡
+Author: hang
+
 Package: com.hidekbsettings
 Architecture: iphoneos-arm64e
 Version: 1.0.7
