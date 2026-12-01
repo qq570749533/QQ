@@ -4405,6 +4405,24 @@ Name: MagicSMS
 Author: rain
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.oleddarkmode
+Architecture: iphoneos-arm64e
+Version: 0.5.1-11
+Section: Tweaks
+Maintainer: @fr0st & b4db1r3 <nfive060@gmail.com>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 13.0)
+Filename: debs/com.wkk.oleddarkmode_0.5.1-11_iphoneos-arm64e.deb
+Size: 10740
+MD5sum: 07afa1c68c62fed5d4ecabadf92a1834
+SHA1: 7050dc3d0d7c9868d20c3f784943ee6b2e955ed1
+SHA256: eb59f2e2eeb817baa83f978861541f933f83a092418f0dbe24b76bc7980208bb
+SHA512: 5d26089f2058291d409b1830bc8120056cff8db4f584e9acf9c8cf87adcdb8a692f6cf6ad20d5151b9407addbc46dfe32f5da572d58d62628e885b0186cfd15b
+Description: 让深色模式更深
+Name: OLED Dark Mode
+Author: @fr0st & b4db1r3 <nfive060@gmail.com>
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
 Package: com.wkk.photohook
 Architecture: iphoneos-arm64e
 Version: 1.0-7
