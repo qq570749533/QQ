@@ -1587,6 +1587,25 @@ Name: MilkyWayReborn(RootHide)
 Author: MilkyWay Reborn
 SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/milkyway/js.json
 
+Package: com.dao.neofreebird.bht
+Architecture: iphoneos-arm64e
+Version: 7.3.2.1
+Section: 嗨-工具
+Maintainer: NeoFreeBird
+Installed-Size: 11520
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
+Filename: debs/com.dao.neofreebird.bht_7.3.2.1_iphoneos-arm64e.deb
+Size: 4108676
+MD5sum: 13f87ca399fedf931259580c7eed042e
+SHA1: 6ac6114a003fe9d5ee0e6b432df404477a3f4316
+SHA256: 5f3bcd3a771750ed650d221dde9230387a1f0a65607f764f73bdc88409568bc7
+SHA512: 1b565ad82e829d1b592a69c3017f10a2a7bd481a0b726e5317063092efc36f997ddad7b931c78fb9bd63b292aae6e59ddfb2767a62612d0e5ef280da33bd9fc8
+Description: NeoFreeBird 推特增强插件。
+Name: NeoFreeBird(RootHide)
+Author: NeoFreeBird
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
+
 Package: com.dao.ngc
 Architecture: iphoneos-arm64e
 Version: 1.0.6
