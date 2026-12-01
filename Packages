@@ -1241,6 +1241,24 @@ Description: 修复ShellX在iOS16的OCR识别问题。
 Name: Fix ShellX iOS16 OCR
 Author: crctdd
 
+Package: com.crctdd.ios27animation
+Architecture: iphoneos-arm64e
+Version: 0.1.5
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 204
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/com.crctdd.ios27animation_0.1.5_iphoneos-arm64e.deb
+Size: 21496
+MD5sum: f21fc9f537af3150a3fcd1ba2cdc145f
+SHA1: 3c60a69d4313240b8a88837fe2853a35b4d0d08f
+SHA256: 8f3143b5207b9a5b9985e91aab54241bb83858af77be141f2e89214ed4235e12
+SHA512: c574144027ee389e57304be9d181aaa6a4a5c41c43ffcb94edf153d7b860d1f269e97ac6eee81155c9c12b66e1ccf91c5a706f4183398d45c6046d8d67e7a375
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Name: iOS27 Animation
+Author: crctdd
+
 Package: com.crctdd.memtrim
 Architecture: iphoneos-arm64e
 Version: 0.0.3
