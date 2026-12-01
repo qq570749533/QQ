@@ -1424,6 +1424,30 @@ Sponsor: thebigboss.org <http://thebigboss.org>
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
+Package: com.cydiageek.nomoredisabled
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Priority: optional
+Section: Tweaks
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 172
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 10.0)
+Filename: debs/com.cydiageek.nomoredisabled_1.0.4_iphoneos-arm64e.deb
+Size: 4424
+MD5sum: ec65ff5deadcae13565def9317a185cb
+SHA1: 0efedde88e658281d30848328b00831d3ca0f9e8
+SHA256: e1aa47dced7ea8fb95f9dcd12b49980597fdadf6c463d2a11746b2471e07a077
+SHA512: 71d8934891cecd6dd751e0819d39929efbd02ee9561a1594984be648fc34db885cef65373a9021b027e96f8bc38034afc0e93350249dc0b197399c31e9d0ee0c
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nomoredisabledDp
+Description: Prevent Permanent Passcode Locking by Mistake!
+Tag: purpose::extension
+Name: NoMoreDisabled
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nomoredisabledDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Author: CydiaGeek <lucaluca86@aol.com>
+dev: lucaluca86
+
 Package: com.cylex.performance-tweaks
 Architecture: iphoneos-arm64e
 Version: 0.0.1
