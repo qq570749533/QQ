@@ -3103,26 +3103,6 @@ Name: AppLock
 Author: P2Kdev
 Icon: https://api.ios-repo-updates.com/1.0/image/?u=https%3A%2F%2Fcydia.saurik.com%2Ficon%2Fcom.clezz.touchr.png&s=180x180&f=webp
 
-Package: com.qimiao.WCRefine
-Architecture: iphoneos-arm64e
-Version: 2.2-2beta9
-Priority: optional
-Section: Tweaks
-Maintainer: 热心网友
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 14.0), mobilesubstrate
-Filename: debs/com.qimiao.WCRefine_2.2-2beta9_iphoneos-arm64e.deb
-Size: 14016692
-MD5sum: 6a2e0d7d4ef6030791069e988b49f399
-SHA1: a76a0a7f00d8ef747823ab2477175774f687ca51
-SHA256: 65c5e64ff904d7b30cae6b2a3002b9a1669814391ed02a7a2686f0242bbc1b36
-SHA512: 7abc7db1e657cd7a97e58102e36f15fcb426a3fca6ac5701cf6acea9d62d39eef139a6118e833661d91ef4571a85c3bf49fc94c782fc3a49dc9636bdcd4065ba
-Description: 微信优化的重制版，上百种功能优化你的微信。
-Name: WCRefine
-Author: 热心网友
-dev: 君临
-Icon: https://is4-ssl.mzstatic.com/image/thumb/Purple124/v4/eb/b5/a8/ebb5a892-c161-c79f-ba51-2089219fb833/source/512x512bb.jpg
-
 Package: com.qq391160.cpucore
 Architecture: iphoneos-arm64e
 Version: 2.0.999
