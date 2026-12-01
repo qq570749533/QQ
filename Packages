@@ -3737,11 +3737,11 @@ Maintainer: SINI
 Installed-Size: 3112
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
 Filename: debs/com.sini921.kayokolite_4.3.3-9_剪贴板_固化默认_zst.deb
-Size: 853406
-MD5sum: 6ced3fd7e8d73058930486ab37b65a30
-SHA1: 11fdff80b61ba706ad6b993e874058911c7b2a88
-SHA256: e8f3db3257438e578a1c7b51ee23f2f5ee214fbb97d2120bb527825192cc8b99
-SHA512: 7661135cb3444307685909b6f1b935f52162c38d3489f5e2006092b14b05c2390f2482739482d7151940a74413ae5b475b3f647c557ef65a571da059f5ce038d
+Size: 857282
+MD5sum: 1d87db4fd303da8004cfbcb0353c483a
+SHA1: 96ac7e2e8924599c21afb014ebe1ab65eac3ec44
+SHA256: e27dcc53f0fb8bfeab8981de67c6b6cf679c6d241df3726a0a050dba550b2225
+SHA512: 6ffc30ff59529468d9d3b4effad03498b3aa864f5eb2b6570b89a22733128df199aab3e1582dec11702ef90a64fb0d4696e00ade40fb2559dd3affb404e761c4
 Description: 基于82Flex的Kayoko开源项目重新修改编译
 Name: KayokoLite(roothide)
 Author: SINI
