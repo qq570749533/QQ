@@ -1551,6 +1551,24 @@ Name: KeyBar(RootHide)
 Author: daodao
 SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/keybar/js.json
 
+Package: com.dao.liqlite
+Architecture: iphoneos-arm64e
+Version: 0.2
+Section: 嗨-工具
+Maintainer: daodao
+Installed-Size: 520
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0), firmware (<< 26.0)
+Filename: debs/com.dao.liqlite_0.2_iphoneos-arm64e.deb
+Size: 43262
+MD5sum: 20d8dea1caa73bb3960dc945bcb13093
+SHA1: 615e5d15a7a4fda63fbf973d97b8bbcef8771314
+SHA256: 21f239e99d5090c9d239f5de8dd44f3c4f1c7c5fcb7f923fe79e38e0e74e15fe
+SHA512: 788444a0610c79875887a7e2e908c6368bd8f1a1a08634a5c2d7df5ac5a2dbf42f6e59488256f84968fc55888428b6539d6fad1cd33fc8f1bf3f6789c58d7d3a
+Description: 基于dylv/liquidass项目，程序坞和文件夹图标启用液态玻璃效果。
+Name: LiqLite(RootHide)
+Author: daodao
+SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/liqlite/js.json
+
 Package: com.dao.milkywayreborn
 Architecture: iphoneos-arm64e
 Version: 1.4
