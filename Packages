@@ -5264,6 +5264,23 @@ Description: iOS 15-18、26和27上的图标样式和主题包；iOS 16-18上的
 Name: DarkIcon
 Author: hades
 
+Package: iya.banana.dockicon
+Architecture: iphoneos-arm64e
+Version: 0.9.22
+Section: Tweaks
+Maintainer: hades
+Installed-Size: 1960
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 28.0)
+Filename: debs/iya.banana.dockicon_0.9.22_iphoneos-arm64e.deb
+Size: 430696
+MD5sum: ed2940542ecd2a7d0781c90af333fd56
+SHA1: 247f2c734549bfa7ebd6739323e9f9b6d038f9c8
+SHA256: ebcefd18375a4ea34cb021a7538f6e508314becd3b1c1b93407fc9d6699d3c84
+SHA512: 622678a78d9a6aac33889d636170002f25cc5319a1af1f6d1bea79ba05e63ea27084c85bf81cad2887891b1462864c6066c89af5037c62136acae7a8d177684e
+Description: iOS 15-18、26和27上的图标样式和主题包；iOS 16-18上的照片壁纸调光。
+Name: DarkIcon
+Author: hades
+
 Package: iya.banana.iphoneduoicon
 Architecture: iphoneos-arm64e
 Version: 1.1.7
