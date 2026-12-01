@@ -557,11 +557,11 @@ Maintainer: admin@25mao.com
 Installed-Size: 376
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.25mao.leftpan_2.0-2_iphoneos-arm64e.deb
-Size: 26390
-MD5sum: 4a4b0979cf541a5556edc280b1516ca0
-SHA1: 5e73f252ab916a4d678cb8a929b500a9b694e9fe
-SHA256: 757c675f2443abfe784cf81b95e479ff6a80837a72b9827a9d35823dc0a1d665
-SHA512: 900df04c1298179e3e87ff2df5232f70c1dd1b7cbbf857ed7981393bc560af6a7481a7bd8372631e2a85af351792259b7d776f6268f4ec30ac4358831504e69e
+Size: 13082
+MD5sum: 24a959372eaa6b185e187e56f2bfcfe9
+SHA1: 7753ebb4888769fa66109e54c6a6891e8ae2d50a
+SHA256: 89dd49040d0d11144be42512c069ce204b63bb5102ad14e051c47297748bceef
+SHA512: aa8e966ffc555b63cfc40209fceb4dd2e9f8f3bd60283941485387e294edd22ca227d0e166f8f7c084c229d0da4b371c850325c7a51c47f3d29e38298f6bc2dc
 Description: 左滑返回上一页面。
 Name: 左滑返回
 Author: Mao
@@ -3583,11 +3583,11 @@ Maintainer: Soh Satoh & SINI
 Installed-Size: 440
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.sini921.freepip_0.0.6-4_iphoneos-arm64e.deb
-Size: 18716
-MD5sum: 6d9ac1f3a477bcfa3e5639a650c5383f
-SHA1: 86d40cbb39b36df5917efec2ad25555c9fcfee61
-SHA256: edcf211bece1fef7fe617f0865d6e2ef2e59adcd4de64e0743097b50b6ea1109
-SHA512: 3d2a077fa29b28825131920709852671a026acabec857e3abe24fb418cb222c84f22b0c7db50d833dc03afd36043369e7b617b1e45c7123ca2566a41554a0c24
+Size: 9310
+MD5sum: b9de1a039ba2d8ac7bbc0f38a83a4fa9
+SHA1: 94f1333b989f955ecfc83e098afacdb6275184c2
+SHA256: b3ecf3f5b4ac4df34b646df6abd8ea8a22db9801c33366b4748631922287cd68
+SHA512: 8756401fe6c30266ce00acac72966b3a11a267893e249de38e697addbca11efd7094714befe8ce11d9a79b467a7a24750cccbc73ba7aa7780efd0fb9ebb02d46
 Description: 任意调整画中画大小和位置，长按画中画窗口切换模式。
 Name: FreePIP(roothide)
 icon: https://sini921.github.io/repo/sileodepiction/icon/freepip.png
