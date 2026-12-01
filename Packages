@@ -3865,6 +3865,26 @@ Author: SquidForce
 icon: https://TrollStoreX.Github.io/sileodepiction/HideNotificationBadge/icon.png
 SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/HideNotificationBadge/js.json
 
+Package: com.storeswitcher.appstore
+Architecture: iphoneos-arm64e
+Version: 1.0.6
+Section: Bootstrap
+Maintainer: 0xkuj
+Depends: firmware (>= 11)
+Conflicts: com.yourepo.0xkuj.storeswitcher2rootless
+Filename: debs/com.storeswitcher.appstore_1.0.6_iphoneos-arm64e.deb
+Size: 51316
+MD5sum: 9e746249808774198bcd1026d062ddcc
+SHA1: 2249ce119649fbe31a1cee84cbb46714a669338b
+SHA256: 9c636fc7ffb3b5070407ba3bd8c176e6934bb1937a7b7db2f11c137a875303bc
+SHA512: 22b927ed133d0a7c7315687fcc1850ddbb582b0c36360ddef23372433f1982415b9c82b10b36db3e8b47fabc2425e3c72c4d5c9f7c8161a27f172a0badc183ed
+Description: 桌面长按 App Store 进行切换账号
+ * Long press the App Store on the desktop to switch accounts
+Name: StoreSwitcher 账号切换
+Author: subdiox & iosdump
+icon: https://TrollStoreX.Github.io/sileodepiction/StoreSwitcher/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/StoreSwitcher/js.json
+
 Package: com.susudear.appdata
 Architecture: iphoneos-arm64e
 Version: 1.4.1
