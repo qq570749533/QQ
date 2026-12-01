@@ -1975,6 +1975,22 @@ Description: 计算器历史记录！
 Name: 计算器历史记录
 Author: fiore
 
+Package: com.fizz.ripple
+Architecture: iphoneos-arm64e
+Version: 0.1.2
+Section: Tweaks
+Maintainer: Lessica <82flex@gmail.com>
+Depends: firmware (>= 15.0), preferenceloader.top | preferenceloader
+Filename: debs/com.fizz.ripple_0.1.2_iphoneos-arm64e.deb
+Size: 38872
+MD5sum: 3f622f01fcb2284afcc7eb71320c2baa
+SHA1: ef6a10b8e777d78245dfcc30161eeaebfaca8e73
+SHA256: 2007534e4849f3d50b17f8c40c9e816a00cbfb5982357eb717d77d8f3cd35e37
+SHA512: 209be269882e613706e3715cc7a8bcb49fa6b150a8bae717d57e4db1e29fc8b5b89115e8dd64aef5c494461a15515d44f1377cac28e8527f9294f9415a4ecc25
+Description: 主屏幕上的两个手指展开手势：图标向外波纹，每个应用徽章都会变长、消失并保持清除状态，一次系统点击标志着它们消失的那一刻。
+Name: Fizz
+Author: Lessica <82flex@gmail.com>
+
 Package: com.flex2areo.apptools15roothide
 Architecture: iphoneos-arm64e
 Version: 2.9.5
