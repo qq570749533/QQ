@@ -3492,6 +3492,25 @@ Sileodepiction: https://sini921.github.io/repo/sileodepiction/vitreux/js.json
 Author: 一个人的冬季
 Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
 
+Package: com.sini921.appstoretroller
+Architecture: iphoneos-arm64e
+Version: 0.1.2-11
+Section: 越狱插件
+Maintainer: SINI
+Installed-Size: 1580
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Filename: debs/com.sini921.appstoretroller_0.1.2-11_iphoneos-arm64e.deb
+Size: 274058
+MD5sum: a600ef433bc3794f7d1982e525c94e29
+SHA1: 94e9efb51b7db33f156ff1aed0368eedc0160c96
+SHA256: de66922cc592ad09f09246c3024c8969f564fc3d140b97c6fb45a88d77da1322
+SHA512: 1aee2abe0496c5c5f00cd665cf8346359725c36c38e584bd36e01a21096fce4dd7010ee1a03ada279b3b7d917c5914c37ae052642aed0e5004ec5557646ffc94
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Name: AppStoreTroller(roothide)
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/appstoretroller/js.json
+
 Package: com.sini921.batterybuddy
 Architecture: iphoneos-arm64e
 Version: 1.3.5-14
@@ -3661,6 +3680,25 @@ Name: Indicators(roothide)
 Icon: https://sini921.github.io/repo/sileodepiction/icon/indicators.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/indicators/js.json
 Author: LacertosusDeus & SINI
+
+Package: com.sini921.kayokolite
+Architecture: iphoneos-arm64e
+Version: 4.3.3-7
+Section: 越狱插件
+Maintainer: SINI
+Installed-Size: 3076
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Filename: debs/com.sini921.kayokolite_4.3.3-7_iphoneos-arm64e.deb
+Size: 857076
+MD5sum: c429d2ffc5aadc2547a06cfa0f080c90
+SHA1: c6d79957709d85faec3e5fd1e885c7b8ef81e7f2
+SHA256: ecad13dd63dddc6469eaf4e92a00fba02063ec50a8229cb8f32c54b90f038a7d
+SHA512: 5c46d874377c93463f7d65d284e2b2b6d0e2d1bc97fa01f363dcbe7a22228926a7c99483a6c0b861c0797cbd3b6d1a62f3ab82aabc672d1b1e45481132323a8c
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Name: KayokoLite(roothide)
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
 
 Package: com.sini921.liquidglassswitch
 Architecture: iphoneos-arm64e
