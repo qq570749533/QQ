@@ -1661,6 +1661,23 @@ Description: 打乱锁屏的密码盘，每次数字位置随机，无设置项�
 Name: Rode(RootHide)
 Author: rootfs
 
+Package: com.dao.ryukgram
+Architecture: iphoneos-arm64e
+Version: 1.6.0
+Section: 嗨-工具
+Maintainer: Ryuk
+Depends: mobilesubstrate
+Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
+Filename: debs/com.dao.ryukgram_1.6.0_iphoneos-arm64e.deb
+Size: 19264692
+MD5sum: 1bb2914ddda9364a4ff2595e1866cedc
+SHA1: 108cc7427cbecaf4b11ebf1ae7043f7bcd816395
+SHA256: 7a87b849961cfc94953ae8ee5ad946190a8c02d7b23ffcd3ec583fd35fe2d04a
+SHA512: 829f311aa2861aed7e836eddd2a2d06013860ea223b54ea685572532395105fb8a69b149490f8d1ce43ec7916d94daa50430040625ae10902668656f76f8085e
+Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
+Name: RyukGram(RootHide)
+Author: Ryuk
+
 Package: com.dao.settingsrevamp
 Architecture: iphoneos-arm64e
 Version: 3.0.1.1
@@ -1730,6 +1747,25 @@ Description: 很棒的老电视关屏动画，根据开源编译，已内置简�
 Name: TVLock(RootHide)
 Author: Wes <wes.hamster@gmail.com>
 SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/tvlock/js.json
+
+Package: com.dao.ytkace
+Architecture: iphoneos-arm64e
+Version: 1.1.9
+Section: 嗨-工具
+Maintainer: daodao
+Installed-Size: 6912
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
+Conflicts: com.itzzace.ytkace
+Filename: debs/com.dao.ytkace_1.1.9_iphoneos-arm64e.deb
+Size: 2204296
+MD5sum: 4f2388e18f9d467719e6dff9490b78be
+SHA1: 14576a18b0e70b6223ee29f1de1cb9f499fc3263
+SHA256: eb4d3684c7238ef9bc9de331291e33b22b1756959a3849583ce9bb81983d62de
+SHA512: b3499babe233595f86b2679b2e12ebbb494316687d297b4d0e8b2b43e9f693097a60985d7b4d7a583a8e38ee89fa70ab12c15506c43891434dd52e4f487e8163
+Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
+Name: YTKACE(RootHide)
+Author: itzzace & daodao
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
 
 Package: com.daodao.goodwifi
 Architecture: iphoneos-arm64e
