@@ -3655,25 +3655,6 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/indicators.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/indicators/js.json
 Author: LacertosusDeus & SINI
 
-Package: com.sini921.kayokolite
-Architecture: iphoneos-arm64e
-Version: 4.3.3-7
-Section: 越狱插件
-Maintainer: SINI
-Installed-Size: 3076
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
-Filename: debs/com.sini921.kayokolite_4.3.3-7_iphoneos-arm64e.deb
-Size: 1504420
-MD5sum: 7060407fab1a159bd34c826dea5ffcf3
-SHA1: 5aa5ce4bf77bf55c809be21e40d4201dc9f913fd
-SHA256: c7481a00bf9cafadb9a8cb067a03c1c24e7ced9fc2048c746c655f726a8125f9
-SHA512: a48f62db810b3946d6c0210e754d92c3d0830eed313fb18397925f34375f822cb345c51a4f9686be7224e8a7c5ac5cc82d96425b4a767ae62a2eef50ade7682b
-Description: 基于82Flex的Kayoko开源项目重新修改编译
-Name: KayokoLite(roothide)
-Author: SINI
-Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
-
 Package: com.sini921.liquidglassswitch
 Architecture: iphoneos-arm64e
 Version: 0.0.1-9
