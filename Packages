@@ -4634,11 +4634,11 @@ Section: System
 Maintainer: xybp888
 Depends: firmware (>= 16.0), mobilesubstrate
 Filename: debs/com.xybp888.perfectdynamiclsland.roothide_1.4.0_iphoneos-arm64e.deb
-Size: 1395122
-MD5sum: 3e3a9531723b0aad2f2cc820e541b0f4
-SHA1: 42b188c5551b3936ff4ebb4f26579724d8e241e7
-SHA256: f01d92068b3a06917a6d4e7976204d1129b8e6490dc062c028de528b8c7c1f7e
-SHA512: f23a9f982d1ef4bbc0a26ab9ebdc9d27c45dbfa4a6681df5cb62e1c7a835fc1a1fb953817024f23e52608b03f2f1cb9fc7be4f593be2b2dc76e576cd5dfbfa77
+Size: 1062608
+MD5sum: 7ef0b2443e5648486eb4732a54b0023d
+SHA1: a35c61fc3abef54445a33527ddf38856dc4fd368
+SHA256: 1501e1ce62096925b8eaffa12da556504f3158cc845c62fd13d25f7fd7493d03
+SHA512: 0d712f11f8a9988e8b56bc45437b801baae1558aeb6b6f739bb52227d883718a69bff1337f1c22e7a2f4d4b10b2d98c8cd36f89869a5eb6d8106486d3a794029
 Description: 完美的使用原生灵动岛展示系统通知等...
 Name: 灵动通知iOS16-正式版(RootHide)
 Author: xybp888
