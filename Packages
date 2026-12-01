@@ -189,11 +189,11 @@ Installed-Size: 936
 Conflicts: ru.domo.cocoatop, ru.domo.cocoatop64, cn.zqbb.cocoatop64.inject.roothide, zp.cocoatop64.unject, zp.cocoatop64.unject.xina, zp.cocoatop64.inject, cn.zqbb.cocoatop64.relaxin
 Replaces: ru.domo.cocoatop, ru.domo.cocoatop64, cn.zqbb.cocoatop64.inject.roothide, zp.cocoatop64.unject, zp.cocoatop64.unject.xina, zp.cocoatop64.inject
 Filename: debs/cn.dao.relaxin.cocoatop_2.3.3.1_iphoneos-arm64e.deb
-Size: 294746
-MD5sum: 5d01582eed616e186c5d16063e1d631a
-SHA1: 0879e53275afd3b0fab0d269dc2de58b3b8af29f
-SHA256: 880daabe87c88e4403df324e557b05fb25409be12d2cc14512dc4111ddca4a75
-SHA512: c4ac747a3e31d9450509e02fae75a808d82f2735f3096f4a31dce1ea3b3d1cc90718980db54191e1217b31065cc9286edf693f2de0c0afec6f642efbf51a0f01
+Size: 214648
+MD5sum: 4022dd6b423b555ac5953c7b9992bd68
+SHA1: aa6ab0883934979b301a480e1aff2897cc268756
+SHA256: 3fc545f7c23094d5b3abff969a5306b9a37383c22bb8dfc25f6feac991704140
+SHA512: b0d91ffe86013eb0ee8891dfdb8d08db940568f47871e84f02d3475cb4fc7be1da68a33e2b5bfc834132e9ce1ba4c31433243af08b6e0fb1706614aa507b6d5d
 Description: CocoaTop64 进程查看，基于真皮版定制：中文翻译+UI微调+更新图标等。
 Name: CocoaTop64 中文版
 Author: Domo, SXX
