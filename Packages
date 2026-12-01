@@ -267,6 +267,25 @@ Description: 从“设置”>“通用”>“关于手机”页面检查您的UD
 Name: 查看UDID
 Author: iCraze
 
+Package: cn.octoforce.squidextender
+Architecture: iphoneos-arm64e
+Version: 3.7.4K
+Section: Tweaks
+Maintainer: SquidForce, Backup
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
+Conflicts: com.squidforce.squidextender,cn.octoforce.squidextender
+Filename: debs/cn.octoforce.squidextender_3.7.4K_iphoneos-arm64e.deb
+Size: 2648204
+MD5sum: 4c44918d122da9f142a6f1f8c498929a
+SHA1: 951a5e8d4854edce7fa12122fb11151ea5f3dc84
+SHA256: bdfb8b3e328ff1173c61be1d663ca4ce980658970cbc932b6724470f0e82d084
+SHA512: ca3760754a40394d7ec07d945a659ca24cc49636b450efdedbfa4f607f20e26317a20d976e7bd172f073150ce8be083419362d3dc9c9b73e769c631775cf5d2e
+Description: 沉浸式、高度可自定义的键盘增强插件，会在键盘上方增加工具栏。
+Name: SquidExtender VH
+Author: SquidForce, Backup
+icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
+
 Package: cn.zqbb.3dtouch.inject.roothide
 Architecture: iphoneos-arm64e
 Version: 2.1
