@@ -3768,6 +3768,28 @@ Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/js.json
 
+Package: com.sini921.pscamera
+Architecture: iphoneos-arm64e
+Version: 0.0.1-6
+Section: 越狱插件
+Maintainer: PoomSmart & SINI
+Installed-Size: 600
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.sini921.pscamera_0.0.1-6_iphoneos-arm64e.deb
+Size: 21868
+MD5sum: a7e906e327418cfa062868192bdf1b4b
+SHA1: 48fc90f45e950212b4b86581beef6536cb2fc563
+SHA256: 8c6510b4e665ae19a448497421ce09518135b7ee87f2de3c3e248735279756e1
+SHA512: 8bd6ca4d9efc2f8dd02ea465ce2029b616a88133a3b5ab61f638cad4dbd00f4d4f28f3c3f600dafa78a4e0af810e31d4f0aa3374d5423c523351184d7cecfd8e
+Description: 系统相机App简单优化
+ * 相机全屏模式、双击切换镜头、禁用快门声音：开
+ * 暂停恢复按钮、快速开关手电：开
+ * 录制显示毫秒：开，时间格式 HH:mm:ss.SSS
+Name: PSCamera(roothide)
+Author: PoomSmart & SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/pscamera.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/pscamera/js.json
+
 Package: com.sini921.quickactions
 Architecture: iphoneos-arm64e
 Version: 1.0.1-5
