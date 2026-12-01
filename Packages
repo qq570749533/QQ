@@ -1662,11 +1662,11 @@ Section: 嗨-系统
 Maintainer: Spark
 Depends: mobilesubstrate
 Filename: debs/com.dao.snowboard_1.5.37-Beta4_iphoneos-arm64e.deb
-Size: 244914
-MD5sum: 65f6f605cb0f0a0c6fb172ba3d9c481e
-SHA1: 64a3f475088d5bfc4fce8470c1aa457f8e1319ae
-SHA256: 3ffd101aab245c58a118b9eeb86f6a8647a50390e8e289c96a1ada56246fc855
-SHA512: 4f28211496e0e8e1be5352aa002d583ff793dd307de00652e06eb53f7eab54f20a1c6ea487a51850942840af071f6001e0067ed406842131cf5dad420de498fd
+Size: 153994
+MD5sum: 1ddaa849e80060d3e11fe43ce936f312
+SHA1: a3cde7aa2f70e2521f781d4ec5c4a0b7f0a52f6d
+SHA256: acc175d785181d400b78870f43bda86f9cd5b7337c2eefab370ddda59aab1b20
+SHA512: 0ee9a92df77efb44549ed83c6090a1f59231d20d72881edcf5d82edff3b087fdedfb3c7e9c3f8635e70f243961383dc19044feedcd15513f3705ddc46de1c461
 Description: Snowboard主题引擎！roothide主题路径：[jbroot]/Library/Themes
 Name: SnowBoard(RootHide)
 Author: Spark & Dennis D. Bednarz
@@ -2008,11 +2008,11 @@ Maintainer: 航
 Installed-Size: 856
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: debs/com.hang.keyboardeffects_1.7_iphoneos-arm64e.deb
-Size: 266216
-MD5sum: d100eae54be7ed958ea2d79d97751df3
-SHA1: 7cb6786137a70c04808cb4eda0237c8900b2afe4
-SHA256: a8ca7c7ceadce7c8a1a110f2fc0989a66c372fca9a9f9d901542b7fbb585bec5
-SHA512: de97ba02b87713f5e64ef7662bcfde029410417885d958e40acffa40a88229aa243a1541c65e772a7b678f295975f3a5f79a2e89d264159c5a6e39f3f6326bfa
+Size: 168964
+MD5sum: bcd704c1e29c166acddf15b91d2075ef
+SHA1: d451b2179e110bad0019cc02f62b471d1a9191f3
+SHA256: a6a990a62db4677a14547c205a60b86cba7e9512ae9942d93cd2c529ff2a023b
+SHA512: bdfec564d14f6b3cd2f925b6bd2c21cb9fa1c444d0a07fedd859c88b68989190e0fef798258dcaa504af1ae1d54af6f08f6ce1bc6dcad1f987cffb54b2312873
 Description: 原生键盘圆角与沿圆角轮廓的彩色发光点击特效
 Name: 键盘特效
 Author: 航
@@ -2133,11 +2133,11 @@ Maintainer: Huayuarc
 Installed-Size: 1424
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: debs/com.huayuarc.sneakycam_2.2.5-1_iphoneos-arm64e.deb
-Size: 221970
-MD5sum: 36fdaecab155ffb1deb6d6869e979f26
-SHA1: ac7bc3924718b1f291215a81edecf869e6fe7aef
-SHA256: 15c3724b95f4eb59ac14316d24545b8dab36864638f6b0aa84420dc7cb3ae8ed
-SHA512: 886313b09f101e5e5f0ccdee7aa608e2a1e3122aeb668233a5f2bf143fafbdaf43dfaf1eacf5bc09ed20eaaf3c0bbbe8f65f0fcc249d31327550911eb4be3447
+Size: 132704
+MD5sum: 5b26f531a4c8833bcd07fc5b75b057db
+SHA1: 05506f26480586bc08a5b358ae7e914fd41878ce
+SHA256: ac2e46c55a2b1c5ca337a639ba3a1c9f7a2863755aa5a56f65b319eaa6f21774
+SHA512: 21ccf0ea53ef9c931522907137a996bd4d25986606a35a71a384327894dbedda53061fd4458a1e8aee19aac049c097a786fefa3f68b533cae40402d4a1c42717
 Description: iOS 16原生SneakyCam为多巴胺无根和RootHide构建。 SneakyCam 是一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。控制中心CC模块可一键启用/关闭。视频或者照片默认保存路径：/var/mobile/Media/Camera。
 Name: SneakyCam 隐私相机
 Author: Spark
@@ -2496,11 +2496,11 @@ Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
 Conflicts: com.gilshahar7.exacttimemail, com.gilshahar7.exacttimephone, com.gilshahar7.exacttimemessages
 Filename: debs/com.lclrc.exacttime_2.0.4_iphoneos-arm64e.deb
-Size: 19658
-MD5sum: a352d8ccd3c2b9f1f9f78792086d8cd1
-SHA1: 60798d8692beb836d85587a717794b8d2bb3be2a
-SHA256: 1d0fca920a907dbe29c32ad48ffa2791030456efdbe4eef0b0820b217f6a1578
-SHA512: f4de0e80442e5bf621072588342f6a8b613547cf16555f93c68cd757807128898cbbc63c4d179c11cea9741d94d1ceda5cb50470114ce4b817252691019edd12
+Size: 17664
+MD5sum: e42040e5e77d26decd5cd59588d65689
+SHA1: c7351cbf9d74b7a691116a5f1be222e3ce890e11
+SHA256: fe172cb32db4ccf6c0cb1e40a6edd50ebcdf17a6614b9dc6a982cd0cbe5224c4
+SHA512: d54e29d350fb79613f948c4a181e3538ef3b4587f991ea443911ccf349cceb2f701d4a3b8719dddaed87e42c8816df6690fbbe3ef5ab5cef924b1b1b6a6a4219
 Description: 在通知中显示准确时间，闹钟中显示剩余时间。
 Name: ExactTime通知时间
 Author: gilshahar7, SquidForce
