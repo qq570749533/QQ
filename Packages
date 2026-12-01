@@ -3751,19 +3751,19 @@ Sileodepiction: https://sini921.github.io/repo/sileodepiction/liquidglassswitch/
 
 Package: com.sini921.lockscreenhelper
 Architecture: iphoneos-arm64e
-Version: 0.0.1-20
-Section: Tweaks
+Version: 0.0.1-21
+Section: 越狱插件
 Maintainer: SINI
 Installed-Size: 732
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
-Filename: debs/com.sini921.lockscreenhelper_0.0.1-20_iphoneos-arm64e.deb
-Size: 34130
-MD5sum: 3d474717a60cbf88457444ec9faa3f5a
-SHA1: be5ebbd6360305d9bcb9a01d5881f434abff3b38
-SHA256: 86b0e5138dc85ed77ca1e74319aec114fbfd12244661f01890f291d90760927d
-SHA512: 188b22cc9bd032c0f76b157063a6abae45c5b522d895aea79d74d0c29db4cf3a0194c421b585f7b9a5ebe906bfc91bd2b82da637f03d1c7bccb1d5fb908f11dd
+Filename: debs/com.sini921.lockscreenhelper_0.0.1-21_去设置页固化默认.deb
+Size: 38306
+MD5sum: 3f32a6b9040b669b8c7294c14d82fe04
+SHA1: 361fb5e6f9e3e82e1a0110ca7f11b28339fa3233
+SHA256: afe7ee3291b184f3b0ffe30b5e5b4850cc6c6a378d580ae8f13a0b578a12990a
+SHA512: 0ed7ea9b4ddd715da50ad9ef0238c78c0115f13c287a25007843cc83bec6bb1a37fddb7baff349f812d9d378b50a27462cf94589ffdfe06f9f0a195e1e00bcca
 Description: 锁屏界面相关的简单优化
-Name: LockScreenHelper
+Name: LockScreenHelper(roothide)
 Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/js.json
