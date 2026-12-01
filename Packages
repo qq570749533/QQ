@@ -2368,11 +2368,11 @@ Maintainer: iosdump
 Installed-Size: 764
 Depends: mobilesubstrate, preferenceloader
 Filename: debs/com.iosdump.memorycontrol_1.3_iphoneos-arm64e.deb
-Size: 100028
-MD5sum: 5b6d20fc7b4ced073988d42b3babe4ca
-SHA1: 7af103e543fc8512752f74d675ab49177057e81f
-SHA256: 7c1e08ed374eeb2c2af3526c680d50b36633ef6c2d06d46f0629ff85596b2caa
-SHA512: 532834a0e8bc9c3aac53945a216aae205830f65a3477ea601bc864b371ad51f8f4903016d5b62f8b34bf07a35370a2d55a6e1b160266c3f873efba750d09f1d2
+Size: 100688
+MD5sum: b308444ce2d213badc3ad2cc99965ddc
+SHA1: 0092749d38c04d22a8db20e388d54fd7fa4697b5
+SHA256: dc65f5b8a8ab382b58299eccf2b639c6f2877a85b3e8d6644ab4275bd14c90d2
+SHA512: fc6308ccf6af7a416cd2362508d1508fdcf304ae30709637fa1ab5c544c0ffa205a2a5152bcdbc7dac27ab75111819e5ded3ee5acedb58b84c00f2b23d64d528
 Description: iOS 14-17 进程内存与优先级调整
 Name: MemoryControlX
 Author: iosdump
