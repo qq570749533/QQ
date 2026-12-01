@@ -3656,6 +3656,25 @@ Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
 
+Package: com.sini921.liquidglassswitch
+Architecture: iphoneos-arm64e
+Version: 0.0.1-9
+Section: 越狱插件
+Maintainer: SINI
+Installed-Size: 660
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
+Filename: debs/com.sini921.liquidglassswitch_0.0.1-9_iphoneos-arm64e.deb
+Size: 200784
+MD5sum: 0b622d250fbb64d2fa6b788ccdd3ba24
+SHA1: be2f9159ed27ddfefbb3afeb7a2421922f3bc562
+SHA256: e65753db5da4e1a5ad841014054ad142dca1d782611466b8c60ad09e716fcae8
+SHA512: 4a39b39e8b637e476492dc2771f1ff80c4709589d99ffe459f8d4d347e21fbc021c2fff51d88b9f3b993e642784b13e3e7d18203a222a5e00836e06f9708850f
+Description: 液态玻璃开关
+Name: LiquidGlassSwitch(roothide)
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/liquidglassswitch.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/liquidglassswitch/js.json
+
 Package: com.sini921.lockscreenhelper
 Architecture: iphoneos-arm64e
 Version: 0.0.1-20
