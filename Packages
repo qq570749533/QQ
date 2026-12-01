@@ -4209,6 +4209,23 @@ Name: sileo头像旋转
 Author: liuf <1602389262>
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.explosiveicons
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: Wes
+Pre-Depends: rootless-compat (>= 0.9)
+Filename: debs/com.wkk.explosiveicons_1.1.1_iphoneos-arm64e.deb
+Size: 8920
+MD5sum: b8d0fe850dabca60762d051b293bc052
+SHA1: f2587d454dedbeb8aa1acd40fd60f83e0ddbe290
+SHA256: 32d63fdec74798f4a36394b501dac64f8ebbd289c8eb863ed4b30aabc000d860
+SHA512: 93319ae776d77860a52f52063a432c7d5276aea27258789ea862e28d636dc6302254870878f6cf99f012c794d142a31088098af9e790f3a57a4befe89ac910a2
+Description: 炫酷吊爆的图标卸载动画，不支持在atria上启用，已汉化。
+Name: ExplosiveIcons
+Author: Wes
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
 Package: com.wkk.folder4
 Architecture: iphoneos-arm64e
 Version: 1.3-0
