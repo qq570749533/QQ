@@ -3910,11 +3910,11 @@ Pre-Depends: rootless-compat(>= 0.9)
 Conflicts: com.squidforce.hidenotificationbadge
 Replaces: com.squidforce.hidenotificationbadge
 Filename: debs/com.squidforce.hidenotificationbadges_0.0.1_iphoneos-arm64e.deb
-Size: 2922
-MD5sum: ac6fa4981ff1e2477057c53f67408d6b
-SHA1: 7d17d3fbdddc9662b52205df722c823c101b0881
-SHA256: 6c41df55cf8de26df4a3da70fc5198aa172aa846f2c37a7980a742ce4f1c6d62
-SHA512: 073a4fc21eab5615c806b1e585295aac36e4316ae3cab176eb3bc94ea93416c8ba9d36bde4d20f582857143a91e5f35b98f12e8c10fd6d6c1db597ea95e46f76
+Size: 2832
+MD5sum: f4d75e0250d89433218c4d6652c7f705
+SHA1: 1f787334df3f51e9d7850a4c92a939672df63c22
+SHA256: 9596346c033d965a4b03ed8adf558d783866692a6bf3a188d8040dae02afc429
+SHA512: badf2295e7a3c61111142673505fa038f50978a6f3e0a7962758613f2e2a7cbbcd8cad48f0e9a1d3b9db9999ff86446e1c4bd02133438655ad448a15ebe254bc
 Description: 隐藏推送通知图标右下角标
 Name: 隐藏通知图标右下角标
 Author: SquidForce
