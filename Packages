@@ -1861,6 +1861,27 @@ Tag: supports::roothide
 Name: Fix Repair System Power
 Author: doimty
 
+Package: com.dvntm.fbos
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: dvntm
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.dvntm.fbo
+Filename: debs/com.dvntm.fbos_0.0.1_iphoneos-arm64e.deb
+Size: 3300
+MD5sum: a14978ad5d02cf9b1efa7edd33b6fb60
+SHA1: d4800369ea42c2f923a1a7b73ecd8a5768d5df0c
+SHA256: 75cd51cc799b09cb662c22ceffa1d1f4414cf37de5e350b5a4be8f9305fb0e81
+SHA512: 497440682327d8d242f5d8ca68343dbc5620d01b6eef4357ae7e451003099a8ea3284982cd01d3c5718e9fab7f957afb614fda259ef3100bb921cf04a4942e5e
+Description: 文件 App 仅显示“浏览”选项卡并隐藏底栏。
+Name: FilesBrowsingOnly 精简文件 App
+Author: dvntm
+Icon: https://TrollStoreX.Github.io/sileodepiction/FilesBrowsingOnly/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/FilesBrowsingOnly/js.json
+
 Package: com.dvntm.oledkeyboards
 Architecture: iphoneos-arm64e
 Version: 0.0.3
