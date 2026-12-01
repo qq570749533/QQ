@@ -267,48 +267,6 @@ Description: 从“设置”>“通用”>“关于手机”页面检查您的UD
 Name: 查看UDID
 Author: iCraze
 
-Package: cn.octoforce.squidextender
-Architecture: iphoneos-arm64e
-Version: 3.7.4K
-Section: Tweaks
-Maintainer: SquidForce, Backup
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
-Conflicts: com.squidforce.squidextender,cn.octoforce.squidextender
-Filename: debs/cn.octoforce.squidextender_3.7.4K_iphoneos-arm64e.deb
-Size: 3819582
-MD5sum: 750b74b30ab3d5c6162a2d70f18b25c6
-SHA1: ff229edbca42c6fdda4d336ec2601268c845cc18
-SHA256: f9241e2b2440f9e80bfe0644e984991835cc8c961356c1da8da3155abc5732b7
-SHA512: 51733ff209f343227b8b1b1584804dd7dece095737bb53898580dc506164a0b21ca3c885ce2a0127f8f58bed6ebffc95f0f0efc5298af3dfb9ff0bebad4c6a4e
-Description: 沉浸式、高度可自定义的键盘增强插件，会在键盘上方增加工具栏。
-Name: SquidExtender VH
-Author: SquidForce, Backup
-icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
-
-Package: cn.octoforce.squidgesturepro
-Architecture: iphoneos-arm64e
-Version: 2.7.6K
-Section: Tweaks
-Maintainer: SquidForce, Backup
-Installed-Size: 6620
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Conflicts: com.lclrc.squidgesture, com.lclrc.squidgesturepro
-Filename: debs/cn.octoforce.squidgesturepro_2.7.6K_iphoneos-arm64e.deb
-Size: 2773332
-MD5sum: 0fe6d3dd45ecfa1a46db87755741e14a
-SHA1: 251a548d8219986fa9ffd4c219a5c3b778c00749
-SHA256: 02668b4ee31a7f649bb4c5bf4b10a82708b1ec99da795a0dc1815c10faa6e237
-SHA512: bac38b4edbdf2ab4b8fa94f7fbe07169c7e4be2ab48e3fa3dc639d86d4b9935961a892c8359e19c1d637cbf4087b39c7da5e16a374c04ba11aa6c5419995eeb0
-Description: 一款手势增强插件。专业版支持将多项操作聚合到同一个手势，并以面板形式展示；后续还会支持动作流。
- * 触发方式
- * 底部边缘手势：逻辑和系统应用切换手势一致，根据滑动距离触发不同操作。
- * 状态栏手势：单击、双击、长按、左滑、右滑。
-Name: SquidGesturePro
-Author: SquidForce, Backup
-icon: https://huayuarc.github.io/icon/SquidGesture@2x.png
-
 Package: cn.zqbb.3dtouch.inject.roothide
 Architecture: iphoneos-arm64e
 Version: 2.1
