@@ -3466,6 +3466,25 @@ Sileodepiction: https://sini921.github.io/repo/sileodepiction/vitreux/js.json
 Author: 一个人的冬季
 Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
 
+Package: com.sini921.appstoretroller
+Architecture: iphoneos-arm64e
+Version: 0.1.2-11
+Section: 越狱插件
+Maintainer: SINI
+Installed-Size: 1580
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Filename: debs/com.sini921.appstoretroller_0.1.2-11_iphoneos-arm64e.deb
+Size: 847512
+MD5sum: 4a0a82330c7af68762c1462eb8f637d4
+SHA1: dca954d4717202931907063f8aa2ab7317acc01b
+SHA256: af329ed0a2ec18504d3004d0fdcb68a06f64b9f733a5cf4b82d2f3e6cae62cec
+SHA512: 037aac4c188c3c3a3bfbc020af73f38861638b406820f960a577bef6627cf71aaee3c2b1260ec10ebc28cdcd04909fc81db470eed00246657d049ae7ec1ee28e
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Name: AppStoreTroller(roothide)
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/appstoretroller/js.json
+
 Package: com.sini921.batterybuddy
 Architecture: iphoneos-arm64e
 Version: 1.3.5-14
