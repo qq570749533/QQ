@@ -3996,6 +3996,24 @@ Name: 主题盒子-Roothide
 Author: Mao
 Sponsor: admin@25mao.com
 
+Package: com.test.appusagestats
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: Apelin User
+Installed-Size: 207
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/com.test.appusagestats_0.0.1_iphoneos-arm64e.deb
+Size: 26980
+MD5sum: 43b9e82f25417ae8cf4573b117b0eb84
+SHA1: 401c70609130498a20d1fb67a690bc7ac1d1b136
+SHA256: 29fb41ccb009b726b41454c18e878a23aa3a1594da1aef2373e4eda53190036b
+SHA512: 989f79094b5f9683661562f4a82b35c3e95cbb4e2b3830d629383d34cfce9747f57d5f77ed13d9e5fa72520e6eaeb13d51373e148046f6896c9c3851f18638ba
+Description: 统计所有应用的使用时长，支持日/周/月/累计查看
+Name: 应用使用统计
+icon: https://huayuarc.github.io/icon/appusagestats.png
+Author: Apelin User
+
 Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64e
 Version: 5.0.1-6
