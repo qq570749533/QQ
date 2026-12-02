@@ -571,11 +571,11 @@ Maintainer: 0xkuj
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Filename: debs/com.0xkuj.safarix_1.9.9.1_iphoneos-arm64e.deb
-Size: 136486
-MD5sum: 12f37d7045541b7b32b075c97a36ec37
-SHA1: 3e55436eb4a8a89fe81413c30a05029731d46ef2
-SHA256: 08db9914a3e1d0e6b9a1dce829e6838a4529716f6e8677d267de6511380a95e4
-SHA512: cc07f5b4499a8870574f9423bdee0015595deb38c85d6a0fd92a20812549fcfd647b7b197ed430d9f59d4cac609368bb7ab97edf1ff4fc06571240d764eafec5
+Size: 136482
+MD5sum: 11104bbeb0625d1b6853320617badba0
+SHA1: 8d8888a64789c500c2f1d95dba8f10704b7ab97f
+SHA256: ae8b821eaf45a12483ea67dc76444aad72d825461740aa4ff1017035511bede5
+SHA512: e0e813b5f7c1da9ddfab18d488943fea7edad3c0324f7d4bea92faeed2a8e558b05d3602c3613f3e9d45b3491c01062b40244ea5e6165cb19eec2ad09c98ffe3
 Description: Safari 浏览器多功能增强插件；源内有汉化包；SafariX后期加了验证，不能改包名。
 Name: SafariX-New(RootHide)
 Author: 0xkuj
@@ -1712,11 +1712,11 @@ Maintainer: SOPPPra
 Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
 Conflicts: com.creaturecoding.shuffle, com.trappledestek.ikset, pro.ikghd.iksettings, xyz.cypwn.settingswidgets, org.mr.settingswidgets, com.trappledestek.settingswidgets, com.sop.settingsrevamp
 Filename: debs/com.dao.settingsrevamp_3.0.1.1_iphoneos-arm64e.deb
-Size: 421774
-MD5sum: 09fc51c802d3ac2e215a8f0ba41f3f80
-SHA1: c2d75e4389d1ac9520da0d1f211485a4583a4bac
-SHA256: db13df53b657eea9c8cbdca6f6eb7d1010a4a71304deb7ef04b58494d7339da1
-SHA512: 5e6eb47e584c5cb67aa9bb2223ae84a9c90801e00d4aaf028de3509f913b4e5679d1fb6bbd4979f9e2bd3e69dd8799205a05d6b4e379ff128283f31581a5827f
+Size: 421594
+MD5sum: 234e151b286fbbd28c4626a11bde9c30
+SHA1: 7fa29ead5493689277fc8ba5b8ccfe4a16368cd2
+SHA256: 103cffab7382b104672e89b6de442df6120450dead3b958a66be67c999285edb
+SHA512: 960e3fbe3c72faafc46dd086a441007bb74343db4be5c0ec03d3bfa008c00aabc80e0a643279acdb537bc70b7402c2b8fd2722a61812dfe50c6e69ab0e4b6055
 Description: 设置自定义、归类插件。
 Author: SOPPPra
 Name: SettingsRevamp(RootHide)
