@@ -2482,11 +2482,11 @@ Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>=15.0), firmware (<<26.0)
 Conflicts: org.thebigboss.sleeper, com.joshuaseltzer.sleeper
 Filename: debs/com.joshuaseltzer.sleeperx_4.0.0_iphoneos-arm64e.deb
-Size: 181702
-MD5sum: 4c6fee2c67fbd20253db449cf6b0d5a8
-SHA1: beb4ecda69627e0c5e15bac48b569ba049eadca2
-SHA256: e870e7f967446eefc605433efd7bb800cb51df356cf926eaa73ef81973db5480
-SHA512: 6ec4ace7550bcd4dd22353075621a90242011e1614a97b28514fc1361528b70fd65dbeec5e2f7238110411faa06eadfd5a2a12627cabed52eb5595134c72d1bd
+Size: 181722
+MD5sum: 4a57bded13e90c85192b366042db7b91
+SHA1: 01fc56d71210373db6da71df8acfca5a50a07ea7
+SHA256: ea7e34a0fb7a9e8472c38cfda9caac763c2e3a2290cb12b218abcfafa6119e67
+SHA512: add06d55abadd5344164c2eb83f47138c33c48dcbb78e88458c3a18d38a4b267bbdd810f83cd76d3f4b11e244acfd48f1651b5c96cc7bf6cf9c7b9868f0d2df6
 Description: 使用SleeperX设置自定义贪睡时间、跳过闹钟等。
 Name: SleeperX
 Author: Joshua Seltzer
