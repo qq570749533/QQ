@@ -4810,11 +4810,11 @@ Installed-Size: 792
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.opa334.ccsupport
 Filename: debs/com.yan.ring_1.0.2_iphoneos-arm64e.deb
-Size: 40108
-MD5sum: 0b38f66f0a1faf45e1f01f4e7033f090
-SHA1: 795aa242b494b33d252d93f71f2cfdb144ef389f
-SHA256: cf8a44de9c8de27653cfd2b9846642ab7910b71fc16928b61902fcb33b2141b0
-SHA512: 54b4ecb7824d58707fb3051f33dc3242a88670ec1fc18d51416b659b0b9de2b059eceec39dbbef16d0939fe05243a29e9224195541f17ac99909704124594a39
+Size: 44210
+MD5sum: 6705f6b945c577c86bc32e86d0a917dc
+SHA1: 9dd5630b5fb0ac847ee12f785b68dcd6884f534f
+SHA256: 3fd5f85284a0323b4f3d40bc72047cbfaffbd52bc0726a75d66d1bd34ce07d19
+SHA512: 32863619e784f1b7a1b85f5a66926abf7ec7d44d6b068f572f05af7815469f52a74d87d65bf80e3c63c9ba159da4467f3856ef6f3c0a19bdce84cf7ffccec9a9
 Description: 轻松管理您的铃声音量！
 Name: Ring
 Author: yan
