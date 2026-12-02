@@ -2219,11 +2219,11 @@ Maintainer: Huayuarc
 Installed-Size: 1424
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: debs/com.huayuarc.sneakycam_2.2.5-1_iphoneos-arm64e.deb
-Size: 132704
-MD5sum: 5b26f531a4c8833bcd07fc5b75b057db
-SHA1: 05506f26480586bc08a5b358ae7e914fd41878ce
-SHA256: ac2e46c55a2b1c5ca337a639ba3a1c9f7a2863755aa5a56f65b319eaa6f21774
-SHA512: 21ccf0ea53ef9c931522907137a996bd4d25986606a35a71a384327894dbedda53061fd4458a1e8aee19aac049c097a786fefa3f68b533cae40402d4a1c42717
+Size: 142708
+MD5sum: 6091317b0756854ff2473e1d813057e5
+SHA1: 575cb5c1de1e8558663a891f3bcb17ecfe119e2a
+SHA256: 376ecbd1530b1de87ca0359b09eb868cf71ef66b6c160562b30d42747972ef6f
+SHA512: 20dc4e24c33ed4658f1ad684e0446997a5701047c8739a22f880420c576674f51bf708d7fa783f80db33edeb53df4dfa69d08f4c89de4b38a867e80735fd4f60
 Description: iOS 16原生SneakyCam为多巴胺无根和RootHide构建。 SneakyCam 是一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。控制中心CC模块可一键启用/关闭。视频或者照片默认保存路径：/var/mobile/Media/Camera。
 Name: SneakyCam 隐私相机
 Author: Spark
