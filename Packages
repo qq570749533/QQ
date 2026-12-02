@@ -920,24 +920,6 @@ Name: NoPassAfterRespring (Safe)
 Author: Brend0n <brendonjkding@126.com>
 icon: https://huayuarc.github.io/icon/huayuarc.jpg
 
-Package: com.brend0n.nopastedfrom
-Architecture: iphoneos-arm64e
-Version: 0.0.1
-Section: Tweaks
-Maintainer: Brend0n <brendonjkding@126.com>
-Installed-Size: 152
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: mobilesubstrate
-Filename: debs/com.brend0n.nopastedfrom_0.0.1_iphoneos-arm64e.deb
-Size: 5888
-MD5sum: b5aa9978c742daf8c9cb61990549e630
-SHA1: d0396f8787f36a511e08e386cdf96018d81e3595
-SHA256: b5d69274dd4a8fdd837f0d2c0eae553813851d016ea618c8c041088c77d964f9
-SHA512: dc2d7183f3c0cc7758bbd3cfde47afa1cb1565e474784780766e2441fe996889992435d4404020b3f5d59539f6b47ef42978e66853e2246759f2d8e45cf4a270
-Description: 没有“XX是从YY粘贴的”弹窗提示
-Name: NoPastedFrom
-Author: Brend0n <brendonjkding@126.com>
-
 Package: com.brkr1.tweaks.betterccvpn
 Architecture: iphoneos-arm64e
 Version: 0.1
