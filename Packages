@@ -5314,11 +5314,11 @@ Installed-Size: 788
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 13.0), preferenceloader, com.opa334.ccsupport
 Filename: debs/lilliana.reverie_0.0.3_iphoneos-arm64e.deb
-Size: 113914
-MD5sum: 8883842739a835ef144bac62a23ec7a5
-SHA1: 29846e634f8d8869c4720a0d671ea450ba23c5b0
-SHA256: 860d0de2f7b833c6ad11056c876edc9e4e0a07bd6100c8269cc3350ca83e47f2
-SHA512: 6b8543c0d77fa8e49dd56dd6601145ae3b9d4b61aa7d0ed901552d37145c6ddfa0d7b8545f4d3a71409d062e5623e55f3a47ecb01c7e3b55a02d5cddbc373111
+Size: 113844
+MD5sum: 31e928b10545dfecb1a376171f4d7e98
+SHA1: e7b6992a697aa42104f7166571cddd81d9f47106
+SHA256: c6e032e19e774a8bc5b0ebd0e69931814215201aaafc67214b2ce670f3b0af48
+SHA512: 84c2fa3031599689821c0937404722934e9b17bbd2530d9333f14d760cda05390a1327dc8ee26d941fd91a3b0bee17e713f09e331879302535045c14be089092
 Description: 当电池电量不足时，将设备置于休眠模式以节省电池。上调音量三次即可退出休眠模式。
 Name: Reverie
 Author: Paisseon
