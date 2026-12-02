@@ -982,6 +982,23 @@ Description: 系统计算器预览计算结果
 Name: 计算器预览
 Author: 一个人的冬季
 
+Package: com.ccdatarate
+Architecture: iphoneos-arm64e
+Version: 1.1-30
+Section: Tweaks
+Maintainer: 一个人的冬季
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
+Filename: debs/com.ccdatarate_1.1-30_iphoneos-arm64e.deb
+Size: 141496
+MD5sum: 2a6bfd78da3479e4c08fa032ab679647
+SHA1: 9dcf2a2ef486674685460bd21b0d8160d640b1d8
+SHA256: 8cb56422aadd120f73dbbf219932fead831fdc0c7eb0f33c9e3cb5ba70f4d82b
+SHA512: 5ecaa5cc69362f77d520466604a7f215da06547a39d96285eaa27985b70727c78525eb74a617e8c9124b6c3bf58d635d02475471a62343a216e66e822723a4c4
+Description: SIM切换和5G/4G切换
+Name: CC数据速率切换
+Author: 一个人的冬季
+
 Package: com.ccdnd
 Architecture: iphoneos-arm64e
 Version: 1.0
