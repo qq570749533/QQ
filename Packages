@@ -2418,12 +2418,12 @@ Section: Tweaks
 Maintainer: iosdump
 Installed-Size: 1160
 Depends: mobilesubstrate, preferenceloader, unzip, com.opa334.ccsupport
-Filename: debs/com.iosdump.zone_2.1.0_iphoneos-arm64e.deb
-Size: 444996
-MD5sum: 5798464d2147d23e7ef04533b13f2e76
-SHA1: 9a87e17dc66b7e267a510eda0859a5f9ff06b9a7
-SHA256: cb7e80340bf145e15e67d37134807ed522ccbdae00e8df50d9e62dd360bc19c9
-SHA512: ca8fdc5777c8e303e98492cdf3b71ee974f4f36137e48f255f407ce5e1cf2e56464e0e117033e7ed5ddfd448555580388ea7b0d6510b1d0533faf47b1b44a19d
+Filename: debs/com.iosdump.zone_2.1.0_探针诊断版.deb
+Size: 244066
+MD5sum: 2ff80082402bb3211a84b78d9848d15b
+SHA1: 2aaf2b9b99ff3ab52c236ea92e8bcfd7bcdfa792
+SHA256: b3109dde47c924bdc95a864e6cada356fbd99e768fee5e79ffe44036c0e068da
+SHA512: 0bd51831651f1b0237f2c367cab594c5883d3f365a12b144f1f7ada9e3c93cb9a5dcd09f9dcf9fb721e9b06db162b7383e98ecbf12f5a561f43c9e1b98faf848
 Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
 Name: Zone
 Author: iosdump
