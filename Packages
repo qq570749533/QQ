@@ -3611,11 +3611,11 @@ Installed-Size: 7028
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Filename: debs/com.sini.vitreux_1.4_iphoneos-arm64e.deb
-Size: 270196
-MD5sum: 90b0353c1cf3c31e2a47103f22d67bcd
-SHA1: aafd82d2b6a008f9cbd6626cdda567fecff8a48a
-SHA256: 2c365f7cccd6bbafbb444f1246acd4d492c54a00a98fd84eeb8677993a7dc2d8
-SHA512: c84eb3ce771ba470e3bb6713c5bff2ad69d664a5c7da23521668522069357cfac7790e53b2ee996af02ea8b540c57242abb32f4cd3261afeaae83de8c7a345a1
+Size: 343328
+MD5sum: 33f7e5e9d38e420aab96a41a66313e06
+SHA1: d45a41e783ce15534866c28718fc72c5e689dfa2
+SHA256: 999e08c7ac9a88959bbecaaaefa0cbe9c6e4373a5df1ecff4300af81373f3783
+SHA512: 4790c3ecf237e11979f2bc937210bc3154df9244677731fcdcac8eaff0587c2b50c90ae748fe5bf908ee7d7db902c4d7bb0faa1bdb0d23cab073be3e2d1e5fc1
 Description: 仿iOS26液态玻璃
 Name: 液态玻璃
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/vitreux/js.json
@@ -3933,11 +3933,11 @@ Maintainer: SINI
 Installed-Size: 600
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.sini921.quickpowerbutton_0.0.1-39_iphoneos-arm64e.deb
-Size: 95614
-MD5sum: c453198debe3108f1000bc68806a157a
-SHA1: c533a372d89f7dbfc03803ace2fd0d4ae52911fe
-SHA256: 03c69a200f3d122abfc0ff1b69a19b2d732d73fa102337fd402c8985823b6980
-SHA512: e3919957a0e16149f111bd0f76851ecb3cfe5b1da8206e306d9d1c57c8ee95961e6004d12bab3556eb402144cb468204b326aa6552f6d4ca3a2c12ec47d44172
+Size: 160650
+MD5sum: 551773a82d1632e00e95d9105eda94ba
+SHA1: 85829e5a72f5c0c61f982fd86b853df291f7182e
+SHA256: 6f081db65d585c1dd0c1a3e5c040788c551d1d6c1210e528a3c964efb72c193e
+SHA512: c3c82ccaf8d87ae41f38448d93c674757a0df9a23f066e7abe80474be57266efc858624f5f36c5eb21c3f64b7c82e9f1d9b5de0811ed94c95c350e1cdddf7ad0
 Description: 在锁屏界面手电筒与相机中间添加一个快捷按钮，点击后弹出电源选项
 Name: QuickPowerButton(roothide)
 Icon: https://sini921.github.io/repo/sileodepiction/icon/quickpowerbutton.png
