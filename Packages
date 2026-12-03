@@ -3468,22 +3468,21 @@ Sileodepiction: https://sini921.github.io/repo/sileodepiction/autofillfix/js.jso
 
 Package: com.sini.ccrespring
 Architecture: iphoneos-arm64e
-Version: 2.0.0-1
+Version: 2.0.0-9
 Section: Tweaks
-Maintainer: Mr.Zhang <mr_zhang_00@163.com>
+Maintainer: Mr.Zhang
 Installed-Size: 192
-Depends: com.opa334.ccsupport
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 13.0), com.opa334.ccsupport
 Filename: debs/com.sini.ccrespring_2.0.0-1_iphoneos-arm64e.deb
-Size: 32280
-MD5sum: 4a25c707fda925ef5bce00dc0921bde7
-SHA1: b4e88a8cd0145e2dfc49cbdb9e9ac28b69477b60
-SHA256: c50772b170a1734949de5fea3412e8b71ac939b7e919c7108c5703878f03c52e
-SHA512: a6aec46bbb44a155a45580e4937a6914b234ad9592751ae64a7d73733bef7432d13eb3a7b16c363d2d2d7d1b7a50fe0d3431a49d54bdddd9d78e671060a12451
-Description: 控制中心注销模块
+Size: 108494
+MD5sum: 96f4c38bffff9949e03636c2bd5c7f35
+SHA1: da6424a26677c7561f7d6262ddc46f6dc89d3a12
+SHA256: f6428d776bc3bb730627268fbb2421e193dd7fe1550de9fc0388e5b96a9c55fc
+SHA512: d53f647bd11cdde7dc6c1d2759893e3061f0f140333f920c6f2b6e827cc618fa5b61ab4b8538619419591fb32fc9e219c3617580f9b929c2d94a56c0b22e177c
+Description: 控制中心快捷电源菜单（休眠/注销/重启/关机/安全模式/软重启/重启用户空间)
 Name: CCRespring
-Icon: https://sini921.github.io/repo/sileodepiction/icon/ccrespring.png
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/ccrespring/js.json
-Author: Mr.Zhang <mr_zhang_00@163.com>
+Author: Mr.Zhang
 
 Package: com.sini.filzaswipeselect
 Architecture: iphoneos-arm64e
