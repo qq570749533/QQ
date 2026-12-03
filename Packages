@@ -4077,20 +4077,20 @@ Sponsor: admin@25mao.com
 
 Package: com.test.appusagestats
 Architecture: iphoneos-arm64e
-Version: 0.0.1
+Version: 1.1.0
 Section: Tweaks
 Maintainer: Apelin User
-Installed-Size: 207
+Installed-Size: 248
 Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
-Filename: debs/com.test.appusagestats_0.0.1_iphoneos-arm64e.deb
-Size: 26980
-MD5sum: 43b9e82f25417ae8cf4573b117b0eb84
-SHA1: 401c70609130498a20d1fb67a690bc7ac1d1b136
-SHA256: 29fb41ccb009b726b41454c18e878a23aa3a1594da1aef2373e4eda53190036b
-SHA512: 989f79094b5f9683661562f4a82b35c3e95cbb4e2b3830d629383d34cfce9747f57d5f77ed13d9e5fa72520e6eaeb13d51373e148046f6896c9c3851f18638ba
+Filename: debs/com.test.appusagestats_1.1.0_iphoneos-arm64e.deb
+Size: 55860
+MD5sum: cb21ef3e5f8a65c8af69e4dc29543a2f
+SHA1: 9b343145df0da5c5e1fca92f99517a16f1f808b0
+SHA256: 0b96f6e0274dd96ec8ae66bf798a16d66f3f7e5750045b0d5628a5a116b73878
+SHA512: 850124d7b5857923aece772f6ab5b9b89d9caeab8a35a6f9be7f7a7abc5e70977919483bc905e1ee8b3447d57ac571a5ab7511dd5104e28e967b95c55efa0772
 Description: 统计所有应用的使用时长，支持日/周/月/累计查看
 Name: 应用使用统计
-icon: https://huayuarc.github.io/icon/appusagestats.png
+Icon: https://raw.githubusercontent.com/livyu919/app-usage-icons/main/icon.png
 Author: Apelin User
 
 Package: com.tigisoftware.filza64bit
