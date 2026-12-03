@@ -4311,11 +4311,11 @@ Installed-Size: 1036
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader
 Filename: debs/com.wkk.boardswipe_1.0.0_iphoneos-arm64e.deb
-Size: 34652
-MD5sum: c5fa0717dc4851dec1a35c64cc55cd88
-SHA1: 279b9e0c79f1fb3fbb4bb47c5c3c8247ce7d00c7
-SHA256: b55c1ba0fa5b12756572c32b15c72bba39264ed006b0c1729dc398dd7753c5ba
-SHA512: 0fa29b348ba8c39b9bcd58b054ec59c77ace97a154acdb97d17086c8a7289389364fcd032a49426ccda331080e0fd5f74fb2a09b2a33b37a95735371e9f1efee
+Size: 33014
+MD5sum: 88a92477c1e0134c7b34fc07fd380e6d
+SHA1: fe87f2ede0fefeeb01eade7d5eaf9290e718c39b
+SHA256: 75056df2dbcca2484ae7e3af71ba99b937fe5eea25d5598c836e1cb246823cbe
+SHA512: 0b468b23e863d87dabbd4a10edec41274a904c165b6953000af2ae38a4a200bc67f1651ceb2ded0590c19c29e7c210bee4aba3604ce32a0ca71942bc5802f2f1
 Description: 向下滑动以关闭键盘，向上滑动以切换键盘，已汉化。
 Name: BoardSwipe
 Author: AnubisTweaks
