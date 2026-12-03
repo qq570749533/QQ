@@ -2685,6 +2685,29 @@ Depiction: https://repo.lenglengyu.top/packageInfo/ghallownetwork.html
 Sileodepiction: https://repo.lenglengyu.top/packageInfo/ghallownetworksileo
 icon: https://huayuarc.github.io/icon/huayuarc.jpg
 
+Package: com.lenglengyu.passbyccs
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: 控制中心
+Maintainer: lenglengyu
+Provides: com.lenglengyu.passbycc
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
+Conflicts: com.lenglengyu.passbycc
+Replaces: com.lenglengyu.passbycc
+Filename: debs/com.lenglengyu.passbyccs_1.0.2_iphoneos-arm64e.deb
+Size: 126542
+MD5sum: 0e1bded26eacfbef4f58366a8110ff32
+SHA1: 711131023d2df541e3fc761af830c0c19215c1c1
+SHA256: c33cecd857d056c2473eb4d655094cc69a3aa335b62fe96ebe5d6a840599578b
+SHA512: f6cd3fddd4dc39c0dc0a0be07361a9c330c2f3bc0bf9ac1c04b12c100a3584ff0e79441e4b88831c8a7bfe0e7a1af46cea1d524d4a036d802155c01622d1189e
+Description: 控制中心模块，临时绕过面容，绕过密码解锁，修改为 FaceID 图标。
+Name: 临时绕过面容 PassbyCC
+Author: lenglengyu
+Depiction: https://repo.lenglengyu.top/packageInfo/passbycc.html
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/PassbyCC/js.json
+icon: https://TrollStoreX.Github.io/sileodepiction/PassbyCC/icon.png
+
 Package: com.libxinji.reset
 Architecture: iphoneos-arm64e
 Version: 1.0.0-1
