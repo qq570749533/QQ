@@ -2679,6 +2679,24 @@ Description: 模仿27系统状态栏（兼容 Single VPN Wi-Fi 变色）
 Name: iOS27状态栏
 Author: 半生年华&yaowell&Benja Guo
 
+Package: com.meo.awemenoads
+Architecture: iphoneos-arm64e
+Version: 1.6-3
+Priority: optional
+Section: Tweaks
+Maintainer: AwemeNoAds
+Installed-Size: 104
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/com.meo.awemenoads_1.6-3_iphoneos-arm64e.deb
+Size: 18948
+MD5sum: 393b0ab6fa817e96ceee16779609e5cb
+SHA1: 4d956e8e322961004ed1ff20d43344cf0488fc02
+SHA256: c2ee2f9ce4f2f74bf9830e7478193935fa6e50d5caf5394af94f284915d3e0a3
+SHA512: b7d0cfdc287b58cfa4ada952197313c23c20040640b6842660dbe6577705d8779c5a4c921b93991e9e5a0c0ba4e74e3cd29a5c465bbdb5179d90287ff02ece1e
+Description: 仅供学习交流，请在 24 小时内自觉删除。
+Name: AwemeNoAds
+Author: AwemeNoAds
+
 Package: com.minis.cclighttime
 Architecture: iphoneos-arm64e
 Version: 0.1.18
