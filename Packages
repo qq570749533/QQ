@@ -3756,22 +3756,20 @@ Author: alias20 & SINI
 
 Package: com.sini921.folderpro
 Architecture: iphoneos-arm64e
-Version: 0.0.1-39
+Version: 0.0.1-41
 Section: 越狱插件
 Maintainer: SINI
-Installed-Size: 1524
+Installed-Size: 305
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.sini921.folderpro_0.0.1-39_iphoneos-arm64e.deb
-Size: 1109178
-MD5sum: 6c9a6f2de4729207cf5c72ef8b9845d0
-SHA1: 0e072833c44446e2ae5a9d4b0fbabbd43a1c6153
-SHA256: df133856788ea861489a812993b66f751aeb45b5f1e7ccbbe31561920fcbc951
-SHA512: e44a6d8d881f7e4ac28f9e912c669be62f86fa071d861fde26f45ae8c1654b7271a7f63f67b854ff1eb097fb5951e8d50754ede81fdab9dd360231c38a0b3ac8
-Description: 文件夹简单优化
+Size: 83886
+MD5sum: 077cbe24d7d5927ceecc38b0051527b6
+SHA1: cc0a3df6222e409f117db84339949349bbb86a4e
+SHA256: 5015c6a55d2ada154262061c24a9e7f52b89ce2b50c1a57f8936f2d795e956c5
+SHA512: c1855183353ca0c45fca0639b174600f817d572754186d1fbd97a8c40b885a98e4ef3ce63c0e27a60c3edbe093675cc814d4d8c94a16bda7df856bc3e862296f
+Description: 文件夹简单优化（固化真机配置，已去除设置页入口，安装即生效）
 Name: FolderPro(roothide)
 Author: SINI
-Icon: https://sini921.github.io/repo/sileodepiction/icon/folderpro.png
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/folderpro/js.json
 
 Package: com.sini921.freepip
 Architecture: iphoneos-arm64e
