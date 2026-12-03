@@ -1022,17 +1022,17 @@ Author: 一个人的冬季
 
 Package: com.ccdatarate
 Architecture: iphoneos-arm64e
-Version: 1.1-30
+Version: 1.1-34
 Section: Tweaks
 Maintainer: 一个人的冬季
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
 Filename: debs/com.ccdatarate_1.1-30_iphoneos-arm64e.deb
-Size: 141496
-MD5sum: 2a6bfd78da3479e4c08fa032ab679647
-SHA1: 9dcf2a2ef486674685460bd21b0d8160d640b1d8
-SHA256: 8cb56422aadd120f73dbbf219932fead831fdc0c7eb0f33c9e3cb5ba70f4d82b
-SHA512: 5ecaa5cc69362f77d520466604a7f215da06547a39d96285eaa27985b70727c78525eb74a617e8c9124b6c3bf58d635d02475471a62343a216e66e822723a4c4
+Size: 189316
+MD5sum: 2190603e8d96d596db858251b1a7d443
+SHA1: 6482baa0282abcaebb63a5d77422ec5c03a9fc38
+SHA256: 852e034b6985902a8ec10bcc2f4a0ea313698c1646232e0ce035c20e7683ddc8
+SHA512: 57812416ace991e9f3e2e1e0c53357c03e9bc8676a7ef9baf2130dd2efd959fb381a2cc3c50dc1cd6e259261d7a77b5cc8fa70430c90f1ab8010f33f68ac6146
 Description: SIM切换和5G/4G切换
 Name: CC数据速率切换
 Author: 一个人的冬季
