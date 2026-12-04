@@ -4555,6 +4555,24 @@ Name: 系统键盘圆角
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.keyboardcatx
+Architecture: iphoneos-arm64e
+Version: 1.0-3
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 924
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: debs/com.wkk.keyboardcatx_1.0-3_iphoneos-arm64e.deb
+Size: 173590
+MD5sum: aa55e089e43db08c5cd14d5ccf80007e
+SHA1: 1a96c8cd9963b948c2b90d829179d8198ed0fb7e
+SHA256: bbdf3bc9d8803c0ad482abf382a66360efba90fbf78c78137880ab1e5ea5cd95
+SHA512: 583b3ef8bac8ca74b635e8e9af7f857d24bc66e5f76dc9466eca971ac886b2c16ea351e3cb0728b06f848cf5b66297dd46c8bf84d6bfd339c655fcb0b1428a2f
+Description: cool
+Name: 键盘小猫
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
 Package: com.wkk.lstimeseconds16
 Architecture: iphoneos-arm64e
 Version: 1.0-1
