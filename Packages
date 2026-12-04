@@ -27,11 +27,11 @@ Depends: mobilesubstrate, com.opa334.ccsupport, preferenceloader, cy+cpu.arm64e
 Conflicts: com.jaysuen.ccflex16, com.jaysuen.evocenter.arm64, com.jaysuen.evocenter.arm64e
 Replaces: com.jaysuen.ccflex16, com.jaysuen.evocenter.arm64, com.jaysuen.evocenter.arm64e
 Filename: debs/EvoCenter_固化默认配置_4.2.0-beta.1.deb
-Size: 701456
-MD5sum: df4b2ae244d8b3254bb2d0cc2d39388c
-SHA1: 9c9bbd8413fafb108efe18953d6e377f9c10a576
-SHA256: 24d0f573099d3a04891eaba312e0882074796eb442fbee7a52f16177d0a29b24
-SHA512: dc8205003a7fa3ea112e09f79c6b773f9306330369c07b692ac55adf331ad80109f309df21b671578be5618b664d3da702799101895d200a65bb7543ff26c75c
+Size: 895810
+MD5sum: b0f1973a835219ebd112cc3ccc2ce86f
+SHA1: 8cff7cde95771da6fea794ce6b4abd68c9636a8d
+SHA256: c69647b82c91d0bffbfd1c83383155903cffe2d2acebcb45b2bcf5144b748198
+SHA512: 3ce92a73d0aed364fac0a1c76c203e1c5f85f525fef50a377dc037f97ec121997288fbcd33fe2f54e92b9597258d2b1641341c28b67d477e2090c350f8f02dd5
 Homepage: https://eleveny123.github.io/evocenter.html
 Description: 为旧系统带来类似ios18的现代化控制中心体验。arm64e设备专用，arm64设备请下载legacy版本。
  调节模块尺寸、自定义圆角大小和控制中心背景透明度。
