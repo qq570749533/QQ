@@ -4216,6 +4216,24 @@ Description: 在备忘录 App 的右上角菜单里加一个只读开关。
 Name: 备忘录只读
 Author: unknown
 
+Package: com.user.autovpncontrol
+Architecture: iphoneos-arm64e
+Version: 0.0.7
+Section: Tweaks
+Maintainer: Liv
+Installed-Size: 193
+Depends: firmware (>= 16.0), mobilesubstrate, com.huayuarc.vpncc
+Filename: debs/com.user.autovpncontrol_0.0.7_iphoneos-arm64e.deb
+Size: 33116
+MD5sum: e1b341396eb80ab3cd8a3143dacc0727
+SHA1: 9c04bf66b2a185056458c5d68801fd082636892d
+SHA256: 6ad8464f488157b5c1ec49d943097fcd8b9259fba69491ddf9b197526e2f5e57
+SHA512: e95aa635c8e019cb805960ac964b58db7f4448e6e741e770977d82bdb0a69730c7dd1b7cf223d6ff6126cf74af9ece5adf6830d167043a4a3dea826980fe1072
+Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
+Name: Auto VPN Control
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Author: Liv
+
 Package: com.valo.reader.tweaks
 Architecture: iphoneos-arm64e
 Version: 1.0.0-1
