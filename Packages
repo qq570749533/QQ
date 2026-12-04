@@ -5436,21 +5436,20 @@ Description: iOS 16-18的自定义锁屏快速操作、应用程序和快捷方�
 Name: SpringBoardAction
 Author: Banana
 
-Package: com.edgeglow
+Package: iya.iapple.siri
 Architecture: iphoneos-arm64e
-Version: 0.0.2
+Version: 1.1.11-1
 Section: Tweaks
 Maintainer: 一个人的冬季
-Depends: mobilesubstrate
+Depends: mobilesubstrate, preferenceloader
 Filename: debs/iya.iapple.siri_1.1.4_iphoneos-arm64e.deb
-Size: 431104
-MD5sum: 5fa432b6a0a20d8835174d7243bb33e9
-SHA1: 5eae64020cc3b967f370463e57bcb99793a5eeb6
-SHA256: 954a09c9731bfc308c8dd8ff0a9deec34adf4d5c48ea7ca6d545f10b0bcffd9a
-SHA512: d531d71a484f077396d5e06fed28aa345f4383df4bb5bf9753c6a362a4887737e4530227fc04eeaedbb5ed1b3504c91b13432bfa71c91e4c8e50311d7e5271db
-Description: Siri边缘跑步灯仅发光
-Name: EdgeGlow
-Author: 一个人的冬季
+Size: 363376
+MD5sum: a971ff93a82c5a1540db83af8baf9cb5
+SHA1: 9985c5bf2fb7fb98260d3f8a224b80f4d70b503b
+SHA256: 67da36de5e4dd3dc528d115b5ca7686814c7736702791a75d8860ef4b47e5e9b
+SHA512: 22cc9ef9b51e3561024d08c08542d47d1de6f0bee8ac5362e28a0a178771e3b60e546d49404cc521ef7ba16367fa74c3198de5e588b0861b07be608c80ad3d58
+Description: Siri边缘运行发光，保留原生球体
+Name: LiquidSiri
 
 Package: lilliana.reverie
 Architecture: iphoneos-arm64e
