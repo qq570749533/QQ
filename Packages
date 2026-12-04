@@ -2287,6 +2287,24 @@ Name: SneakyCam 隐私相机
 Author: Spark
 icon: https://huayuarc.github.io/icon/SneakyCam.png
 
+Package: com.huayuarc.vpncc
+Architecture: iphoneos-arm64e
+Version: 0.1.0
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 200
+Depends: firmware (>= 16.0), mobilesubstrate, com.opa334.ccsupport
+Filename: debs/com.huayuarc.vpncc_0.1.0_iphoneos-arm64e.deb
+Size: 33050
+MD5sum: b9a8c3897e1cb6140f420325812e075d
+SHA1: 6a12909c78f3ca40b41b7700625254dc3b585980
+SHA256: a79f0fce51bbb0926327a8a0697db8f9f5b2b021811f18c2a3e7863e20cee15d
+SHA512: d64d1e598d1a987b3dde7a906dccbf27e08295324d26d13da538a73097a9ee1faca50d00a5c60421bd3612c2b3dd8ca15e386de55a9b3884529bb731c80ce716
+Description: 从控制中心切换并选择系统个人VPN配置。
+Name: VPN CC
+Author: Huayuarc
+Icon: https://huayuarc.github.io/icon/CustomVpnIcon.png
+
 Package: com.huayuarc.wifipro
 Architecture: iphoneos-arm64e
 Version: 2.5.5-1
