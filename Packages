@@ -1420,20 +1420,23 @@ Icon: https://raw.githubusercontent.com/curtinlv/PKCUpdateLog/main/img/pkc_4_135
 Package: com.custom.ctclient.donk
 Architecture: iphoneos-arm64e
 Version: 5.0
-Section: 软件优化
+Section: Tweaks
 Maintainer: donk
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/com.custom.ctclient.donk_5.0_iphoneos-arm64e.deb
-Size: 937400
-MD5sum: ec6cbb232306988441b27e2ea4e0b538
-SHA1: e1ae85f5ed5b53605c6c9b435d69f25a1a48fe44
-SHA256: 4cdd7105e32e0ff9b89d3afc58ae0a4743fddd7ff60202365ea8a0000edcb776
-SHA512: 9c7dcd0a4d7fade992eca7b4d94c15420ab27199529b5edc25896a574fc52f48364742571263fee653d80ec8de34e9d489cec6b2738a9fc53c3c2bbc06837e3b
-Description: 中国电信整页重构：首页换成清爽盖层，只留话费、流量语音与常用入口，开屏广告与原底栏一并去掉。
+Size: 385492
+MD5sum: dbbc930abb4e5df32c1d0db31f565b11
+SHA1: a0d9c67985c8b344fbc153b3a245cb81d897c2bd
+SHA256: 3350c44e78aedf859bf716b881faa0ef407848ba8027f297e8e6b5716a751e03
+SHA512: 7708310938162c4e6a9af6116398813e873c1939f55a4855d51cf5a597a6be62aea0378daa672f07a6d643c20a1ad2dc720dbe1f2ef5ffea6803c9b2cac622bd
+Description: 话费修正：账单欠费时首页标签显示「欠费金额」（原误显示「剩余话费」）；
+ 每次进入首页清除 1 秒节流并重新抓取话费数据。
+ 中国电信整页重构：首页换成清爽盖层，只留话费、流量语音与常用入口，开屏广告与原底栏一并去掉。
  - 话费账单：主卡大字显示，点按直达详细账单
  - 流量语音：双半卡并排，实时数据自动抓取
  - 常用入口：搜索、服务大厅、客服、充话费直达
  - 原版切换：右上角一键互切，原版顶栏搜索旁带圆环的「新版」钮切回（PS：个别机型不显示切回新版按钮，点击搜索按钮旁空白处也可切回新版）
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Name: 电信优化
 Author: donk
 
