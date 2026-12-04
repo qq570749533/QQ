@@ -2595,17 +2595,17 @@ icon: https://huayuarc.github.io/icon/luzhi.jpg
 
 Package: com.lclrc.cccalc
 Architecture: iphoneos-arm64e
-Version: 2.1.0-roothide
+Version: 2.2.0
 Section: Tweaks
 Maintainer: gilesgc & paisseon & lclrc <xuanhua880@gmail.com>
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
-Filename: debs/com.lclrc.cccalc_2.1.0-roothide_iphoneos-arm64e.deb
-Size: 94362
-MD5sum: a938deb75b690eb0de473eef202f4e9a
-SHA1: f5876cb35ad8903c96a068fbbbe23c73d065e6c3
-SHA256: 805b18616d30dfb77f0569548d64b8a9e7cbbcfa1092649a600e14b1d46e568a
-SHA512: 9eb676c0c6fc11c12b0792d90ea3806e88715a16fa6a64fd30c4f25753ba9575df64f193ecfd4589364439e6baf2c92162a2890c2f3351c0ed757a6cd7862b81
+Filename: debs/com.lclrc.cccalc_2.2.0_iphoneos-arm64e.deb
+Size: 109876
+MD5sum: d4ae00b25d2853ad353697c66daad292
+SHA1: ab26ff772c76159afe4eff0770411d10dc4fc83f
+SHA256: 98336b16500386ffcc45696f92494cc7bcaca689284786c36ca8f89477932bcc
+SHA512: 0eaae783489a340234ffecec35cb86c985756c1129a5b3aa90f8a710c26e625f10a7a974c36aecc15932ef8478c5096bbc19b09efa90b11ffe2894efda78e09d
 Description: 把控制中心的计算器变成真正的计算器，而不仅仅是复制上一个计算结果。
 Name: CCCalc
 Author: gilesgc & paisseon & lclrc <xuanhua880@gmail.com>
