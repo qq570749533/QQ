@@ -2780,20 +2780,20 @@ Author: AwemeNoAds
 
 Package: com.minis.cclighttime
 Architecture: iphoneos-arm64e
-Version: 0.1.19
+Version: 0.1.27+roothide.1
 Section: Control Center (Modules)
 Maintainer: Ntonia
-Installed-Size: 244
+Installed-Size: 252
 Depends: com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.minis.cclighttime_0.1.19_iphoneos-arm64e.deb
-Size: 33112
-MD5sum: a3402c73e5063f4d504302f99876a51c
-SHA1: 071fad2e3e4f9aa3e8cdf28f0986486bd8848b75
-SHA256: a1fb2d7a165c60690fa7fe958a36e1dc0e2bc654dee90ef2f9e9855fec3664a3
-SHA512: bef3bd850f094faa769468d8a06281bedaa3e93564d37f46606b736664fdc8adb124e8a444ec52d22e1de39534ced0473087b985d42d9c0eaa1911c0de6af3f2
-Description: 自定义多少时间锁屏控制中心模块
+Filename: debs/com.minis.cclighttime_0.1.27+roothide.1_iphoneos-arm64e.deb
+Size: 41152
+MD5sum: 7c4beb379e8679e62f44c1f881b35e23
+SHA1: 55758813f9e116d9331336ecb85647da04c3812d
+SHA256: c4976a02c8f69329f9ed4d8929eada954c6c883761a1e1b0e80dde11ec2d3b10
+SHA512: f56790ba1e117a9810aea93e403b4a6211dcf92ea7b98e4a580a2df1f2221854ecba9ef6d7846dfb29fffbedaff1f1a23ac9676d272c31175036861e795b693c
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
 Name: 自动锁定cc模块
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
 Author: Ntonia
 
 Package: com.minis.lockscreengradientclock
