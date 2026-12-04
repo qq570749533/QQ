@@ -242,21 +242,21 @@ Name: AVPhotos照片视频画中画
 Author: MiRO 来了老弟
 Icon: https://huayuarc.github.io/icon/avphotos.jpg
 
-Package: cn.llld.dndmyrecording
+Package: com.wkk.dndmyrecording
 Architecture: iphoneos-arm64e
-Version: 1.2.1
-Section: roothide修复插件
-Maintainer: 来了老弟
-Installed-Size: 196
+Version: 1.3.3
+Section: Tweaks
+Maintainer: gilshahar7, 0xkuj
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
 Filename: debs/cn.llld.dndmyrecording_1.2.1_iphoneos-arm64e.deb
-Size: 5194
-MD5sum: faf45f13fb40dcfe907b1c571a1b8c24
-SHA1: 32974faef751a7cb62b2f23e83668acf32423617
-SHA256: 2d0df4fd436c124b3ac9b1917cb2948dc02d2ff16c9f268814a7ee23134cc70d
-SHA512: 804651e7ca3b03a6b616de8e8488a6ec74146f25a9ac12d8408e127750aee93f1479cd1744dea62d2ab29182d8b1f2ab167fb90efa61fc97658352684250c2f0
-Description: 手机在录屏时，自动开启勿扰模式
-Name: DNDMyRecording录屏勿扰模式
+Size: 14490
+MD5sum: ce525051432280471cfabfe2643bc7fb
+SHA1: 80f7170b1388bd9c377d31c1a9d2ec5913d15b4b
+SHA256: dc5220e7e57615ae4607cca005cf8ab9f4e2da9873bcffddd5ddfafc4c322e30
+SHA512: be8a1dcae01061e35b004c098c4d376f6716c1fc061fd977169da1d323378238e30c52d18436cfe558ab194200cdbf250b0f4a9c913061f423b830fe3d70ed0b
+Description: 录屏时自动开勿扰；停止后撤销勿扰并切回录屏前的专注模式
+Name: DNDMyRecording
 Author: gilshahar7, 0xkuj
 
 Package: cn.llld.ql
