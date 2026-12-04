@@ -1690,6 +1690,22 @@ Description: 仿iOS18，在锁屏通知堆栈中添加角标，显示组内的�
 Name: 通知组计数(RootHide)
 Author: 0xkuj
 
+Package: com.dao.reverie.daily
+Architecture: iphoneos-arm64e
+Version: 1.7
+Section: 嗨-工具
+Maintainer: 刀刀
+Installed-Size: 160
+Depends: mobilesubstrate, firmware (>= 13.0)
+Filename: debs/com.dao.reverie.daily_1.7_iphoneos-arm64e.deb
+Size: 7722
+MD5sum: e6b48bce7768c9af6deb7a79f6e16dfe
+SHA1: 230b98181053ab56ac42d74ef41d9d6647403e07
+SHA256: 628469aef2fd31f65546c5924339d4e7b1d082232a8634bcb3b4ea7a550d32c5
+SHA512: fff7c498a7eef22e3d44bbc3b4cd58c63391d7b487146e4e70f0f891f5cfa2c355f4d5812a9b6aa2d07843ef76e9cd4999484c5203a3c64e11b761a58c2a7e49
+Description: 固定每天凌晨03:00自动休眠。
+Name: Reverie每日03:00定时休眠
+
 Package: com.dao.reverie
 Architecture: iphoneos-arm64e
 Version: 1.1
