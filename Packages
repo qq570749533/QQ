@@ -3849,17 +3849,17 @@ Author: LacertosusDeus & SINI
 
 Package: com.sini921.kayokolite
 Architecture: iphoneos-arm64e
-Version: 4.3.3-14
+Version: 4.3.3-15
 Section: 越狱插件
 Maintainer: SINI
 Installed-Size: 3112
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
 Filename: debs/com.sini921.kayokolite_4.3.3-9_剪贴板_固化默认_zst.deb
-Size: 861220
-MD5sum: 72a90fed3770c203efbcbc3684769109
-SHA1: c8c738f00767c47cddda3bf8821c0e37746d6092
-SHA256: 2e57c1a0a7c8fcab610aa950427d08ab34ec08fcd689c2b6b48f00a9c33983f1
-SHA512: bde5d2aebcd25adbaade23d8200338b202af4ea4ae26653fbd77324049aecfd8d6bf4f0b55e82e60e797981295e662cd72eab3ae7d2b16ca2e4484ccf8e48200
+Size: 1517264
+MD5sum: 11de5c92137c3a77cc95e1867ecf6eea
+SHA1: a2919bac623e1fb0a8788d3b121f72a7d4dfae49
+SHA256: 292bdc7d5ead8bf544869d7a5c9d49fc7f454aeb2bbe5ffefb207a9f3ad49cab
+SHA512: baf0631b9871ec0e7bc6f858c00bd1d2efb56d4960047436ec42d0d910244b16a832cb6ade644b047d9ddca32966826723e886230e34f23cec84db967f3ad6af
 Description: 基于82Flex的Kayoko开源项目重新修改编译
 Name: KayokoLite(roothide)
 Author: SINI
