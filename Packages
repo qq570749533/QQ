@@ -590,12 +590,12 @@ Maintainer: 0xkuj
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Filename: debs/com.0xkuj.safarix_1.9.9.1_iphoneos-arm64e.deb
-Size: 136512
-MD5sum: 6a11025d9f5798228e953f7325729203
-SHA1: 7f13413b6f6e8ecf3d3a4e4ada16af0a6212fc0f
-SHA256: 79692337f68cd7f076997554a2fb98810d2c64a7d699d0066ce17db9365e92de
-SHA512: 33a42597dc3408a9b71f1f84ae6e50a0e5bfc297716f6c1872c507f339e3fc412d0e0ec4d818cf4e7705365529af96328fa571b31fdda4b063f32bce5e139b83
-Description: Safari 浏览器多功能增强插件；源内有汉化包；SafariX后期加了验证，不能改包名。
+Size: 135750
+MD5sum: cf8793701ffdee102568c8a1a2901a61
+SHA1: 5c4c44bb74fbae2a9e9d27441ec158f166e7cfcd
+SHA256: 0e62958c85368057b62f1aed49612381f4ee6907219386c8fcc007ae9ebe9a83
+SHA512: c2c4323a5ffb40f712b3c377cfb34ed6e1af0af0f44e5deef7997746aef60643840fa3561ca1ed9ef72479d03feac5c5231fde4867565e17d04ba810a0a80fc3
+Description: Safari浏览器多功能增强插件。
 Name: SafariX-New(RootHide)
 Author: 0xkuj
 
