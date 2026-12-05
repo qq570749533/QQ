@@ -3609,11 +3609,11 @@ Maintainer: sini921
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common (>= 1.17)
 Filename: debs/com.sini.senri_1.1_iphoneos-arm64e.deb
-Size: 171866
-MD5sum: a2c423db3b29c6572e1327bd943563f0
-SHA1: dff7166ea0f8c23f95a0a253a46318bf3513a325
-SHA256: 52d1ee50de3f6d9f84e50e52565944694847acbd2a01b3e51f730c88e8cf445e
-SHA512: 56e00ff232d7fe2d71228711ace9f8dd739685fddb41647f13855de2ded8ef36770810f142c896dc2237f2c84a0ba4d28eccc13606c044371788e0412d600b75
+Size: 112576
+MD5sum: 2bc786b1a573f46a9e0105215324de65
+SHA1: beae4610851b02cf8fc1c773ca66d0bd6bd6b184
+SHA256: fb4c6b4a8c248e8662c6a43350763d8d1c04af6691b186f6a66608cbaaa39d66
+SHA512: f5c5a265a22da957f88a83511bd794b608ac7332e8b14cc5d6c829f83dcdc546ce921f2bd00446418e1ade15de7735d952e88e6945eca942d27ed514fe1d23ad
 Description: 永远不要再丢失您的通知！Senri会记录您的设备收到的所有通知，并将其保存。
 Author: Antoine
 Name: Senri
