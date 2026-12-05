@@ -4256,6 +4256,24 @@ Description: 调整系统键盘按键圆角，让键盘外观更加圆润、简�
 Name: 系统键盘圆角
 Author: Tsangbaby
 
+Package: com.tsangbaby.stayput
+Architecture: iphoneos-arm64e
+Version: 0.2.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 428
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.tsangbaby.stayput_0.2.1_iphoneos-arm64e.deb
+Size: 83682
+MD5sum: babd77a1bcda767293a5777c386cb621
+SHA1: 65a5e43fad2a45734ecb252a18f702c0ca07b168
+SHA256: 9b51c28739a364fcf18dd2b88d8ad897b1100695c8bece4452bdf63ed3720674
+SHA512: d55fd97f92d38bc2d0fec8846e4a05c5c03a7355d865c5b772816d85a924093cbc8b85c10725667b7e61aee83db61de3ac7787da345f1f32429b1405d46ab2c8
+Description: 最简单、最方便的App Store更新拦截器——它击败了其他所有拦截器，而且没有设置可供配置。在App Store中管理所有内容（帐户页面→ 屏蔽更新,或长按App Store图标）。被阻止的应用程序从不显示在更新中，不计入徽章，也从不自动更新。
+Name: StayPut
+Author: Tsangbaby
+
 Package: com.tsangbaby.storeid
 Architecture: iphoneos-arm64e
 Version: 0.3.2
