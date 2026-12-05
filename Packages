@@ -3819,11 +3819,11 @@ Maintainer: Skitty & SINI
 Installed-Size: 408
 Depends: mobilesubstrate, preferenceloader
 Filename: debs/com.sini921.ersatz_1.0.1-2_iphoneos-arm64e.deb
-Size: 35062
-MD5sum: 1b2679a20d1c29a9b8c4e24f98ecf8a8
-SHA1: 987b7871d6cabea429f6a8caa5b8f60be01a1755
-SHA256: e1b2ebcbec98ef30ef7d5117687f49ea124439b7e5985b9b52009472747d4795
-SHA512: 7b30e2791065778145f34d071b83ed477c55d9eb8aeedb8af74ae69ce66b850d2c2fe0ffdc723e8ca7cecb586027645de8f76570477fb56e033a34dfde9d8cb4
+Size: 39004
+MD5sum: 5ed372916ef5e6e6bf4583b3f4c8302f
+SHA1: a704ed8b47c09cc9fe512acec8c8820c7f87e9aa
+SHA256: 5ec7b074e06505e5441b160eece08d47772674a223d4aaaa4efcd9f737c2824f
+SHA512: bc9da1715ccf5784b430ceff46e1b51a902bc387f93d28e44c0bc759eb0764d564f5e7d8071108799e230fa6509e7ab3fb6c5522915c43e83a88ce81ec336bb0
 Description: 替换系统范围内的任何文本！基于开源直接编译适配roothide。
 Name: Ersatz(roothide)
 Icon: https://sini921.github.io/repo/sileodepiction/icon/ersatz.png
