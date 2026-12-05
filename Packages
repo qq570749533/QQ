@@ -2392,6 +2392,24 @@ Description: 隐藏“设置-通用-软件更新” & “设置-通用-传输或
 Name: 隐藏系统更新窗口
 Author: iCraze
 
+Package: com.iiAXun.cameralevel
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: iiAXun
+Installed-Size: 184
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.iiAXun.cameralevel_1.0.1_iphoneos-arm64e.deb
+Size: 15156
+MD5sum: 2785f3061146a83484a3edc7204532ed
+SHA1: f9b540d3e0695b6a978b68151e31c25915392e87
+SHA256: ecf838f4fb76a2d9d80ed6d77cb814394217e8df18fb72ac139a17643da9b460
+SHA512: 706b0abaa7ec854bcb573e032d8d12ac1d6fdfb21048732995618b8d880ccddd7d4c78253527b35aa3513548f08487ce9c4a1d8fc9b49e28550fbb8dfd7f1f79
+Description: 为iOS 16系统增加相机取景框断线水平仪
+Name: CameraLevel ROOTHIDE
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Author: iiAXun
+
 Package: com.iosdump.airdrop
 Architecture: iphoneos-arm64e
 Version: 0.0.2
