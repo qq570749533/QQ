@@ -542,6 +542,25 @@ Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.holdcpu
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
 
+Package: cn.zqbb.inject.manager
+Architecture: iphoneos-arm64e
+Version: 3.3.0-1
+Section: System
+Maintainer: zqbb
+Installed-Size: 928
+Depends: firmware (>= 15.0)
+Filename: debs/cn.zqbb.inject.manager_3.3.0-1_iphoneos-arm64e.deb
+Size: 572050
+MD5sum: 2cbe4823a2fceb0ad545923efdc6026c
+SHA1: 43367451332618b0b5ebb91bced5f4b7e96e2d50
+SHA256: 02ddb625eb9261190e6b009adb73e9de038e70ad3d6673865825656d99680949
+SHA512: fccc1fda4829cd1a9878b53cefc53bf3d8fadf347c29ad315eb85e62a624f673d5684b3f1e6cb680b0c43bc94ce3aae2129babbd2fe18a59809a804be46a64ae
+Description: 配置RootHide的功能
+Name: RootHide Inject Manager
+Author: zqbb, roothide
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.inject.manager
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.inject.manager
+
 Package: cn.zqbb.stopautolaunchapps
 Architecture: iphoneos-arm64e
 Version: 2.5
