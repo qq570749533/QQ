@@ -2960,6 +2960,23 @@ Description: 在14 Pro系列中隐藏不使用时的动态岛的调整！
 Name: DynamicNotLand
 Author: Nathan
 
+Package: com.nathan.internalstoragesettings
+Architecture: iphoneos-arm64e
+Version: 1.1.2
+Section: Tweaks
+Maintainer: Nathan Senter
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.nathan.internalstoragesettings_1.0.6-diag_iphoneos-arm64e.deb
+Size: 23020
+MD5sum: b445789d35b5ec25b2c0fa3bd7e3c9b6
+SHA1: 075b1c240c0981ef62ae484e7391b944a4c59704
+SHA256: 20a261b7e629d0569f881fb73e9e7f501a8b5448c2782370eeb744b01fe06adf
+SHA512: 1e1c030e0c59a798c7845bfe02a607d2eba9d4d764577fefdfeedde803281eb36d81729a417efad490fb603e09447ead48b3422fc89c369ced6c7ef959968b02
+Description: 调整以启用隐藏存储设置
+Name: InternalStorageSettings
+Author: Nathan Senter
+
 Package: com.netskao.ccquantumultxswitch
 Architecture: iphoneos-arm64e
 Version: 1.1-3
