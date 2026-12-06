@@ -114,6 +114,25 @@ SHA512: efd7f9f98c4e6c70b7b6289444984424247fe303698014352b3eb9730adacb3ef5c295dd
 Description: 锁屏电池胶囊液态玻璃背景，仅作用于电池胶囊。
 Name: 电池胶囊液态玻璃
 
+Package: com.sini921.quickpowerbutton
+Architecture: iphoneos-arm64e
+Version: 0.0.1-40
+Section: 越狱插件
+Maintainer: SINI
+Installed-Size: 600
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/QuickPowerButton_blacktext_0.0.1-40.deb
+Size: 83016
+MD5sum: 94d37bec67456bdbe4dda824b00cfeea
+SHA1: 6632fbfeed53e88a2b699074ebc2007202ef5a8f
+SHA256: 6a1c9f5b9694db3aacb433c3f11797d7fb42d83e339555698f91a1a3e2aaa668
+SHA512: 32db309dda438bb7a2ad80004765323c5fe7b32dcb0494022f36dedb53aeeff232c3123d3897d283f58f43e07d5038c85e0d32472b60017421fb9ae96c9e23c4
+Description: 在锁屏界面手电筒与相机中间添加一个快捷按钮，点击后弹出电源选项；动作按钮文字改为黑色，关闭弹窗保留橙色，黑色字体
+Name: QuickPowerButton(roothide)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/quickpowerbutton.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/quickpowerbutton/js.json
+Author: SINI
+
 Package: com.nan.realitytmp
 Architecture: iphoneos-arm64e
 Version: 0.3.3-1
