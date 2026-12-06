@@ -3704,11 +3704,11 @@ Maintainer: SINI
 Installed-Size: 600
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.sini.quickpowerbutton_0.0.1-40_iphoneos-arm64e.deb
-Size: 92842
-MD5sum: 72cb1ca7eb4f93f2b2c10d4d9d00438b
-SHA1: 344fdbdab10e4e0949072c6de080545eaabe2386
-SHA256: 2be839327556590ea69ca179476bc2af99e9d54d8da3c197add1ce2f6db29d16
-SHA512: 58efbfaa4783ad781dabed1aa71572cae42c082fc16ca8b1a890f82c80a25c3680de51582f7bf1d24394b4348a6977f9047d9fe7aa8b871dc2d2b7bc042ff579
+Size: 82688
+MD5sum: c335c4f0df9a6fcbae28913b63f0f785
+SHA1: 47e60afa6aff258980d0329c0b0015db2df9a5c2
+SHA256: 23e804b93e16a8a4ec94a6c567946cc500837a7941ecdb45eaaf67c66ab6c99f
+SHA512: 60ea9ec2bd596088b5c955d4e1bb57d8661eb280057e8bd241a799deffe0e9775202ef02576cca545037aacf39156a37f34f6a23faf4c0fa7fac257e1ec1e760
 Description: 在锁屏界面手电筒与相机中间添加一个快捷按钮，点击后弹出电源选项；动作按钮文字改为黑色，关闭弹窗保留橙色，黑色字体
 Name: QuickPowerButton(roothide)
 Icon: https://sini921.github.io/repo/sileodepiction/icon/quickpowerbutton.png
