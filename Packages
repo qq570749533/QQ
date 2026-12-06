@@ -132,6 +132,21 @@ Author: zhaonan
 SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.realitytmp/js.json
 Icon: https://invalidunit.github.io/sileodepiction/default/image_fix.png
 
+Package: com.sini.vitpopupglass
+Architecture: iphoneos-arm64e
+Version: 0.0.21
+Section: Tweaks
+Maintainer: 一个人的冬季
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/VitreuxPopupGlass16_0.0.8.deb
+Size: 10524
+MD5sum: cea96f0280232800ff73729662bbf684
+SHA1: 61ccf083c0d1c9583ca87cc3efbed76a8ca0058f
+SHA256: 6f541536313ab2f17e431ddde8c28fe798e36ec968643ebf67108130a0e2ae0b
+SHA512: db57d02fdf41ea4fa8012d3e23f2c6e4924000d2af5056139b26838f7fcc4188387d261349e621e773de2ba62d0a8af3467180f31884d1887e124a2eee93c15c
+Description: 电源弹窗液态玻璃与动作胶囊。
+Name: 电源弹窗液态玻璃
+
 Package: com.wkk.xly
 Architecture: iphoneos-arm64e
 Version: 1.0-1
