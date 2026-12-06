@@ -3740,18 +3740,18 @@ Author: Kyle Howells
 
 Package: com.sini.vitreux
 Architecture: iphoneos-arm64e
-Version: 1.4
+Version: 1.4-1
 Section: Tweaks
 Maintainer: 一个人的冬季
 Installed-Size: 7028
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Filename: debs/com.sini.vitreux_1.4_iphoneos-arm64e.deb
-Size: 233436
-MD5sum: 9e765d745484aa33036aa3dfeda0ec85
-SHA1: 3492f5706eb45f552cb6b15ce2be7bb1ea0ae989
-SHA256: 5d6580cfcd2cda4da4c005aca81cf124a00e194290c0ecafc59c15efa3428afb
-SHA512: 380f11da60aab642e597ba414f9b6d8a22d8c9e7ef71be2e96bd047f98d4fff7fc9ddc993db38dec0df85e94775792801e998abd61df637f913e08a55c1fab7a
+Size: 233292
+MD5sum: fb4d1cba11a047ff904e55b51883bc0b
+SHA1: 966ded5e9a39cbf3e0a010e394fd9df0c375380b
+SHA256: 5491128a7fe5cdc366f14a7284b738473dc213eb3ed884300ecae365893e9210
+SHA512: dcf852addc5e9fa9190ceaf2c212cbaf4a995e35d8293ea1318dfa83a31d3b120c7de0fb4097f53a9c55130b3bdbdf797522da94ff98cddcb9cd998cf402a061
 Description: 仿iOS26液态玻璃
 Name: 液态玻璃
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/vitreux/js.json
