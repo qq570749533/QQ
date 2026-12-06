@@ -5985,6 +5985,23 @@ Name: Speedster
 Author: Hoangdus&Unknown
 icon: https://huayuarc.github.io/icon/Speedster.png
 
+Package: com.sini.vitreuxpopupopaque
+Architecture: iphoneos-arm64e
+Version: 0.0.7
+Section: Tweaks
+Maintainer: 一个人的冬季
+Depends: firmware (>= 15.0)
+Filename: debs/补丁完美.deb
+Size: 4748
+MD5sum: af1913f5f265a5fe311084fd61fefdc6
+SHA1: 6b17834b4da513aa0d5944cd30c9a9e48288d6c7
+SHA256: 5c2a48cb168158a16c805256b7b93ab12c89fb3c0440b143ba96ccfe1334680e
+SHA512: 356260465b7ea3e5577a5de2624d0af85ebd943be734c64d31ec522d50dbfa0c3117f8e62dfcd79a59a9c959b98b678aa05043657884b7dffe53282caa0bb05f
+Description: 让锁屏弹出的电源选项窗口背景变回不透明的深灰色。
+ 只管这个弹窗，不会改动手电、相机按钮和底部电池条；
+ 弹窗关掉后后台自动停止检查，不额外占用资源。
+Name: 锁屏弹窗恢复实心
+
 Package: com.wkk.coolapp
 Architecture: iphoneos-arm64e
 Version: 1.5
