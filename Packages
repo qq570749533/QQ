@@ -1526,6 +1526,26 @@ Description: 联通首页整页重构，粉红新版面只留话费、流量、�
 Name: 联通优化
 Author: donk
 
+Package: com.custom.pro.donk
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: 软件优化
+Maintainer: donk
+Filename: debs/com.custom.pro.donk_2.0_iphoneos-arm64e.deb
+Size: 87084
+MD5sum: c458c5b011681bfd07917d5593383bd5
+SHA1: 350520eadee135d5be784838cfa2e0e30cc16839
+SHA256: ac3647b3f44f36695d60eac01e5c0bb6f4925fa192f9f1c20663891746e7be3e
+SHA512: 369092567585fca68e3e199d896ea6f3ef17c9a7b557890e9bc00711e02d3e7d13a425a9ecff41c875c394263f9bc46228ad8a5af6a2e16fe6e4108ef0ab7a68
+Description: 彩云天气界面重构，普通版与 Pro 通用，简洁清爽。
+ - 新首页：定位胶囊、今日天气、三日预报卡片化展示
+ - 地址手势：单击切换展示信息，长按切换地区
+ - 天气提醒：保留最近降雨与明天降温提示
+ - 净化：移除原底栏、推广及顶栏多余按钮
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Name: 彩云天气优化-RootHide
+Author: donk
+
 Package: com.cydiageek.morelinesnotifications
 Architecture: iphoneos-arm64e
 Version: 1.0.5
