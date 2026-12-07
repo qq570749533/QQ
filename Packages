@@ -6015,6 +6015,22 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 Author: 季伯腾
 
+Package: com.kalert.tweak
+Architecture: iphoneos-arm64e
+Version: 5.0.2-1+debug
+Section: Tweaks
+Maintainer: tanxiaolin
+Installed-Size: 456
+Filename: debs/番茄全系通用_5.0.2-1.deb
+Size: 46682
+MD5sum: 258cdf76ee372e4c3ebe5933e9752c83
+SHA1: ff2bd5df2d3b3de8c4c2527e4445e0b114d9e7c0
+SHA256: 6d9db5c3500ab786dcda747d019da94487ae78a7e2565dfc1183aea6046612dd
+SHA512: fbafd46ad862de956bf0261b6427a23e33e12e0419133ad655393cb5a1c38b9ca86151bf09c3fff7e46621646886332c7f909329795eab92aeda289e10e093be
+Description: 解锁番茄全系应用
+Name: 番茄全系通用
+Author: tanxiaolin
+
 Package: com.swing.tiktoknocreatbutton
 Architecture: iphoneos-arm64e
 Version: 1.0.0
