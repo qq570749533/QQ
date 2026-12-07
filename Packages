@@ -5748,7 +5748,7 @@ Author: Nightwind
 
 Package: org.coolstar.libhooker
 Architecture: iphoneos-arm64e
-Version: 1.6.9-22+roothide
+Version: 1.6.9-26
 Priority: optional
 Section: Tweak Injection
 Maintainer: libhooker roothide port contributors
@@ -5758,11 +5758,11 @@ Depends: firmware (>= 16.0), firmware (<< 18.0), roothide
 Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
 Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
 Filename: debs/org.coolstar.libhooker_1.6.9-22+roothide_iphoneos-arm64e.deb
-Size: 116694
-MD5sum: 24be6411a1e003f507841c13b2849835
-SHA1: 9465b5324202b61914fcabfba4b9ba518f54391e
-SHA256: 131c3d81fed35131baf04440da6fb64ba8c7e11844c46be38545545faaebd909
-SHA512: 9a1c4336e0bac6f9ef1397794e4495b511801f6402e10570063e90e10a76578b0ff689c8fe2bb841daf3f1f5b6792a3e8276dc48970039f8f379eb920794c071
+Size: 42116
+MD5sum: ea6e455f09aa61d71328af9185b4bfdf
+SHA1: cd7fab18092492173e328fe20cc2d969c489f6e0
+SHA256: c541348e6bb77228d3be5133be60ee2f22f9050666a18d83d66e66168c04e70c
+SHA512: db8fa985851435f506a598a1b93e4ab08925c7052bb059e71aa2d7c4b367b52cd67117d3f1385690b62ef0d9954b7c8f1a8be44fcecfe028507e2ff68dea0779
 Description: libhooker引擎、微调加载程序和iOS 16+roothide的安全模式
 Name: libhooker (roothide port)
 Author: CoolStar and contributors
