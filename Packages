@@ -4877,26 +4877,24 @@ Name: 隐藏画中画挂起背景
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
-Package: com.wkk.popoutbuttons
+Package: com.teslaman3092.popoutbuttons
 Architecture: iphoneos-arm64e
-Version: 1.0.2
+Version: 1.1
 Section: Tweaks
 Maintainer: tesla_man <computerman939+POBsupport@gmail.com>
-Installed-Size: 480
+Installed-Size: 106
 Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000), com.mrgcgamer.libgcuniversal, preferenceloader
+Depends: mobilesubstrate (>= 0.9.5000), com.mrgcgamer.libgcuniversal
 Filename: debs/com.wkk.popoutbuttons_1.0.2_iphoneos-arm64e.deb
-Size: 43490
-MD5sum: c4534fa8fe681ed31e16ed5735a8c7de
-SHA1: e5d9de6272c72537693cfeb8ed263ef0038cd407
-SHA256: cbab7512935a69f31a46ce33925318dbb94090306ede61c1a3efd1fa5b870533
-SHA512: 314a96ba59365c5043cd5740766f084039c3dba3a6f65a2e032cb45084379f6fb901c08b9d4446953ecaac71deceacbb03a2b9ef3e147ca4a03242f871221b6d
-Description: 将iOS18按钮弹出窗口带到你的设备上，支持iOS13-17
+Size: 16536
+MD5sum: 5ee867a597fb231448a1b1174b3dd320
+SHA1: 79d32677f91382400812194236c9ec722226b8ba
+SHA256: 36e5cb6564854644588318f800da4af2bea0dc4605ef746bba223026192f6cf8
+SHA512: 90c8b544a9c8e161836500d1be9d16a0b98ec52e60ce74eeaa9e7cc0702bbdcda66af2bad5bfca69c30998ef269a8bcfcf2d6ee9e1a9f1da110d4fe57f5a76f0
+Description: 将iOS18的按钮弹出效果移植到iOS13–17
 Tag: compatible_min::ios13.0
 Author: tesla_man <computerman939+POBsupport@gmail.com>
 Name: PopOutButtons
-Icon: https://img.chariz.cloud/icon/popoutbuttons/icon@3x.png
-Depiction: https://chariz.com/get/popoutbuttons
 
 Package: com.wkk.qcglhook
 Architecture: iphoneos-arm64e
