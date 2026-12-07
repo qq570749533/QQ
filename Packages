@@ -335,11 +335,11 @@ Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Conflicts: com.lclrc.squidgesture, com.lclrc.squidgesturepro
 Filename: debs/cn.octoforce.squidgesturepro_2.7.6K_iphoneos-arm64e.deb
-Size: 2077732
-MD5sum: c8b41a7dfc12063f7a18f4a9335242c7
-SHA1: de6b70c6c5f64ac05443f2ed6ce220bee6067f3c
-SHA256: 166be2bcf78de8d4183223a01202c551e7cd6ef805602647e89c0f4ac0fd1cc1
-SHA512: 0218152d84342622d418305fa89b3f0b51ff270b2fe15af828b6d1da1e86f2ccd43f79377070117dc381df88e865088008c9259ae98e8b7fffd3e2774a3fbfc4
+Size: 1123016
+MD5sum: aa8056bea77ad9ad5ac43c00ffaac301
+SHA1: f8c5442ede09afed4f96ae0f136d57f34d55a6d5
+SHA256: 5ac4dae6014ab1486f72b9a45fb746d5a15900ea649f07f79358a44e5d6abfcd
+SHA512: f525e0a8ac5f732ab3d3c4c2298b3ed04fcb114353308eba0a1f2d2660a78ae8d4ab89b9e9ecb47172527aea4bdde27ff5faa79f1e65ef5abfd363aba67bb593
 Description: 一款手势增强插件。专业版支持将多项操作聚合到同一个手势，并以面板形式展示；后续还会支持动作流。
  * 触发方式
  * 底部边缘手势：逻辑和系统应用切换手势一致，根据滑动距离触发不同操作。
