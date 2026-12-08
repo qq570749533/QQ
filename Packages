@@ -5658,6 +5658,23 @@ Description: iOS 15-18、26和27上的图标样式和主题包；iOS 16-18上的
 Name: DarkIcon
 Author: hades
 
+Package: iya.banana.flashlight18
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 816
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iya.banana.flashlight18_1.0.1_iphoneos-arm64e.deb
+Size: 82200
+MD5sum: 06e4c812e97ab271c698afcec2173a50
+SHA1: 3dd2535a0178dd671387218cf2016b5fea7df661
+SHA256: 5abab06e37c109743798d51ea653aa858b9b8fcde89b46e785d0e41db93119ab
+SHA512: 9d104826a5315713912e506c0235fe9bf028e640b1186f0c9bc1367a9d935287a40d37cafe3675e271bed9f69d91ca6645de4635b6dcecdb4901034702a205db
+Description: iOS 18风格的手电筒控制，带有iOS 15、16和17的即时启用开关。
+Name: Flashlight18
+Author: Banana
+
 Package: iya.banana.iphoneduoicon
 Architecture: iphoneos-arm64e
 Version: 1.1.7
