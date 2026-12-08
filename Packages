@@ -4745,6 +4745,24 @@ Author: wkk
 Icon: https://axs66.github.io/pro/icon/keyboardcat.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 
+Package: com.wkk.kunicondance
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 352
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.wkk.kunicondance_1.0-1_iphoneos-arm64e.deb
+Size: 63428
+MD5sum: 1422a11205c246f37efd65e9388b368e
+SHA1: 453aaf08f511597c1ef081fcf16d04d8649c4e34
+SHA256: 24a898ba182861e419a64a7bd39eb2451182e4791a70e9648dd1cbe685b5a6d1
+SHA512: 276ce41eb786c54f84eb14c095e2ce9ef3fd0ae2777dc1b9f9522d5fa097f71f30bd35301d37c771aa47a1f3ad7b963e518ab9b47324ed7df4d8b5d02f42870e
+Description: 爱坤跳舞。触发方式：摇晃一下手机。
+Name: KunIconDance
+Author: wkk
+icon: https://huayuarc.github.io/icon/kunicondance.jpg
+
 Package: com.wkk.lstimeseconds16
 Architecture: iphoneos-arm64e
 Version: 1.0-1
