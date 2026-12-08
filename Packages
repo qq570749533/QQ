@@ -4624,13 +4624,13 @@ Section: 插件配置
 Maintainer: wkk
 Depends: bash (>= 3.2), coreutils
 Filename: debs/com.wkk.dynamicislandsucai_1.0-1_iphoneos-arm64e.deb
-Size: 2817492
-MD5sum: ced4422f39477b5b10d561e495a7fceb
-SHA1: 36bd5148620721f5237d41025b427e048ec26a66
-SHA256: e021b8080e6eaeb32f75e60e0388ad7256f900207ebbf06a9270e8f14bd28b4e
-SHA512: 9f888d2f4cd17c0e94ae2d6552237e57e3e83d2ca1e97890cdb7aac488c855b1d465a1bbaed976bd95976a45ac7fbe76cf253c79a7038c13352de5c84bfe3980
-Description: 灵动岛跳舞素材
-Name: 灵动岛跳舞动画素材
+Size: 1238240
+MD5sum: 7e3ad76dbc802e12021c602f93699e00
+SHA1: 9db5e329a23a3db45090aed81988f6c75f8e9b0e
+SHA256: 720642f6fa65a6f9c41541eba797fe24d5d6d7fc2ad1b1697d4f4c651731749a
+SHA512: d38080b1cfda558a6ec00cef9db1e8ff72296b220095b12f2446b68bd8ea2621e7dc95706d13f4bdd8bc20a500587f0de176751f3383e52ba2df2db7df40fae2
+Description: 控制中心风扇素材
+Name: 灵动岛风扇跳舞素材
 Author: 网络资源
 Icon: https://s1.imagehub.cc/images/2025/01/10/0458f7f83190b2b17070085595312c2b.jpeg
 
