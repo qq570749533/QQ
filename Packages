@@ -3951,11 +3951,11 @@ Maintainer: alias20
 Installed-Size: 176
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.sini921.fakesignalbar_0.1-11_iphoneos-arm64e.deb
-Size: 18268
-MD5sum: 56f00a84f3a59c8599b7dc780ee54b3e
-SHA1: 5ec9947a664c2dc8f4330cfe89237489f56be8ba
-SHA256: b966efd6e58162d9113bbc44221c39f93d3bb3f693e10c37c396515ed15392a2
-SHA512: bee4b1cb8eb6ce04cc4d99b84464b8a4c9822891261f8d8bb57d645cdf92f9aefe6cbf1b960e69b816af36cd094c1ce81e2e1ff5610f057cab88c226660cae1e
+Size: 5998
+MD5sum: 1ebd351e59b2f74cce6ebe20e15b7911
+SHA1: 01c8ef76791f39049905932c7f2bcfdb26972b68
+SHA256: 734dac3a4a72bbf47441143761945288cb23f2874a573c97dfaafa3f3f36bf0d
+SHA512: 929c2c9503482f69e3d638f805868a6d6fc58276c753be2893ed214c501562caeb34aed9c58ca11997f27232e530ebf18b4300d8e219c9c7ac14c61faa54a34f
 Description: 显示虚假5Ga
 Name: FakeSignalBar(roothide)
 Author: alias20 & SINI
