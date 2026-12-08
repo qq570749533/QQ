@@ -5187,6 +5187,23 @@ Description: 轻量级的系统清理工具，适用于无根与隐藏根越狱�
 Name: Voidy
 Author: xsxs18
 
+Package: com.xx.supervolume
+Architecture: iphoneos-arm64e
+Version: 0.1.12
+Section: Tweaks
+Maintainer: xx
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/com.xx.supervolume_0.1.12_iphoneos-arm64e.deb
+Size: 92650
+MD5sum: b1e769821acbb75867f01d3cb74b93b9
+SHA1: 29c5b9bc2ace5a67b33f21794a78a4d80db9a77b
+SHA256: ca62976b897450eef4c3a7ca38917ca32f5a0463952fdeba0b6298a6a9e8548e
+SHA512: 720612d0c409e219713c53f0a1d5aca94db0186e057cbfe813521cf242d74db66aded3df25e98d5bf4327ea8643ae0d71ec2916d9608301bb517c07ab9101057
+Description: 在iOS16.0至17.3.1上独立控制AVPlayer与AVAudioPlayer音量，支持可选播放混音。
+Name: 多路音频控制
+Author: xx
+Icon: file:///Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+
 Package: com.xybp888.callassist16.dopamine.roothide
 Architecture: iphoneos-arm64e
 Version: 3.6.3
