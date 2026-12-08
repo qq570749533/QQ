@@ -3634,6 +3634,25 @@ Name: 控制中心天气
 Author: simon
 Icon: https://huayuarc.github.io/icon/CCWeatherModule.png
 
+Package: com.simon.dynamicislandanimation
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 432
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/com.simon.dynamicislandanimation_1.1.8_iphoneos-arm64e.deb
+Size: 28868
+MD5sum: c9421e17f2f7ab44697d9ccf2622ed1d
+SHA1: b85118f48cb1cb04bf2d72e0c5b9ac9bbc5c03e4
+SHA256: d241db513dc5fde807b38f705e8f285d9c176555dfa3a8c71b2d97f88befaefd
+SHA512: 4f789bd0d988477100b7fa705c50bcb915f565ec0fce9a331fd372b713a4631bd7651626eab5242ae7ad8abd44dfa488cf2b4ca24997bd1314aae047aa619161
+Description: 用于灵动岛专辑及屏幕录制动态跳舞动画整合，无需挂载不再卑微！
+Name: 灵动岛跳舞动画PLUS
+Author: Simon
+icon: https://huayuarc.github.io/icon/dynamicislandanimation.jpg
+
 Package: com.sini.autofillfix
 Architecture: iphoneos-arm64e
 Version: 0.1
