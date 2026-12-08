@@ -5658,6 +5658,25 @@ Description: iOS 15-18、26和27上的图标样式和主题包；iOS 16-18上的
 Name: DarkIcon
 Author: hades
 
+Package: iya.banana.duoicon
+Architecture: iphoneos-arm64e
+Version: 0.1.7
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1800
+Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn
+Filename: debs/iya.banana.duoicon_0.1.7_iphoneos-arm64e.deb
+Size: 264164
+MD5sum: 5410d9dbf7e3e36ae4b0739ee4b84173
+SHA1: 8abd012f3832557096fbe0a7c8d88699bdc6332e
+SHA256: 26892c439653b0079af0a93b101951b72604b2ef2e901621051214833da267bb
+SHA512: b4eb31c9a8ffcc3ef46ac657b4f3aa567899bb5a90d9d8fbaa83020c44270d398611ec826b365624d06627d6f8737bfab56af18981f9cf99e3b7f71267fec2e7
+Description: 右侧的“动态观察”和“胶囊”状态图标带有本机显示动画。
+Name: Lunora DuoIcon
+Author: Banana
+icon: https://huayuarc.github.io/icon/iPhoneDuoIcon.png
+
 Package: iya.banana.flashlight18
 Architecture: iphoneos-arm64e
 Version: 1.0.1
