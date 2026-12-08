@@ -2574,11 +2574,11 @@ Installed-Size: 11452
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
 Filename: debs/com.iosdump.shellx_11.3_iphoneos-arm64e.deb
-Size: 1550632
-MD5sum: fcc13ba5c0c467e4374d61f7e0ff5bc8
-SHA1: 4867e8cf48c73f0ca2a52dad750830880d96ece3
-SHA256: b1d05ddcebbc894eeabd5fbd473b3928887baf8271407ee7f7985df510ed722a
-SHA512: 027fab0c33953941f8c9cf78ea20f862f85bf7b20a95bb059a61b106e1b114e12fdc78fecc225279653e56a14172e79d3ce51fbe36c343332980093c116ddd3f
+Size: 1550600
+MD5sum: 4e3e7ec36e5cf28555994093c8508398
+SHA1: cf44941e103f7a2c505355ad9c0997533b11833e
+SHA256: 24f8f58c098b733ac0549f902e92281acdfde48d529663c2764bad461ab1fd3e
+SHA512: 0e3aafd469a8341251bb11b42c00b062c9cb444f6cd824ef8f6f69a77da6980d712f56f7cbd89083a32cebfac444fa5705e52808786549acc990747ff23131b8
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Name: SHELLX
 Author: iosdump
