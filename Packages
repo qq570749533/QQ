@@ -3643,11 +3643,11 @@ Installed-Size: 432
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
 Filename: debs/com.simon.dynamicislandanimation_1.1.8_iphoneos-arm64e.deb
-Size: 28868
-MD5sum: c9421e17f2f7ab44697d9ccf2622ed1d
-SHA1: b85118f48cb1cb04bf2d72e0c5b9ac9bbc5c03e4
-SHA256: d241db513dc5fde807b38f705e8f285d9c176555dfa3a8c71b2d97f88befaefd
-SHA512: 4f789bd0d988477100b7fa705c50bcb915f565ec0fce9a331fd372b713a4631bd7651626eab5242ae7ad8abd44dfa488cf2b4ca24997bd1314aae047aa619161
+Size: 21272
+MD5sum: ba28f9b3e9c6292c9088597e5403ed8e
+SHA1: b75348d8acac134d9835e0f78ed9d1311a5483ed
+SHA256: 85797850992bc5806a817e263d677fc06080902f5ee12007881addc33805f129
+SHA512: df0cfee07fdb8df90a1ba10c173590b0593aa4860c4c3e3de80c6413c584507dac1e1419268a1c4a58be31eb1a56e9fafa934fbd8a965176ad95bff97512e7fa
 Description: 用于灵动岛专辑及屏幕录制动态跳舞动画整合，无需挂载不再卑微！
 Name: 灵动岛跳舞动画PLUS
 Author: Simon
