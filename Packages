@@ -5847,6 +5847,25 @@ SHA512: 22cc9ef9b51e3561024d08c08542d47d1de6f0bee8ac5362e28a0a178771e3b60e546d49
 Description: Siri边缘运行发光，保留原生球体
 Name: LiquidSiri
 
+Package: org.coolstar.libhooker-configurator
+Architecture: iphoneos-arm64e
+Version: 1.5.9
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Filename: debs/libhooker-configurator_1.5.9_描述汉化_arm64单切片.deb
+Size: 483216
+MD5sum: c50bfa1c7503217b10e207fe2c851e13
+SHA1: bd61d2ead21ba42c75e4f42f30683ee082da1561
+SHA256: b93e1faf2b2f539ada4e5fad52c3cd8cd7980c2daf61ff590ad53dfc86bdad61
+SHA512: edc9ce05faf94e5a94bfce9ea40041873c67f1287f0eef1897342d2b4f633e50e24f2944d59f7165ebb7d555a362eafbf4c779757e4204798f4fe82579b303d9
+Description: libhooker 在 RootHide Procursus 下的可选进程与插件配置工具。
+ 本产品包含 CoolStar 开发的软件。
+ 仅限 Procursus 引导环境授权使用。
+Name: libhooker Configurator
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+
 Package: lilliana.reverie
 Architecture: iphoneos-arm64e
 Version: 0.0.3
