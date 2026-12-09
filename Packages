@@ -1018,22 +1018,21 @@ icon: https://huayuarc.github.io/icon/huayuarc.jpg
 
 Package: com.brkr1.tweaks.betterccvpn
 Architecture: iphoneos-arm64e
-Version: 0.1
+Version: 3.6
 Section: Tweaks
-Maintainer: brkr1
+Maintainer: Ntonia
+Installed-Size: 696
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.brkr1.tweaks.betterccvpn_0.1_iphoneos-arm64e.deb
-Size: 30414
-MD5sum: 9685459895ed3ed0cb79f3433d0bcdb5
-SHA1: 0e7afa199420478a0947d56c83778aad91059b3d
-SHA256: 866f4fe72c10ba148f4a3ebe08fd73fa194a376f58315719a91d6699bc97f36c
-SHA512: 76e47d65396b5f6b30bdee500bef272a752e34e79862d201906453f70c27f0a7f7867d5bc966d18be522d3a35cb66ff8eafda4ed9b4d5bf85159f0dfaacec621
-Description: 控制中心VPN切换-按住可选择哪个配置的VPN处于活动状态。
-Name: BetterCCVPN
-Author: brkr1
-Depiction: https://brkr1.github.io/repo/depictions/com.brkr1.tweaks.betterccvpn/depiction.json
-SileoDepiction: https://brkr1.github.io/repo/depictions/com.brkr1.tweaks.betterccvpn/depiction.json
-icon: https://huayuarc.github.io/icon/betterccvpn.png
+Filename: debs/com.brkr1.tweaks.betterccvpn_3.6_iphoneos-arm64e.deb
+Size: 291360
+MD5sum: ccaa63191d67a7ce773d802ab871f698
+SHA1: 1c8133315b795916fd0f0fa202fb653b5cc46751
+SHA256: 8293c2b330c98cd1d5f7d2aedfcc12163b1c8095d29d5556193767f3616e2fa0
+SHA512: fa488b63c2f59cb396f15a0336c101dd5d77a3d7f7bfc63955f721e56463e5be4c155795fdbbe701351741a92e766b4e80aa966f43175f91f0777aa29c30e986
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Name: VPN切换
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
 
 Package: com.calclog.preview
 Architecture: iphoneos-arm64e
