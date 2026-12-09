@@ -2037,15 +2037,14 @@ Maintainer: doimty
 Installed-Size: 304
 Depends: firmware (>= 15.0)
 Filename: debs/com.doimty.fiona_0.3_iphoneos-arm64e.deb
-Size: 3668
-MD5sum: dda2bd579612bbad7b080dfe7df0980f
-SHA1: c92bd95bcfcfd9e052cd02565e9dbc1f27f8ed9b
-SHA256: f6c39dcd220e1b19ab5b7fc5910452b7b5795d5603b257f759a6a27ef79969af
-SHA512: 2eea80b0d5a9e921f94af1593efd27e0692cf1cd33ab3bb58c37fd39d40d3d09d2344eba8884d52e7e6b88a0e3df7e54e761bd252cca3d1b490af77d29d99ebd
-Description: 锁屏时保持 WiFi 连接；热点无客户端时不自动关闭。无开关，安装即生效；
+Size: 4270
+MD5sum: fa48c28a211443b08e7d1a1534eca3ea
+SHA1: c55855fe47d0737c359b68b3e13edeabcc909b93
+SHA256: 769722d17799963e1dde840455a814fa3f676c79085c263eaceddd18e8f99900
+SHA512: a18ac7a288bb560e3a72a2335612a116447f43c7a5323cb0e73c563017e5dd580039b21992b3a7ff1d26f64ededf18b17e352b59935395560401e5ac362c7a1b
+Description: 锁屏时保持 Wi-Fi 连接，并在 Wi-Fi 列表显示弱信号网络（低于 -80 dBm）；最后一台设备断开后仍保持个人热点（仅 iPhone 13 Pro Max / iOS 15.1.1 生效，其余机型关闭）。无设置项，安装后即生效。
 Name: Fiona
 Author: doimty
-icon: https://huayuarc.github.io/icon/fiona.png
 
 Package: com.doimty.fixrepairsystempower
 Architecture: iphoneos-arm64e
