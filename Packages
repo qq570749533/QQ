@@ -5940,26 +5940,26 @@ Author: Nightwind
 
 Package: org.coolstar.libhooker
 Architecture: iphoneos-arm64e
-Version: 9.9.9
+Version: 1.6.9-35
 Priority: optional
 Section: Tweak Injection
-Maintainer: libhooker roothide port contributors
-Installed-Size: 580
+Maintainer: Doimty
+Installed-Size: 304
 Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
-Depends: firmware (>= 16.0), firmware (<< 18.0), roothide
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
 Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
 Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
 Filename: debs/org.coolstar.libhooker_1.6.9-22+roothide_iphoneos-arm64e.deb
-Size: 42122
-MD5sum: 4b3b38ae93b5e2255096864f014e403a
-SHA1: ec4e4879d8f0a259ca3674e03abb0fa11297a335
-SHA256: 0ae33a359047a03ed692997c5fc085e3ce630df727551a62aa0b04138851e42d
-SHA512: 45b8ca088651cc8034c48d2189008c74e0393db3a134dadeb2a041833231531dd1c89ce7d2ee4fecedfbfcd9c8302108a10cf5aae16b7a636a6cc0e500b82b6a
-Description: libhooker引擎、微调加载程序和iOS 16+roothide的安全模式
-Name: libhooker (roothide port)
-Author: CoolStar and contributors
-Icon: https://apt.002599.xyz/web/icon/org.coolstar.libhooker.png
-SileoDepiction: https://apt.002599.xyz/web/org.coolstar.libhooker
+Size: 53200
+MD5sum: b30843d3f80acf6f010eb61ba439c474
+SHA1: 7ded79c709f34a763063b6ce817054da9c82a9d7
+SHA256: 7e6164efaa0cb02fb80a87428cb76e673c8a59e5faebdc6e44cff62c5cb8db21
+SHA512: 7bfd84d3b068efefa118edd48158c02f63a0db129641a647074d91412dd80636d1fc1a9a1574bafaefe1038a7a8fe4905af0d80ea7a40f9586a7ef0ebbd6cc8b
+Description: libhooker 引擎、插件加载器与安全模式，适配 iOS 15+ roothide
+Name: libhooker
+Author: CoolStar (libhooker), Doimty (roothide port)
+Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
+Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
 
 Package: org.coolstar.sileo
 Architecture: iphoneos-arm64e
