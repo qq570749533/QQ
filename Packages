@@ -4816,6 +4816,24 @@ Author: wkk
 Icon: https://axs66.github.io/pro/icon/keyboardcat.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 
+Package: com.wkk.keyboardcatx
+Architecture: iphoneos-arm64e
+Version: 1.0-5
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: debs/com.wkk.keyboardcatx_1.0-5_iphoneos-arm64e.deb
+Size: 180088
+MD5sum: b6e25ee29a8187107d6f302b66b9238d
+SHA1: db73d3b1ca06581b091b09e0c207a84e6863b80f
+SHA256: 3323aa6c32d491f9d4fb54f3d9b8ab7b7e51683228e3a7e1bd95bb2961b923bd
+SHA512: 4120b2c87ed2c8aca483a80c17c95867194ea6b930b020008ed903e171e353ac95cebb04c579077f066e75aea2c6888181233398ba7bcc2e7e129f0d3c6cd6d6
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Name: 键盘小猫
+Author: wkk
+icon: https://huayuarc.github.io/icon/keyboardcatx.png
+
 Package: com.wkk.kunicondance
 Architecture: iphoneos-arm64e
 Version: 1.0-1
