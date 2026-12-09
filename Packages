@@ -1388,6 +1388,23 @@ Description: 修复ShellX在iOS16的OCR识别问题。
 Name: Fix ShellX iOS16 OCR
 Author: crctdd
 
+Package: com.crctdd.invisinotif
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.invisinotif_0.0.1_iphoneos-arm64e.deb
+Size: 4222
+MD5sum: cbbec402b6c78193cc296fecb7113a09
+SHA1: b8e8d2702e76ed9cfb6964dc903ae560131725ef
+SHA256: 3ba8b8894763baf850c1715bff6a488d5de90a7920ece405d0b38faf10be8f70
+SHA512: 6d0c9ae1c402674b17e349db306bb1d4c2b1a23cd0d0e18c919866674099b7dd3d89cf870e67241eb49abcec93ec61aaa1ec66d4b22083869c0316171b5d32b7
+Description: 半透明通知；无设置项。(支持iOS 15-17)
+Name: Invisinotif
+Author: crctdd
+
 Package: com.crctdd.ios27animation
 Architecture: iphoneos-arm64e
 Version: 0.1.5
