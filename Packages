@@ -2031,18 +2031,20 @@ Icon: https://TrollStoreX.Github.io/sileodepiction/AppBadge/icon.png
 
 Package: com.doimty.fiona
 Architecture: iphoneos-arm64e
-Version: 0.4-3
+Version: 0.4-4
 Section: Tweaks
 Maintainer: doimty
-Installed-Size: 304
+Installed-Size: 116
 Depends: firmware (>= 15.0)
 Filename: debs/com.doimty.fiona_0.3_iphoneos-arm64e.deb
-Size: 4270
-MD5sum: fa48c28a211443b08e7d1a1534eca3ea
-SHA1: c55855fe47d0737c359b68b3e13edeabcc909b93
-SHA256: 769722d17799963e1dde840455a814fa3f676c79085c263eaceddd18e8f99900
-SHA512: a18ac7a288bb560e3a72a2335612a116447f43c7a5323cb0e73c563017e5dd580039b21992b3a7ff1d26f64ededf18b17e352b59935395560401e5ac362c7a1b
-Description: 锁屏时保持 Wi-Fi 连接，并在 Wi-Fi 列表显示弱信号网络（低于 -80 dBm）；最后一台设备断开后仍保持个人热点（仅 iPhone 13 Pro Max / iOS 15.1.1 生效，其余机型关闭）。无设置项，安装后即生效。
+Size: 3856
+MD5sum: 6c01429f7ebe62b2597012d2c4cff0b6
+SHA1: d84178963202dd9d367fc527b911dbdfafe962b1
+SHA256: 13b9799af0c940e69586e223f8a0c31e1a9e1e82e8b157c2aaefacc4ff987a64
+SHA512: fa2b4d35b4392b35edb71fa6b45f8884b3223dbc5ce13c06d20aedb0c474fad6db5d8790d2fa49c092f382db6d3db7682a395574e312c018d41b252e24c40b1d
+Description: 锁屏后保持 Wi-Fi 连接，并在 Wi-Fi 列表里标出弱信号网络（低于 -80 dBm）。
+ 最后一个设备断开后继续保持个人热点开启（仅在 iPhone 13 Pro Max / iOS 15.1.1 上生效，
+ 其它机型不启用）。无设置项，安装后立即生效。
 Name: Fiona
 Author: doimty
 
