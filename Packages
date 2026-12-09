@@ -4070,17 +4070,17 @@ Author: LacertosusDeus & SINI
 
 Package: com.sini921.kayokolite
 Architecture: iphoneos-arm64e
-Version: 4.3.3-15
+Version: 4.3.3-19
 Section: 越狱插件
 Maintainer: SINI
-Installed-Size: 3112
+Installed-Size: 3136
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
 Filename: debs/com.sini921.kayokolite_4.3.3-9_剪贴板_固化默认_zst.deb
-Size: 1517264
-MD5sum: 11de5c92137c3a77cc95e1867ecf6eea
-SHA1: a2919bac623e1fb0a8788d3b121f72a7d4dfae49
-SHA256: 292bdc7d5ead8bf544869d7a5c9d49fc7f454aeb2bbe5ffefb207a9f3ad49cab
-SHA512: baf0631b9871ec0e7bc6f858c00bd1d2efb56d4960047436ec42d0d910244b16a832cb6ade644b047d9ddca32966826723e886230e34f23cec84db967f3ad6af
+Size: 1522762
+MD5sum: 311ef3584dfdd2a4be360f4d36e8a93c
+SHA1: b04bfe5b8e9e1d660cdc3142c17c783b8d6ae352
+SHA256: 9c32c23b3eff73e86d88c01e6d74d4be08579865f6d599728340bb0c3f89e734
+SHA512: 05b8befe2f69be58cd3366043d831c7a4c892df373b37903c91067bb8628b1594315769184124258f50de07d29bdca770f74aaa14781b739f82d1aae0c0e7dff
 Description: 基于82Flex的Kayoko开源项目重新修改编译
 Name: KayokoLite(roothide)
 Author: SINI
@@ -5887,20 +5887,20 @@ Name: LiquidSiri
 
 Package: org.coolstar.libhooker-configurator
 Architecture: iphoneos-arm64e
-Version: 1.5.9.3
+Version: 1.6.0
 Priority: optional
 Section: Tweaks
 Maintainer: Doimty
-Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-36)
 Filename: debs/libhooker-configurator_1.5.9_描述汉化_arm64单切片.deb
-Size: 436020
-MD5sum: d60cf3d1811ad97141ddc2ceb9c12ed2
-SHA1: 112866553bec34af5262aa86245693b342b5fec9
-SHA256: eb06a84f26d08423d1409b80b40c98cf1fa3d7c8d0c1650bc6c2f2f338660b4d
-SHA512: 05698569cf797fc79990b62c17f3cbf22ef05f17b738e0c89e4503ea17638a6eff78ef9ebdf137e95746603f9bd7ec404e92a7041c83b7de637e3a0ad2f2b9e2
-Description: RootHide Procursus上libhooker的可选流程和调整配置。
- 本产品包括CoolStar开发的软件。
- 仅为Procursus引导授权。
+Size: 553888
+MD5sum: 22bcaca6bb8bb6016ad597439d1a96a1
+SHA1: 2df25c2c91388837381ffc127574ff340e97e66c
+SHA256: d44672874924a736b23e08880fd027c7ec0ff8f1a3cb0f8d6aed2d1ca34f1035
+SHA512: df9e62589d992957e93e183130bceb9256b21c9b50887b01a02d8bdf6531f3838427c805c08414971df62dff3455bd4abb3204b76c46b2432a85c7addeea338b
+Description: libhooker 在 RootHide Procursus 下的可选进程与插件配置工具。
+ 本产品包含 CoolStar 开发的软件。
+ 仅限 Procursus 引导环境授权使用。
 Name: libhooker Configurator
 Author: CoolStar (libhooker Configurator), Doimty (roothide port)
 
