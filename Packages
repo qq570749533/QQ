@@ -2686,6 +2686,25 @@ Description: 爱下电子书去广告，宝藏助手
 Name: 爱下电子书（宝藏助手）
 Author: original
 
+Package: com.iyaway.swapmem
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1048
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Filename: debs/com.iyaway.swapmem_1.1.0_iphoneos-arm64e.deb
+Size: 365912
+MD5sum: a818f2419cc40107b833ad8639029c6c
+SHA1: 8981768ca46aeeef1db9ea5bd7fd0d24127cfd99
+SHA256: 781bb669c3bbadde1db34ea59b1a3e1fe42ab92f4c831c4072a962a605d146cd
+SHA512: 64dec0940640a5a2839b4534b3da8a45c97b3e184c24b9699754761f336f3ee12f02e55ce0606dc241343b804cc736fe8d427285713b8122d764babc3026c3b1
+Description: iOS 15-18的交换/冷冻设置和应用程序保护，可选自动启动和紧急保护。
+Name: SwapMem
+Author: gavin & Banana
+
 Package: com.jiboteng.bordermarquee
 Architecture: iphoneos-arm64e
 Version: 0.4.16-test
