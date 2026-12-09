@@ -5849,20 +5849,20 @@ Name: LiquidSiri
 
 Package: org.coolstar.libhooker-configurator
 Architecture: iphoneos-arm64e
-Version: 1.5.9
+Version: 1.5.9.3
 Priority: optional
 Section: Tweaks
 Maintainer: Doimty
 Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
 Filename: debs/libhooker-configurator_1.5.9_描述汉化_arm64单切片.deb
-Size: 483216
-MD5sum: c50bfa1c7503217b10e207fe2c851e13
-SHA1: bd61d2ead21ba42c75e4f42f30683ee082da1561
-SHA256: b93e1faf2b2f539ada4e5fad52c3cd8cd7980c2daf61ff590ad53dfc86bdad61
-SHA512: edc9ce05faf94e5a94bfce9ea40041873c67f1287f0eef1897342d2b4f633e50e24f2944d59f7165ebb7d555a362eafbf4c779757e4204798f4fe82579b303d9
-Description: libhooker 在 RootHide Procursus 下的可选进程与插件配置工具。
- 本产品包含 CoolStar 开发的软件。
- 仅限 Procursus 引导环境授权使用。
+Size: 436020
+MD5sum: d60cf3d1811ad97141ddc2ceb9c12ed2
+SHA1: 112866553bec34af5262aa86245693b342b5fec9
+SHA256: eb06a84f26d08423d1409b80b40c98cf1fa3d7c8d0c1650bc6c2f2f338660b4d
+SHA512: 05698569cf797fc79990b62c17f3cbf22ef05f17b738e0c89e4503ea17638a6eff78ef9ebdf137e95746603f9bd7ec404e92a7041c83b7de637e3a0ad2f2b9e2
+Description: RootHide Procursus上libhooker的可选流程和调整配置。
+ 本产品包括CoolStar开发的软件。
+ 仅为Procursus引导授权。
 Name: libhooker Configurator
 Author: CoolStar (libhooker Configurator), Doimty (roothide port)
 
