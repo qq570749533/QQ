@@ -1990,6 +1990,25 @@ Description: 移除分享菜单中烦人的投送和联系人，Hades基于i_82�
 Name: NoCShare(RootHide)
 Author: Devvix
 
+Package: com.dengbai.tgassistant
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Section: Tweaks
+Maintainer: DengBai
+Provides: com.local.swiftgramcompat, com.local.telegramcompat, com.local.turritcompat
+Depends: firmware (>= 15.0)
+Conflicts: com.local.swiftgramcompat, com.local.telegramcompat, com.local.turritcompat, com.dengbai.swiftgram-startup-trace
+Replaces: com.local.swiftgramcompat, com.local.telegramcompat, com.local.turritcompat, com.dengbai.swiftgram-startup-trace
+Filename: debs/com.dengbai.tgassistant_1.1.8_iphoneos-arm64e.deb
+Size: 1179742
+MD5sum: 9082cb1578e807aff425c62cf3b764f2
+SHA1: 9a59d69fd0604e4974c445bdfc9aa7758e0fdf0a
+SHA256: ce0ac92d4f7bea749f075bf9f116c853e7895289c23d7e3ef989a18c3f6ab961
+SHA512: 403bfcd9e40b53644a0ccf6a6a89843b4f85838ed6dbe2bf839e9c6c761af984c9e4d508065a0a88e5aea8796210c44f808071d9e1c55857b7fed7dea069df9f
+Description: TG助手Telegram、Swiftgram和Turrit
+Name: TG助手
+Author: DengBai
+
 Package: com.developlab.appbadges
 Architecture: iphoneos-arm64e
 Version: 1.0
