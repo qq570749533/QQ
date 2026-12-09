@@ -5709,6 +5709,21 @@ Depiction:
 SileoDepiction:
 Icon: https://apprecs.org/ios/images/app-icons/256/3a/1161431866.jpg
 
+Package: im.mjh.tgm.roothide
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: Tweaks
+Maintainer: Junhong
+Filename: debs/im.mjh.tgm.roothide_1.1.0_iphoneos-arm64e.deb
+Size: 2108436
+MD5sum: 9b942ebc07a8b5ec31a16e147d66459a
+SHA1: 01ee90ec6e2849d530e3b756ca42894473a95f05
+SHA256: c1078bd28b32cda9f7ee7c0854f51b9c8a59c04b1e6a1128c30889b7bdcf80bb
+SHA512: 77015ffe0bfb342b61afb6ac50a235fe8df26a30293343fe1bcd425966fe8303f5a32853292b1f793ba0794072a9beb596cc3f245a5468128db36d149c18cd6c
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Name: TGM (Roothide)
+Author: Junhong
+
 Package: iya.banana.billie.ambientbadge
 Architecture: iphoneos-arm64e
 Version: 0.1.16
