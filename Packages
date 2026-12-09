@@ -1284,6 +1284,23 @@ Description: 长按桌面电话/信息图标可快速清除记录，无设置项
 Name: 快速清除通话短信记录
 Author: crctdd
 
+Package: com.crctdd.detent
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 468
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.ccsupport
+Filename: debs/com.crctdd.detent_0.0.1_iphoneos-arm64e.deb
+Size: 53504
+MD5sum: 1fe0fb99dc856c50345b84af8448a8c0
+SHA1: 9b9be9483522b48f6cb5644cae1c2c81b0b6357d
+SHA256: 7b429933a591c7b8f117a51974d72290e37b3ac1d79431cb59add64b1413cd1f
+SHA512: d0a3a73c108040d95d1166dcf536802e1e223ec28c44fb366661d2fda15a304e7e1cf6dfeb9841d45302547a339ddcb124bed3a8292ea4a40e48e1816105c3ed
+Description: 控制中心增加铃声模块、参数百分比、震动；无设置项。(支持iOS 15-17)
+Name: Detent
+Author: crctdd
+
 Package: com.crctdd.disablecallpop
 Architecture: iphoneos-arm64e
 Version: 0.0.2
