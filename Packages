@@ -5964,11 +5964,11 @@ Section: Tweaks
 Maintainer: Doimty
 Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-36)
 Filename: debs/libhooker-configurator_1.5.9_描述汉化_arm64单切片.deb
-Size: 553888
-MD5sum: 22bcaca6bb8bb6016ad597439d1a96a1
-SHA1: 2df25c2c91388837381ffc127574ff340e97e66c
-SHA256: d44672874924a736b23e08880fd027c7ec0ff8f1a3cb0f8d6aed2d1ca34f1035
-SHA512: df9e62589d992957e93e183130bceb9256b21c9b50887b01a02d8bdf6531f3838427c805c08414971df62dff3455bd4abb3204b76c46b2432a85c7addeea338b
+Size: 557900
+MD5sum: fe5a072de412cf4659d59344d45c212a
+SHA1: bf0ae0ffac394f050e969a6df469afd93e8e0c5f
+SHA256: bc5fc448a7b4ecd8a03f9530854a08b77516789fbff3441002b386347d0f3cee
+SHA512: 26c8243b90fe2fcd280a65dc37aff6c1a32b1897aef6c8c9dd349030c5677b4cbff561b76447a780b9b9b77d112869c54ffa02695b9cdcae37c426c8c1e0e4f8
 Description: libhooker 在 RootHide Procursus 下的可选进程与插件配置工具。
  本产品包含 CoolStar 开发的软件。
  仅限 Procursus 引导环境授权使用。
