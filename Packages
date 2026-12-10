@@ -2065,6 +2065,23 @@ Tag: supports::roothide
 Name: Fix Repair System Power
 Author: doimty
 
+Package: com.doimty.nrmanager
+Architecture: iphoneos-arm64e
+Version: 2.0.9
+Section: Control Center (Modules)
+Maintainer: doimty
+Installed-Size: 1548
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: debs/com.doimty.nrmanager_2.0.9_限制频段.deb
+Size: 472794
+MD5sum: 371fe08bdc9ba18e7f1865f48b2e02f0
+SHA1: d0d57052f0d0e305185f5193a3612d017ccbceba
+SHA256: 5a283ded016cbc9d6379220d65274136e2c6c2a7e67e53f1fd988cda6d365405
+SHA512: 141942df7b9cd2724ef72614c73f5f57dbdd2c74418f7db75da30fb0d605e183d94d5d1f11303516ebc51c79a023b1a91f5b5f8c155e8e543bd2a96ef71a37b6
+Description: 每卡5G NR/4G LTE频段限制，具有自动安全回滚，以及实时服务频段控制中心图块。
+Name: 限制频段
+Author: doimty
+
 Package: com.dvntm.fbos
 Architecture: iphoneos-arm64e
 Version: 0.0.1
