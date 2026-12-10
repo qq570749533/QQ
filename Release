@@ -1,15 +1,12 @@
-Origin: 一个人的冬季
-Label: 一个人的冬季
+Origin: QQ570749533 Repo
+Label: QQ570749533 Repo
+Name: QQ570749533
 Suite: stable
-Version: 1.0
-Codename: ios
-Architectures: iphoneos-arm64 iphoneos-arm64e
+Codename: stable
+Architectures: iphoneos-arm64e iphoneos-arm64 all
 Components: main
-Description: qq570749533 的越狱软件源
-Support: https://qq570749533.github.io/Wu/
-MD5Sum:
- eadceb984ede534ef55e71f1a546672b  283422 Packages
- 32d390042229545b57c21c207f549abd  113423 Packages.gz
+Description: QQ570749533 的越狱插件源（RepoManager 管理）
+Date: Thu, 10 Dec 2026 06:15:54 UTC
 SHA256:
- 0c24372db8b9334dced557ed57f68631b32466e8abc15bef1bd32aeb2cc04073  283422 Packages
- 254643e89685161205b392dededcbf14e9768de3e55e3915eaabf84bb7d3990c  113423 Packages.gz
+ 29b658c95b4449762b48ca0c314a74c3a19a8456c63608b3cae97a0d71445016           266445 Packages
+ 5e0e7f79615700c9e89dfaa3459a04b8f18d9345dc81eb5c7a5bb0347b10fa0f           266488 Packages.gz
