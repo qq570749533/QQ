@@ -2264,6 +2264,25 @@ Description: 电池优化：关闭低级别热量、内存和应用程序使用�
 Name: goodbattery
 Author: 1inchpunch
 
+Package: com.gtok.roothide
+Architecture: iphoneos-arm64e
+Version: 2.7
+Section: Tweaks
+Maintainer: g_tweaks
+Installed-Size: 18866
+Depends: mobilesubstrate
+Conflicts: com.gtok.tweak
+Replaces: com.gtok.tweak
+Filename: debs/com.gtok.roothide_2.7_arm64e单片_Tiktok增强_xz.deb
+Size: 5204364
+MD5sum: 7dfaf00a0898be6e409440c33025c4b9
+SHA1: 8d457657b0f74261a446287bcbf6965dcc0d036f
+SHA256: e593c0539b1622af57e9b9386c93ed5bbbb28774443eaf4bc43b7a4be569500f
+SHA512: 451724ded18d5c3fecba5b23735a53fb671797d56a990beaf1889eae5008e62689df30a9698578feb2040637429a17808bc33eca6bfdcdb4bfd8c14faabeb71c
+Description: Tiktok增强
+Name: GTok (Roothide)
+Author: g_tweaks
+
 Package: com.hades.locktouchx
 Architecture: iphoneos-arm64e
 Version: 2.3
