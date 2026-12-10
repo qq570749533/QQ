@@ -4493,6 +4493,23 @@ Description: 调整系统键盘按键圆角，让键盘外观更加圆润、简�
 Name: 系统键盘圆角
 Author: Tsangbaby
 
+Package: com.tsangbaby.springdance
+Architecture: iphoneos-arm64e
+Version: 2.3.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.tsangbaby.springdance_2.3.0_iphoneos-arm64e.deb
+Size: 110116
+MD5sum: 515a7974cdcaeb93cc864867c628a3ff
+SHA1: 3ee8989472e36e139274700c41ac42d08505b623
+SHA256: 60bfdcc77aef4a0ed6f6f6ad97b3c576de1c53819857ae6ad96f81e9f81ba9e5
+SHA512: 4402e7b1671a9df1bb5a63da5db0a509fdb0ea3b0d077565885d70ba09483121eff7da185a20861a5839224392e04f65ed22b4f5e263a0eb3510ad88eebf6073
+Description: 主屏蹦迪：让主屏图标站起来跳舞、打篮球。
+ 主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
+Name: SpringDance
+Author: Tsangbaby
+
 Package: com.tsangbaby.stayput
 Architecture: iphoneos-arm64e
 Version: 0.2.1
