@@ -2387,6 +2387,22 @@ Description: 地震预警会员
 Name: 地震预警插件
 Author: original
 
+Package: com.huayuarc.airplanelowpower
+Architecture: iphoneos-arm64e
+Version: 0.1.1
+Section: Tweaks
+Maintainer: Huayuarc
+Depends: mobilesubstrate
+Filename: debs/com.huayuarc.airplanelowpower_0.1.1_iphoneos-arm64e.deb
+Size: 8352
+MD5sum: 770dae18d6fb43e81961cbb42a037d87
+SHA1: 7ed34052e8975226cf092203e252a1d2c0bc55f4
+SHA256: 35988687ee68343f5703f58255393543e0cf4dea42745e673a3b257dd9ae1587
+SHA512: eb50d28552ab63faaea9fe6d13eadada86024888b5c610749f77bd251cdc68a5a4f10647075dff0140278640cfbcdf2eeb1710b0131954e6e32155b967055f64
+Description: 开启飞行模式时自动打开低电量模式。
+Name: 飞行模式低电量
+Author: Huayuarc
+
 Package: com.huayuarc.ccsim
 Architecture: iphoneos-arm64e
 Version: 2.1
