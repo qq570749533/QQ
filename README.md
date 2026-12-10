@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- 源图标 -->
-<img src="https://qq570749533.github.io/QQ/CydiaIcon.png" width="120" alt="qq570749533 Repo Icon" />
+<img src="https://qq570749533.github.io/Wu/CydiaIcon.png" width="120" alt="qq570749533 Repo Icon" />
 
 <h1>💫 qq570749533 越狱插件源</h1>
 
@@ -29,10 +29,10 @@
 
 <div align="center">
 
-<a href="sileo://source/https://qq570749533.github.io/QQ/">
+<a href="sileo://source/https://qq570749533.github.io/Wu/">
   <img src="https://img.shields.io/badge/%E6%B7%BB%E5%8A%A0%E5%88%B0%20Sileo-2E9F8E?style=for-the-badge" alt="添加到 Sileo" />
 </a>
-<a href="irisin://repository/add?url=https://qq570749533.github.io/QQ/">
+<a href="irisin://repository/add?url=https://qq570749533.github.io/Wu/">
   <img src="https://img.shields.io/badge/%E6%B7%BB%E5%8A%A0%E5%88%B0%20Irisin-34C759?style=for-the-badge" alt="添加到 Irisin" />
 </a>
 
@@ -41,7 +41,7 @@
 <b>手动添加请复制源地址：</b>
 
 ```text
-https://qq570749533.github.io/QQ
+https://qq570749533.github.io/Wu
 ```
 
 </div>
@@ -53,7 +53,7 @@ https://qq570749533.github.io/QQ
 
 1. 打开 **Sileo** 或 **Irisin**，进入「软件源」页面
 2. 点击右上角「编辑」→「添加」（Irisin 点击「+」）
-3. 粘贴源地址 `https://qq570749533.github.io/QQ`，点击「添加源」
+3. 粘贴源地址 `https://qq570749533.github.io/Wu`，点击「添加源」
 4. 等待源刷新完成，即可在「分类」中浏览本源插件
 
 > 💡 在 iPhone 上直接点击上方按钮，可自动跳转并添加源
@@ -82,7 +82,7 @@ https://qq570749533.github.io/QQ
 
 <div align="center">
 
-<a href="https://qq570749533.github.io/QQ">
+<a href="https://qq570749533.github.io/Wu">
   <img src="https://img.shields.io/badge/%E6%BA%90%E4%B8%BB%E9%A1%B5-qq570749533.github.io-4FC3F7?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" />
 </a>
 
