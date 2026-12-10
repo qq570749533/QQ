@@ -3344,6 +3344,21 @@ Description: 横屏弹幕通知
 Name: NotiflyX
 Author: 半生年华
 
+Package: com.notweakonce
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Installed-Size: 88
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: debs/com.notweakonce_1.0.0_iphoneos-arm64e.deb
+Size: 4754
+MD5sum: 3ec6d00682cedf59ad9d4f92deecc6b6
+SHA1: fb0b190ff303250ca4c6daf32b7de789e653599b
+SHA256: ccf85e32c41e7121d80e5f5845eaffeb3bb56cecf5c782f264e03df848df97e7
+SHA512: cd8ec7c5e989d8ace6ac3a8231779df0581f0d5f04e5085014404bbc1b376baac716028cc6034e504a4e09ab840f73a0dcae9cbd87e62b013c4958db0d86497e
+Description: 长按应用图标，本次启动不加载任何插件。
+Name: 长按无插件启动
+
 Package: com.nx.stheno
 Architecture: iphoneos-arm64e
 Version: 2.0
