@@ -1,10 +1,1222 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>qq570749533 的越狱软件源</title>
-<style>body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#0d1117;color:#e6edf3;margin:0;padding:30px 16px;text-align:center}
-h1{font-size:24px}.sub{color:#8b949e;font-size:14px;margin:8px 0 24px}
-.btn{display:inline-block;padding:12px 20px;margin:6px;border-radius:12px;background:#1f6feb;color:#fff;text-decoration:none;font-weight:600}
-.url{color:#58a6ff;font-size:13px;margin-top:24px;word-break:break-all}</style></head>
-<body><h1>qq570749533 的越狱软件源</h1><div class="sub">rootless / RootHide 双版本 · Sileo / Zebra 通用</div>
-<a class="btn" href="sileo://source/https%3A%2F%2Fqq570749533.github.io%2F">在 Sileo 中打开</a>
-<a class="btn" href="zbra://sources/add/https%3A%2F%2Fqq570749533.github.io%2F">在 Zebra 中打开</a>
-<div class="url">https://qq570749533.github.io/</div></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>qq570749533's Repo - iOS 越狱插件源</title>
+    <meta name="description" content="qq570749533 的 iOS 越狱 APT 插件源，支持 Sileo / Irisin 一键添加。">
+    <meta name="theme-color" content="#070a12">
+    <meta property="og:title" content="qq570749533's Repo">
+    <meta property="og:description" content="iOS 越狱 APT 插件源，一键添加到 Sileo / Irisin。">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop stop-color='%2359a7ff'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%230b1020'/%3E%3Crect x='3' y='3' width='58' height='58' rx='15' fill='none' stroke='url(%23g)'/%3E%3Ctext x='32' y='43' font-size='31' text-anchor='middle' fill='%237cb8ff' font-family='Arial' font-weight='700'%3EW%3C/text%3E%3C/svg%3E">
+    <script>
+        (function () {
+            let saved = 'dark';
+            try { saved = localStorage.getItem('repo-theme') || 'dark'; } catch (e) {}
+            document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
+    <style>
+        :root[data-theme="dark"] {
+            color-scheme: dark;
+            --bg: #070a12;
+            --bg-elevated: #0d1320;
+            --card: rgba(16, 23, 38, 0.72);
+            --card-strong: rgba(17, 25, 42, 0.92);
+            --card-hover: rgba(22, 32, 53, 0.88);
+            --input: rgba(4, 8, 16, 0.52);
+            --line: rgba(163, 190, 226, 0.13);
+            --line-strong: rgba(122, 169, 255, 0.28);
+            --text: #f4f7fc;
+            --text-secondary: #a6b1c4;
+            --text-muted: #6e7b91;
+            --accent: #6aafff;
+            --accent-bright: #8bc4ff;
+            --accent-soft: rgba(80, 146, 255, 0.12);
+            --violet: #8d73ed;
+            --success: #62daa5;
+            --danger: #ff7d88;
+            --shadow: 0 20px 55px rgba(0, 0, 0, 0.25);
+            --modal: rgba(13, 19, 32, 0.98);
+            --skeleton: rgba(158, 181, 216, 0.09);
+        }
+
+        :root[data-theme="light"] {
+            color-scheme: light;
+            --bg: #edf2f9;
+            --bg-elevated: #f8faff;
+            --card: rgba(255, 255, 255, 0.72);
+            --card-strong: rgba(255, 255, 255, 0.94);
+            --card-hover: rgba(255, 255, 255, 0.98);
+            --input: rgba(222, 231, 243, 0.48);
+            --line: rgba(48, 76, 116, 0.12);
+            --line-strong: rgba(47, 116, 218, 0.25);
+            --text: #111a2a;
+            --text-secondary: #536177;
+            --text-muted: #8290a4;
+            --accent: #2275df;
+            --accent-bright: #1769d2;
+            --accent-soft: rgba(40, 120, 230, 0.09);
+            --violet: #7657d7;
+            --success: #16865b;
+            --danger: #d94b5a;
+            --shadow: 0 20px 55px rgba(55, 79, 115, 0.10);
+            --modal: rgba(249, 251, 255, 0.98);
+            --skeleton: rgba(67, 94, 133, 0.09);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { min-width: 320px; scroll-behavior: smooth; }
+        body {
+            min-width: 320px;
+            min-height: 100vh;
+            overflow-x: hidden;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+            -webkit-font-smoothing: antialiased;
+            transition: background .3s ease, color .3s ease;
+        }
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            pointer-events: none;
+            background:
+                radial-gradient(ellipse 80% 42% at 15% -5%, rgba(48, 111, 213, 0.22), transparent 66%),
+                radial-gradient(ellipse 62% 35% at 88% 2%, rgba(117, 72, 199, 0.18), transparent 68%),
+                radial-gradient(ellipse 55% 30% at 50% 75%, rgba(32, 90, 166, 0.07), transparent 72%);
+        }
+        body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+            opacity: .24;
+            background-image:
+                linear-gradient(rgba(142, 171, 213, .045) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(142, 171, 213, .045) 1px, transparent 1px);
+            background-size: 42px 42px;
+            mask-image: linear-gradient(to bottom, #000, transparent 72%);
+            -webkit-mask-image: linear-gradient(to bottom, #000, transparent 72%);
+        }
+        :root[data-theme="light"] body::before {
+            background:
+                radial-gradient(ellipse 80% 42% at 15% -5%, rgba(90, 157, 240, 0.22), transparent 66%),
+                radial-gradient(ellipse 62% 35% at 88% 2%, rgba(155, 125, 225, 0.16), transparent 68%);
+        }
+        button, input, select { font: inherit; }
+        button, a { -webkit-tap-highlight-color: transparent; }
+        button { color: inherit; }
+        a { color: inherit; }
+        button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+        .icon {
+            width: 20px;
+            height: 20px;
+            display: block;
+            flex: 0 0 auto;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .page-shell {
+            width: 100%;
+            max-width: 580px;
+            margin: 0 auto;
+            padding: max(20px, env(safe-area-inset-top)) 20px max(28px, env(safe-area-inset-bottom));
+        }
+        .nav-row { display: flex; align-items: center; justify-content: space-between; }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 11px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 650;
+            letter-spacing: .02em;
+        }
+        .brand-mark {
+            width: 34px;
+            height: 34px;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--line-strong);
+            border-radius: 11px;
+            background: linear-gradient(145deg, var(--accent-soft), rgba(139, 92, 246, .08));
+            box-shadow: inset 0 1px rgba(255,255,255,.08);
+            color: var(--accent-bright);
+            font-size: 15px;
+            font-weight: 800;
+        }
+        .theme-toggle {
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--line);
+            border-radius: 13px;
+            background: var(--card);
+            box-shadow: inset 0 1px rgba(255,255,255,.05);
+            cursor: pointer;
+            transition: border-color .2s, transform .2s, background .2s;
+        }
+        .theme-toggle:hover { border-color: var(--line-strong); transform: translateY(-1px); }
+        .theme-toggle .icon { width: 18px; height: 18px; color: var(--text-secondary); }
+        .theme-sun { display: none; }
+        :root[data-theme="light"] .theme-sun { display: block; }
+        :root[data-theme="light"] .theme-moon { display: none; }
+
+        .hero { padding: 42px 4px 28px; text-align: center; }
+        .eyebrow {
+            width: fit-content;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            padding: 6px 10px;
+            margin: 0 auto 17px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: var(--accent-soft);
+            color: var(--accent-bright);
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: .17em;
+        }
+        .status-dot {
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: var(--success);
+            box-shadow: 0 0 9px var(--success);
+        }
+        .hero h1 {
+            font-size: clamp(36px, 9.5vw, 48px);
+            line-height: 1.08;
+            letter-spacing: -.045em;
+            font-weight: 780;
+        }
+        .hero h1 span {
+            background: linear-gradient(115deg, var(--accent-bright), #9a7cf1 80%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .hero-subtitle { margin-top: 12px; color: var(--text); font-size: 17px; font-weight: 600; }
+        .hero-description { margin-top: 7px; color: var(--text-muted); font-size: 12px; line-height: 1.7; }
+        .hero-tags { display: flex; justify-content: center; gap: 8px; margin-top: 18px; }
+        .hero-tags span {
+            padding: 5px 10px;
+            border: 1px solid var(--line);
+            border-radius: 7px;
+            color: var(--text-secondary);
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: .04em;
+        }
+
+        .glass-card {
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            background: linear-gradient(145deg, rgba(255,255,255,.025), transparent 45%), var(--card);
+            box-shadow: var(--shadow), inset 0 1px rgba(255,255,255,.045);
+            backdrop-filter: blur(22px) saturate(130%);
+            -webkit-backdrop-filter: blur(22px) saturate(130%);
+        }
+        .source-card { padding: 20px; }
+        .card-heading, .section-heading {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+        .card-heading { margin-bottom: 15px; }
+        .card-title, .section-title {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 14px;
+            font-weight: 650;
+        }
+        .card-title .icon, .section-title .icon { width: 17px; height: 17px; color: var(--accent); }
+        .source-field {
+            min-height: 48px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 6px 7px 6px 14px;
+            border: 1px solid var(--line);
+            border-radius: 13px;
+            background: var(--input);
+        }
+        .source-field code {
+            min-width: 0;
+            flex: 1;
+            overflow: hidden;
+            color: var(--accent-bright);
+            font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+            font-size: 12px;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .copy-btn {
+            min-width: 68px;
+            min-height: 34px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 7px 10px;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            background: var(--accent-soft);
+            color: var(--accent-bright);
+            cursor: pointer;
+            font-size: 11px;
+            font-weight: 650;
+            transition: background .2s, border-color .2s;
+        }
+        .copy-btn:hover { border-color: var(--line-strong); background: rgba(80,146,255,.18); }
+        .copy-btn .icon { width: 14px; height: 14px; }
+        .source-actions { display: grid; gap: 10px; margin-top: 13px; }
+        .source-btn {
+            min-height: 49px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            border: 1px solid transparent;
+            border-radius: 13px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            transition: transform .2s, box-shadow .2s, border-color .2s;
+        }
+        .source-btn:hover { transform: translateY(-2px); }
+        .source-btn.primary {
+            background: linear-gradient(105deg, #3188ed, #655edc 72%, #815bdb);
+            box-shadow: 0 9px 24px rgba(66, 105, 221, .24), inset 0 1px rgba(255,255,255,.22);
+            color: #fff;
+        }
+        .source-btn.primary:hover { box-shadow: 0 12px 30px rgba(66,105,221,.34), inset 0 1px rgba(255,255,255,.22); }
+        .source-btn.secondary { border-color: var(--line); background: var(--input); color: var(--text-secondary); }
+        .source-btn.secondary:hover { border-color: var(--line-strong); color: var(--text); }
+        .source-btn .icon { width: 17px; height: 17px; }
+
+        .packages-section { margin-top: 27px; }
+        .section-heading { margin: 0 3px 13px; }
+        .count-badge {
+            padding: 5px 9px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: var(--accent-soft);
+            color: var(--text-muted);
+            font-size: 10px;
+            white-space: nowrap;
+        }
+        .controls-card { padding: 12px; border-radius: 17px; }
+        .search-wrap { position: relative; }
+        .search-wrap > .icon {
+            position: absolute;
+            left: 13px;
+            top: 50%;
+            width: 17px;
+            height: 17px;
+            color: var(--text-muted);
+            transform: translateY(-50%);
+            pointer-events: none;
+        }
+        .search-box {
+            width: 100%;
+            height: 43px;
+            padding: 0 14px 0 40px;
+            border: 1px solid var(--line);
+            border-radius: 11px;
+            outline: none;
+            background: var(--input);
+            color: var(--text);
+            font-size: 13px;
+            transition: border-color .2s, box-shadow .2s;
+        }
+        .search-box::placeholder { color: var(--text-muted); }
+        .search-box:focus { border-color: var(--line-strong); box-shadow: 0 0 0 3px var(--accent-soft); }
+        .filter-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 9px; }
+        .select-wrap { position: relative; min-width: 0; }
+        .select-wrap .icon {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            width: 13px;
+            height: 13px;
+            color: var(--text-muted);
+            transform: translateY(-50%);
+            pointer-events: none;
+        }
+        .filter-select {
+            width: 100%;
+            height: 37px;
+            padding: 0 29px 0 11px;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            outline: none;
+            appearance: none;
+            -webkit-appearance: none;
+            background: var(--input);
+            color: var(--text-secondary);
+            font-size: 11px;
+            cursor: pointer;
+        }
+        .filter-select option { background: var(--bg-elevated); color: var(--text); }
+        .sort-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4px;
+            margin-top: 9px;
+            padding: 4px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--input);
+        }
+        .sort-btn {
+            min-height: 30px;
+            border: 0;
+            border-radius: 7px;
+            background: transparent;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-size: 11px;
+            transition: color .2s, background .2s;
+        }
+        .sort-btn.active {
+            background: var(--accent-soft);
+            box-shadow: inset 0 0 0 1px var(--line-strong);
+            color: var(--accent-bright);
+            font-weight: 650;
+        }
+
+        .pkg-list { display: grid; gap: 11px; margin-top: 12px; }
+        .pkg-card {
+            position: relative;
+            display: grid;
+            grid-template-columns: auto minmax(0, 1fr) auto;
+            align-items: center;
+            gap: 13px;
+            min-height: 112px;
+            padding: 16px;
+            border: 1px solid var(--line);
+            border-radius: 17px;
+            background: linear-gradient(135deg, rgba(255,255,255,.025), transparent 50%), var(--card);
+            box-shadow: 0 10px 28px rgba(0,0,0,.10), inset 0 1px rgba(255,255,255,.035);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            transition: transform .2s, border-color .2s, background .2s;
+        }
+        .pkg-card:hover { transform: translateY(-2px); border-color: var(--line-strong); background: var(--card-hover); }
+        .pkg-icon {
+            position: relative;
+            width: 48px;
+            height: 48px;
+            display: grid;
+            place-items: center;
+            overflow: hidden;
+            flex: 0 0 auto;
+            border: 1px solid var(--line-strong);
+            border-radius: 14px;
+            background: linear-gradient(145deg, rgba(73,145,247,.18), rgba(128,88,218,.12));
+            color: var(--accent-bright);
+            box-shadow: inset 0 1px rgba(255,255,255,.08);
+        }
+        .pkg-icon .icon { width: 23px; height: 23px; }
+        .pkg-icon img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+        .pkg-icon.large { width: 64px; height: 64px; border-radius: 18px; }
+        .pkg-icon.large .icon { width: 30px; height: 30px; }
+        .pkg-info {
+            min-width: 0;
+            display: block;
+            border: 0;
+            background: transparent;
+            text-align: left;
+            cursor: pointer;
+        }
+        .pkg-name {
+            overflow: hidden;
+            color: var(--text);
+            font-size: 14px;
+            font-weight: 700;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .pkg-desc {
+            display: -webkit-box;
+            overflow: hidden;
+            margin-top: 5px;
+            color: var(--text-secondary);
+            font-size: 11px;
+            line-height: 1.5;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+        }
+        .pkg-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 9px;
+            margin-top: 7px;
+            color: var(--text-muted);
+            font-family: "SFMono-Regular", Consolas, monospace;
+            font-size: 9px;
+            line-height: 1.4;
+        }
+        .pkg-download-btn {
+            min-width: 58px;
+            min-height: 35px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            padding: 7px 9px;
+            border: 1px solid var(--line-strong);
+            border-radius: 10px;
+            background: var(--accent-soft);
+            color: var(--accent-bright);
+            cursor: pointer;
+            font-size: 10px;
+            font-weight: 700;
+            white-space: nowrap;
+            transition: background .2s, transform .2s;
+        }
+        .pkg-download-btn:hover { background: rgba(80,146,255,.19); transform: translateY(-1px); }
+        .pkg-download-btn .icon { width: 13px; height: 13px; }
+        .empty-state { padding: 40px 20px; border: 1px dashed var(--line); border-radius: 17px; color: var(--text-muted); text-align: center; font-size: 13px; }
+        .skeleton-card { pointer-events: none; }
+        .skeleton { border-radius: 7px; background: var(--skeleton); animation: pulse 1.5s ease-in-out infinite; }
+        .skeleton-icon { width: 48px; height: 48px; border-radius: 14px; }
+        .skeleton-title { width: 42%; height: 13px; }
+        .skeleton-line { width: 76%; height: 9px; margin-top: 10px; }
+        .skeleton-line.short { width: 56%; margin-top: 8px; }
+        .skeleton-button { width: 58px; height: 35px; border-radius: 10px; }
+        @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+
+        .footer { padding: 26px 0 4px; color: var(--text-muted); text-align: center; font-size: 10px; letter-spacing: .02em; }
+
+        .toast {
+            position: fixed;
+            left: 50%;
+            bottom: max(28px, env(safe-area-inset-bottom));
+            z-index: 1200;
+            max-width: calc(100vw - 40px);
+            padding: 11px 18px;
+            border: 1px solid var(--line-strong);
+            border-radius: 12px;
+            background: var(--modal);
+            box-shadow: var(--shadow);
+            color: var(--text);
+            font-size: 12px;
+            opacity: 0;
+            pointer-events: none;
+            transform: translate(-50%, 20px);
+            transition: opacity .25s, transform .25s;
+            white-space: nowrap;
+        }
+        .toast.show { opacity: 1; transform: translate(-50%, 0); }
+        .modal-open { overflow: hidden; }
+        .modal-mask {
+            position: fixed;
+            inset: 0;
+            z-index: 1000;
+            display: none;
+            align-items: flex-end;
+            justify-content: center;
+            padding: 20px;
+            background: rgba(2, 5, 11, .72);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+        .modal-mask.show { display: flex; animation: fadeIn .2s ease; }
+        .modal {
+            width: 100%;
+            max-width: 470px;
+            max-height: 86vh;
+            overflow-y: auto;
+            padding: 21px;
+            border: 1px solid var(--line-strong);
+            border-radius: 23px;
+            background: var(--modal);
+            box-shadow: 0 30px 90px rgba(0,0,0,.45), inset 0 1px rgba(255,255,255,.06);
+            animation: slideUp .25s ease;
+        }
+        .modal-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; margin-bottom: 18px; }
+        .modal-kicker { display: block; margin-bottom: 5px; color: var(--accent); font-size: 9px; font-weight: 700; letter-spacing: .16em; }
+        .modal-title { color: var(--text); font-size: 17px; line-height: 1.4; font-weight: 700; word-break: break-word; }
+        .modal-x {
+            width: 34px;
+            height: 34px;
+            display: grid;
+            place-items: center;
+            flex: 0 0 auto;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--input);
+            color: var(--text-muted);
+            cursor: pointer;
+        }
+        .modal-x .icon { width: 16px; height: 16px; }
+        .detail-hero { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
+        .detail-hero .modal-header { flex: 1; margin: 0; }
+        .detail-section { padding: 13px 0; border-top: 1px solid var(--line); }
+        .detail-label { margin-bottom: 6px; color: var(--text-muted); font-size: 10px; font-weight: 600; letter-spacing: .04em; }
+        .detail-value { color: var(--text-secondary); font-size: 12px; line-height: 1.7; word-break: break-word; }
+        .detail-value.mono { font-family: "SFMono-Regular", Consolas, monospace; font-size: 11px; }
+        .detail-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; }
+        .dep-link { padding: 0; border: 0; background: none; color: var(--accent-bright); cursor: pointer; font: inherit; text-decoration: underline; text-underline-offset: 2px; }
+        .screenshots { display: flex; gap: 9px; overflow-x: auto; padding: 2px 0 8px; scroll-snap-type: x mandatory; }
+        .screenshots img { width: 126px; height: 214px; flex: 0 0 auto; border: 1px solid var(--line); border-radius: 13px; object-fit: cover; scroll-snap-align: start; }
+        .version-list { display: grid; gap: 8px; margin-top: 8px; }
+        .version-item {
+            width: 100%;
+            min-height: 58px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 12px 14px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--accent-soft);
+            color: var(--text);
+            text-align: left;
+            cursor: pointer;
+            transition: border-color .2s, background .2s;
+        }
+        .version-item:hover { border-color: var(--line-strong); background: rgba(80,146,255,.16); }
+        .version-num { font-size: 12px; font-weight: 650; }
+        .version-arch { margin-top: 4px; color: var(--text-muted); font-size: 10px; }
+        .version-download-icon { color: var(--accent-bright); }
+        .version-download-icon .icon { width: 17px; height: 17px; }
+        .modal-bottom-actions { display: grid; gap: 8px; margin-top: 16px; }
+        .modal-action {
+            min-height: 43px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border: 1px solid var(--line);
+            border-radius: 11px;
+            background: var(--input);
+            color: var(--text-secondary);
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 650;
+        }
+        .modal-action.accent { border-color: var(--line-strong); background: var(--accent-soft); color: var(--accent-bright); }
+        .modal-action .icon { width: 15px; height: 15px; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+
+        @media (min-width: 700px) {
+            .page-shell { max-width: 620px; padding-top: 28px; padding-bottom: 40px; }
+            .hero { padding-top: 54px; padding-bottom: 34px; }
+            .source-card { padding: 23px; }
+            .source-actions { grid-template-columns: 1.25fr 1fr; }
+            .pkg-card { padding: 18px; }
+            .modal-mask { align-items: center; }
+        }
+        @media (max-width: 390px) {
+            .page-shell { padding-left: 15px; padding-right: 15px; }
+            .hero { padding-top: 34px; }
+            .source-card { padding: 16px; }
+            .pkg-card { gap: 10px; padding: 13px; }
+            .pkg-icon { width: 43px; height: 43px; border-radius: 12px; }
+            .pkg-download-btn { min-width: 50px; padding: 7px; }
+            .pkg-download-btn .icon { display: none; }
+            .source-field code { font-size: 11px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+        }
+    </style>
+</head>
+<body>
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden">
+        <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></symbol>
+        <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1.1l2-2a5 5 0 0 0-7.1-7.1l-1.1 1.1M14 11a5 5 0 0 0-7.1-.1l-2 2A5 5 0 0 0 12 20l1.1-1.1"/></symbol>
+        <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol>
+        <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9M8 5.2l8 4.5"/></symbol>
+        <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    </svg>
+
+    <div class="page-shell">
+        <header>
+            <nav class="nav-row" aria-label="页面导航">
+                <a class="brand" href="./" aria-label="qq570749533 Repo 首页">
+                    <span class="brand-mark">W</span>
+                    <span>qq570749533</span>
+                </a>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅色主题">
+                    <svg class="icon theme-moon"><use href="#i-moon"/></svg>
+                    <svg class="icon theme-sun"><use href="#i-sun"/></svg>
+                </button>
+            </nav>
+
+            <section class="hero">
+                <div class="eyebrow"><span class="status-dot"></span>iOS JAILBREAK REPOSITORY</div>
+                <h1>qq570749533's <span>Repo</span></h1>
+                <p class="hero-subtitle">iOS 越狱插件源</p>
+                <p class="hero-description">为 Sileo 与 Irisin 提供便捷的插件获取体验</p>
+                <div class="hero-tags" aria-label="支持的平台">
+                    <span>APT</span><span>Sileo</span><span>Irisin</span>
+                </div>
+            </section>
+        </header>
+
+        <main>
+            <section class="glass-card source-card" aria-labelledby="sourceTitle">
+                <div class="card-heading">
+                    <h2 class="card-title" id="sourceTitle"><svg class="icon"><use href="#i-link"/></svg>插件源地址</h2>
+                </div>
+                <div class="source-field">
+                    <code id="repoUrl" title="https://qq570749533.github.io/QQ/">https://qq570749533.github.io/QQ/</code>
+                    <button class="copy-btn" id="copyUrlBtn" type="button"><svg class="icon"><use href="#i-copy"/></svg>复制</button>
+                </div>
+                <div class="source-actions">
+                    <a class="source-btn primary" href="sileo://source/https://qq570749533.github.io/QQ/"><svg class="icon"><use href="#i-download"/></svg>添加到 Sileo</a>
+                    <a class="source-btn secondary" href="irisin://repository/add?url=https://qq570749533.github.io/QQ/"><svg class="icon"><use href="#i-download"/></svg>添加到 Irisin</a>
+                </div>
+            </section>
+
+            <section class="packages-section" aria-labelledby="packagesTitle">
+                <div class="section-heading">
+                    <h2 class="section-title" id="packagesTitle"><svg class="icon"><use href="#i-cube"/></svg>插件包列表</h2>
+                    <span class="count-badge" id="pkgCount" aria-live="polite">共 0 个包</span>
+                </div>
+
+                <div class="glass-card controls-card">
+                    <div class="search-wrap">
+                        <svg class="icon"><use href="#i-search"/></svg>
+                        <input class="search-box" id="searchInput" type="search" placeholder="搜索插件包..." autocomplete="off" aria-label="搜索插件包">
+                    </div>
+                    <div class="filter-row">
+                        <div class="select-wrap">
+                            <select class="filter-select" id="sectionFilter" aria-label="按分类筛选"><option value="">全部分类</option></select>
+                            <svg class="icon"><use href="#i-chevron"/></svg>
+                        </div>
+                        <div class="select-wrap">
+                            <select class="filter-select" id="archFilter" aria-label="按架构筛选"><option value="">全部架构</option></select>
+                            <svg class="icon"><use href="#i-chevron"/></svg>
+                        </div>
+                    </div>
+                    <div class="sort-row" aria-label="插件排序方式">
+                        <button class="sort-btn active" type="button" data-sort="name" aria-pressed="true">按名称</button>
+                        <button class="sort-btn" type="button" data-sort="new" aria-pressed="false">按最新</button>
+                    </div>
+                </div>
+
+                <div class="pkg-list" id="pkgList" aria-live="polite">
+                    <div class="pkg-card skeleton-card"><div class="skeleton skeleton-icon"></div><div><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div><div class="skeleton skeleton-button"></div></div>
+                    <div class="pkg-card skeleton-card"><div class="skeleton skeleton-icon"></div><div><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div><div class="skeleton skeleton-button"></div></div>
+                    <div class="pkg-card skeleton-card"><div class="skeleton skeleton-icon"></div><div><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div><div class="skeleton skeleton-button"></div></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">Powered by qq570749533 · GitHub Pages</footer>
+    </div>
+
+    <div class="modal-mask" id="versionModal" aria-hidden="true">
+        <section class="modal" role="dialog" aria-modal="true" aria-labelledby="versionModalTitle">
+            <div class="modal-header">
+                <div><span class="modal-kicker">DOWNLOAD</span><h2 class="modal-title" id="versionModalTitle">选择版本下载</h2></div>
+                <button class="modal-x" type="button" data-close="versionModal" aria-label="关闭"><svg class="icon"><use href="#i-close"/></svg></button>
+            </div>
+            <div class="version-list" id="versionList"></div>
+            <div class="modal-bottom-actions"><button class="modal-action" type="button" data-close="versionModal">取消</button></div>
+        </section>
+    </div>
+
+    <div class="modal-mask" id="detailModal" aria-hidden="true">
+        <section class="modal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+            <div class="detail-hero">
+                <div id="detailIconWrap"></div>
+                <div class="modal-header">
+                    <div><span class="modal-kicker">PACKAGE DETAIL</span><h2 class="modal-title" id="detailModalTitle">包详情</h2></div>
+                </div>
+                <button class="modal-x" type="button" data-close="detailModal" aria-label="关闭"><svg class="icon"><use href="#i-close"/></svg></button>
+            </div>
+            <div id="detailContent"></div>
+            <div class="modal-bottom-actions">
+                <button class="modal-action accent" id="copyDownloadBtn" type="button"><svg class="icon"><use href="#i-copy"/></svg>复制下载链接</button>
+                <button class="modal-action" type="button" data-close="detailModal">关闭</button>
+            </div>
+        </section>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">已复制到剪贴板</div>
+
+    <script>
+        const REPO_BASE = 'https://qq570749533.github.io/QQ/';
+        let allPackages = [];
+        let currentDetailPkg = null;
+        let currentVersionPkg = null;
+        let downloadCounts = {};
+        let currentSort = 'name';
+        let pkgDates = {};
+        let toastTimer = null;
+        let lastFocusedElement = null;
+
+        const $ = (selector) => document.querySelector(selector);
+        const svgIcon = (name, extraClass = '') => `<svg class="icon ${extraClass}" aria-hidden="true"><use href="#i-${name}"/></svg>`;
+        const escapeHtml = (value) => String(value ?? '').replace(/[&<>'"]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[char]));
+
+        function syncTheme() {
+            const theme = document.documentElement.getAttribute('data-theme') || 'dark';
+            const toggle = $('#themeToggle');
+            toggle.setAttribute('aria-label', theme === 'dark' ? '切换到浅色主题' : '切换到深色主题');
+            $('meta[name="theme-color"]').setAttribute('content', theme === 'dark' ? '#070a12' : '#edf2f9');
+        }
+
+        function toggleTheme() {
+            const root = document.documentElement;
+            const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', next);
+            try { localStorage.setItem('repo-theme', next); } catch (e) {}
+            syncTheme();
+        }
+
+        function showToast(message) {
+            const toast = $('#toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+        }
+
+        async function copyText(text, successMessage) {
+            try {
+                if (navigator.clipboard && window.isSecureContext) {
+                    await navigator.clipboard.writeText(text);
+                } else {
+                    const textarea = document.createElement('textarea');
+                    textarea.value = text;
+                    textarea.style.cssText = 'position:fixed;opacity:0;pointer-events:none';
+                    document.body.appendChild(textarea);
+                    textarea.select();
+                    const copied = document.execCommand('copy');
+                    textarea.remove();
+                    if (!copied) throw new Error('Copy failed');
+                }
+                showToast(successMessage);
+            } catch (e) {
+                showToast('复制失败，请手动复制');
+            }
+        }
+
+        function formatSize(bytes) {
+            if (bytes === null || bytes === undefined || bytes === '') return '';
+            const value = parseFloat(bytes);
+            if (Number.isNaN(value)) return '';
+            if (value >= 1073741824) return (value / 1073741824).toFixed(2) + ' GB';
+            if (value >= 1048576) return (value / 1048576).toFixed(1) + ' MB';
+            if (value >= 1024) return (value / 1024).toFixed(1) + ' KB';
+            return Math.round(value) + ' B';
+        }
+
+        function formatInstalledSize(kb) {
+            if (!kb) return '';
+            const value = parseFloat(kb);
+            return Number.isNaN(value) ? '' : formatSize(value * 1024);
+        }
+
+        function compareVersions(a, b) {
+            const partsA = String(a || '').split(/[._-]/);
+            const partsB = String(b || '').split(/[._-]/);
+            const length = Math.max(partsA.length, partsB.length);
+            for (let index = 0; index < length; index++) {
+                const numberA = parseInt(partsA[index], 10) || 0;
+                const numberB = parseInt(partsB[index], 10) || 0;
+                if (numberA !== numberB) return numberB - numberA;
+            }
+            return 0;
+        }
+
+        async function loadPkgDates() {
+            try {
+                const response = await fetch('dates.json', { cache: 'no-cache' });
+                if (!response.ok) return;
+                pkgDates = (await response.json()) || {};
+            } catch (e) {
+                pkgDates = {};
+            }
+        }
+
+        function fileDate(filename) {
+            if (!filename || !pkgDates) return '';
+            const path = String(filename).replace(/^(\.\/|\/)+/, '');
+            let decoded = path;
+            try { decoded = decodeURIComponent(path); } catch (e) {}
+            return pkgDates[decoded] || pkgDates[path] || pkgDates[filename] || '';
+        }
+
+        function packageDate(pkg) {
+            let latest = '';
+            (pkg.versions || []).forEach(version => {
+                const date = fileDate(version.filename);
+                if (date && date > latest) latest = date;
+            });
+            return latest;
+        }
+
+        function parseDepends(dependsString) {
+            if (!dependsString) return [];
+            return dependsString.split(',').map(item => {
+                const match = item.trim().match(/^([a-zA-Z0-9_+.\-]+)/);
+                return match ? match[1] : null;
+            }).filter(Boolean);
+        }
+
+        function parsePackages(text) {
+            const packages = [];
+            text.replace(/\r\n/g, '\n').split('\n\n').forEach(block => {
+                if (!block.trim()) return;
+                const pkg = {};
+                let currentKey = '';
+                block.split('\n').forEach(line => {
+                    if (line.startsWith(' ') && currentKey) {
+                        pkg[currentKey] += '\n' + line.trim();
+                        return;
+                    }
+                    const separator = line.indexOf(':');
+                    if (separator === -1) return;
+                    const key = line.substring(0, separator).trim();
+                    pkg[key] = line.substring(separator + 1).trim();
+                    currentKey = key;
+                });
+                if (!pkg.Package) return;
+                const item = {
+                    name: pkg.Package,
+                    displayName: pkg.Name || pkg.Package,
+                    desc: pkg.Description || '',
+                    section: pkg.Section || '未分类',
+                    author: pkg.Author || '',
+                    icon: pkg.Icon || '',
+                    screenshots: pkg.Screenshots ? pkg.Screenshots.split('\n').map(value => value.trim()).filter(Boolean) : [],
+                    versions: []
+                };
+                const version = {};
+                if (pkg.Version) version.version = pkg.Version;
+                if (pkg.Architecture) version.arch = pkg.Architecture;
+                if (pkg.Filename) version.filename = pkg.Filename;
+                if (pkg.Depends) version.depends = pkg.Depends;
+                if (pkg.Size) version.downloadSize = pkg.Size;
+                if (pkg['Installed-Size']) version.installedSize = pkg['Installed-Size'];
+                item.versions.push(version);
+                packages.push(item);
+            });
+            return packages;
+        }
+
+        async function loadPackages() {
+            try {
+                const response = await fetch('Packages', { cache: 'no-cache' });
+                if (!response.ok) throw new Error('Failed to load Packages');
+                const rawPackages = parsePackages(await response.text());
+                const packageMap = new Map();
+                rawPackages.forEach(pkg => {
+                    if (!packageMap.has(pkg.name)) {
+                        packageMap.set(pkg.name, pkg);
+                    } else {
+                        packageMap.get(pkg.name).versions.push(...pkg.versions);
+                    }
+                });
+                allPackages = Array.from(packageMap.values());
+                allPackages.forEach(pkg => pkg.versions.sort((a, b) => compareVersions(a.version, b.version)));
+                $('#pkgCount').textContent = `共 ${allPackages.length} 个包`;
+                populateFilters();
+                applyFilters();
+                loadDownloadCounts();
+
+                const deepPackage = new URLSearchParams(location.search).get('pkg');
+                if (deepPackage && allPackages.some(pkg => pkg.name === deepPackage)) {
+                    setTimeout(() => showDetailModal(deepPackage), 200);
+                }
+            } catch (e) {
+                $('#pkgCount').textContent = '共 0 个包';
+                $('#pkgList').innerHTML = '<div class="empty-state">无法加载插件包列表，请稍后刷新重试</div>';
+            }
+        }
+
+        function populateFilters() {
+            const sections = [...new Set(allPackages.map(pkg => pkg.section))].sort((a, b) => a.localeCompare(b));
+            const architectures = [...new Set(allPackages.flatMap(pkg => pkg.versions.map(version => version.arch).filter(Boolean)))].sort();
+            const sectionSelect = $('#sectionFilter');
+            const archSelect = $('#archFilter');
+            sectionSelect.innerHTML = '<option value="">全部分类</option>';
+            archSelect.innerHTML = '<option value="">全部架构</option>';
+            sections.forEach(section => {
+                const option = document.createElement('option');
+                option.value = section;
+                option.textContent = section;
+                sectionSelect.appendChild(option);
+            });
+            architectures.forEach(architecture => {
+                const option = document.createElement('option');
+                option.value = architecture;
+                option.textContent = architecture;
+                archSelect.appendChild(option);
+            });
+        }
+
+        function setSort(sort) {
+            currentSort = sort;
+            document.querySelectorAll('.sort-btn').forEach(button => {
+                const active = button.dataset.sort === sort;
+                button.classList.toggle('active', active);
+                button.setAttribute('aria-pressed', String(active));
+            });
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const keyword = $('#searchInput').value.trim().toLowerCase();
+            const section = $('#sectionFilter').value;
+            const architecture = $('#archFilter').value;
+            let filtered = allPackages.filter(pkg => {
+                if (section && pkg.section !== section) return false;
+                if (architecture && !pkg.versions.some(version => version.arch === architecture)) return false;
+                if (!keyword) return true;
+                return [pkg.name, pkg.displayName, pkg.desc].some(value => String(value || '').toLowerCase().includes(keyword));
+            });
+            if (currentSort === 'new') {
+                filtered.sort((a, b) => {
+                    const dateA = packageDate(a);
+                    const dateB = packageDate(b);
+                    if (dateA === dateB) return a.name.localeCompare(b.name);
+                    if (!dateA) return 1;
+                    if (!dateB) return -1;
+                    return dateB.localeCompare(dateA);
+                });
+            } else {
+                filtered.sort((a, b) => a.name.localeCompare(b.name));
+            }
+            renderPackageList(filtered);
+        }
+
+        function renderIcon(pkg, large = false) {
+            const image = pkg.icon ? `<img src="${escapeHtml(pkg.icon)}" alt="" loading="lazy" onerror="this.remove()">` : '';
+            return `<div class="pkg-icon${large ? ' large' : ''}">${svgIcon('cube')}${image}</div>`;
+        }
+
+        function renderPackageList(packages) {
+            const list = $('#pkgList');
+            if (!packages.length) {
+                list.innerHTML = `<div class="empty-state">${allPackages.length ? '没有匹配的插件包' : '暂无可显示的插件包'}</div>`;
+                return;
+            }
+            list.innerHTML = packages.map(pkg => {
+                const latest = pkg.versions[0] || {};
+                const versionCount = pkg.versions.length;
+                const buttonText = versionCount > 1 ? `下载 (${versionCount})` : '下载';
+                const size = latest.downloadSize ? formatSize(latest.downloadSize) : '';
+                const count = downloadCounts[pkg.name] || 0;
+                const meta = [
+                    `v${latest.version || '?'}`,
+                    pkg.section,
+                    latest.arch || '',
+                    size,
+                    count > 0 ? `↓${count}` : ''
+                ].filter(Boolean);
+                return `
+                    <article class="pkg-card" data-package="${escapeHtml(pkg.name)}">
+                        ${renderIcon(pkg)}
+                        <button class="pkg-info" type="button" data-action="detail" aria-label="查看 ${escapeHtml(pkg.displayName)} 详情">
+                            <span class="pkg-name">${escapeHtml(pkg.displayName)}</span>
+                            ${pkg.desc ? `<span class="pkg-desc">${escapeHtml(pkg.desc)}</span>` : ''}
+                            <span class="pkg-meta">${meta.map(item => `<span>${escapeHtml(item)}</span>`).join('')}</span>
+                        </button>
+                        <button class="pkg-download-btn" type="button" data-action="download">${svgIcon('download')}${escapeHtml(buttonText)}</button>
+                    </article>`;
+            }).join('');
+        }
+
+        async function loadDownloadCounts() {
+            const packages = [...allPackages];
+            for (const pkg of packages) {
+                try {
+                    const response = await fetch(`https://api.counterapi.dev/v1/qq570749533repo/${encodeURIComponent(pkg.name)}/`, { mode: 'cors' });
+                    if (!response.ok) continue;
+                    const data = await response.json();
+                    downloadCounts[pkg.name] = data.count || 0;
+                    applyFilters();
+                } catch (e) {}
+            }
+        }
+
+        function openModal(id) {
+            document.querySelectorAll('.modal-mask.show').forEach(modal => {
+                if (modal.id !== id) closeModal(modal.id, false);
+            });
+            lastFocusedElement = document.activeElement;
+            const mask = document.getElementById(id);
+            mask.classList.add('show');
+            mask.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('modal-open');
+            requestAnimationFrame(() => mask.querySelector('button')?.focus());
+        }
+
+        function closeModal(id, restoreFocus = true) {
+            const mask = document.getElementById(id);
+            if (!mask) return;
+            mask.classList.remove('show');
+            mask.setAttribute('aria-hidden', 'true');
+            if (id === 'detailModal') history.replaceState(null, '', location.pathname);
+            if (!document.querySelector('.modal-mask.show')) {
+                document.body.classList.remove('modal-open');
+                if (restoreFocus && lastFocusedElement instanceof HTMLElement) lastFocusedElement.focus();
+            }
+        }
+
+        function versionMarkup(pkg) {
+            return pkg.versions.map((version, index) => {
+                const size = version.downloadSize ? formatSize(version.downloadSize) : '';
+                return `
+                    <button class="version-item" type="button" data-version-index="${index}">
+                        <span><span class="version-num">v${escapeHtml(version.version || '?')}${size ? ` · ${escapeHtml(size)}` : ''}</span><span class="version-arch" style="display:block">架构: ${escapeHtml(version.arch || '未知')}</span></span>
+                        <span class="version-download-icon">${svgIcon('download')}</span>
+                    </button>`;
+            }).join('');
+        }
+
+        function showVersionModal(packageName) {
+            const pkg = allPackages.find(item => item.name === packageName);
+            if (!pkg || !pkg.versions.length) {
+                showToast('暂无可下载版本');
+                return;
+            }
+            currentVersionPkg = pkg;
+            $('#versionModalTitle').textContent = `${pkg.displayName} - 选择版本`;
+            $('#versionList').innerHTML = versionMarkup(pkg);
+            openModal('versionModal');
+        }
+
+        function showDetailModal(packageName) {
+            const pkg = allPackages.find(item => item.name === packageName);
+            if (!pkg) return;
+            currentDetailPkg = pkg;
+            const latest = pkg.versions[0] || {};
+            $('#detailIconWrap').innerHTML = renderIcon(pkg, true);
+            $('#detailModalTitle').textContent = pkg.displayName;
+
+            const dependencies = parseDepends(latest.depends);
+            const dependenciesHtml = dependencies.length ? dependencies.map(dependency => {
+                if (allPackages.some(item => item.name === dependency)) {
+                    return `<button class="dep-link" type="button" data-dependency="${escapeHtml(dependency)}">${escapeHtml(dependency)}</button>`;
+                }
+                return `<span>${escapeHtml(dependency)}</span>`;
+            }).join(', ') : '无';
+
+            const screenshotsHtml = pkg.screenshots.length ? `
+                <div class="detail-section"><div class="detail-label">截图</div><div class="screenshots">${pkg.screenshots.map(url => `<img src="${escapeHtml(url)}" alt="${escapeHtml(pkg.displayName)} 截图" loading="lazy" onerror="this.remove()">`).join('')}</div></div>` : '';
+
+            $('#detailContent').innerHTML = `
+                <div class="detail-section"><div class="detail-label">包名</div><div class="detail-value mono">${escapeHtml(pkg.name)}</div></div>
+                <div class="detail-section"><div class="detail-label">描述</div><div class="detail-value">${escapeHtml(pkg.desc || '无描述')}</div></div>
+                <div class="detail-grid">
+                    <div class="detail-section"><div class="detail-label">分类</div><div class="detail-value">${escapeHtml(pkg.section)}</div></div>
+                    <div class="detail-section"><div class="detail-label">作者</div><div class="detail-value">${escapeHtml(pkg.author || '未知')}</div></div>
+                    <div class="detail-section"><div class="detail-label">下载大小</div><div class="detail-value">${escapeHtml(latest.downloadSize ? formatSize(latest.downloadSize) : '未知')}</div></div>
+                    <div class="detail-section"><div class="detail-label">安装后大小</div><div class="detail-value">${escapeHtml(latest.installedSize ? formatInstalledSize(latest.installedSize) : '未知')}</div></div>
+                </div>
+                <div class="detail-section"><div class="detail-label">依赖</div><div class="detail-value">${dependenciesHtml}</div></div>
+                ${screenshotsHtml}
+                <div class="detail-section"><div class="detail-label">版本列表 (${pkg.versions.length})</div><div class="version-list" id="detailVersionList">${versionMarkup(pkg)}</div></div>`;
+            openModal('detailModal');
+            history.replaceState(null, '', '?pkg=' + encodeURIComponent(pkg.name));
+        }
+
+        function downloadFile(filename, packageName) {
+            if (!filename) {
+                showToast('下载地址未找到');
+                return;
+            }
+            window.open(REPO_BASE + filename, '_blank', 'noopener');
+            closeModal('versionModal', false);
+            closeModal('detailModal', false);
+            document.body.classList.remove('modal-open');
+            showToast('开始下载...');
+            if (packageName) {
+                fetch(`https://api.counterapi.dev/v1/qq570749533repo/${encodeURIComponent(packageName)}/up`, { mode: 'cors' }).catch(() => {});
+            }
+        }
+
+        $('#themeToggle').addEventListener('click', toggleTheme);
+        $('#copyUrlBtn').addEventListener('click', () => copyText($('#repoUrl').textContent, '已复制到剪贴板'));
+        $('#copyDownloadBtn').addEventListener('click', () => {
+            const latest = currentDetailPkg?.versions[0];
+            if (!latest?.filename) {
+                showToast('下载地址未找到');
+                return;
+            }
+            copyText(REPO_BASE + latest.filename, '下载链接已复制');
+        });
+        $('#searchInput').addEventListener('input', applyFilters);
+        $('#sectionFilter').addEventListener('change', applyFilters);
+        $('#archFilter').addEventListener('change', applyFilters);
+        document.querySelectorAll('.sort-btn').forEach(button => button.addEventListener('click', () => setSort(button.dataset.sort)));
+
+        $('#pkgList').addEventListener('click', event => {
+            const action = event.target.closest('[data-action]');
+            if (!action) return;
+            const packageName = action.closest('[data-package]')?.dataset.package;
+            if (!packageName) return;
+            if (action.dataset.action === 'detail') showDetailModal(packageName);
+            if (action.dataset.action === 'download') showVersionModal(packageName);
+        });
+
+        $('#versionList').addEventListener('click', event => {
+            const item = event.target.closest('[data-version-index]');
+            if (!item || !currentVersionPkg) return;
+            const version = currentVersionPkg.versions[Number(item.dataset.versionIndex)];
+            if (version) downloadFile(version.filename, currentVersionPkg.name);
+        });
+
+        $('#detailContent').addEventListener('click', event => {
+            const dependency = event.target.closest('[data-dependency]');
+            if (dependency) {
+                showDetailModal(dependency.dataset.dependency);
+                return;
+            }
+            const item = event.target.closest('[data-version-index]');
+            if (item && currentDetailPkg) {
+                const version = currentDetailPkg.versions[Number(item.dataset.versionIndex)];
+                if (version) downloadFile(version.filename, currentDetailPkg.name);
+            }
+        });
+
+        document.querySelectorAll('[data-close]').forEach(button => button.addEventListener('click', () => closeModal(button.dataset.close)));
+        document.querySelectorAll('.modal-mask').forEach(mask => mask.addEventListener('click', event => {
+            if (event.target === mask) closeModal(mask.id);
+        }));
+        document.addEventListener('keydown', event => {
+            if (event.key !== 'Escape') return;
+            const visibleModals = document.querySelectorAll('.modal-mask.show');
+            if (visibleModals.length) closeModal(visibleModals[visibleModals.length - 1].id);
+        });
+
+        syncTheme();
+        (async () => {
+            await loadPkgDates();
+            await loadPackages();
+        })();
+    </script>
+</body>
+</html>
