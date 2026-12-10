@@ -1,12 +1,12 @@
-Origin: qq570749533 的源
-Label: qq570749533 的源
+Origin: 一个人的冬季
+Label: 一个人的冬季
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: qq570749533 的越狱软件源
-Support: https://qq570749533.github.io/QQ/
+Support: https://qq570749533.github.io/Wu/
 MD5Sum:
  0e5bb0f2cdbac691f6007558e24b8a25  283422 Packages
  b6b9d733e9c579b6738c6fbefc8462b3  113418 Packages.gz
