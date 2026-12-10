@@ -1,0 +1,68 @@
+{
+  "class" : "DepictionTabView",
+  "headerImage" : "https:\/\/QQ570749533.github.io\/Wu\/banner.jpg",
+  "minVersion" : "0.4",
+  "tabs" : [
+    {
+      "class" : "DepictionStackView",
+      "tabname" : "Details",
+      "views" : [
+        {
+          "class" : "DepictionHeaderView",
+          "title" : "Swapmem"
+        },
+        {
+          "class" : "DepictionSubheaderView",
+          "title" : "版本 1.1.1 · iphoneos-arm64e"
+        },
+        {
+          "class" : "DepictionMarkdownView",
+          "markdown" : "Swapmem",
+          "useSpacing" : true
+        },
+        {
+          "class" : "DepictionSeparatorView"
+        },
+        {
+          "class" : "DepictionScreenshotsView",
+          "itemCornerRadius" : 12,
+          "itemSize" : {
+            "x" : 240,
+            "y" : 135
+          },
+          "screenshots" : [
+            {
+              "accessibilityText" : "Swapmem 预览图",
+              "url" : "https:\/\/QQ570749533.github.io\/Wu\/banner.jpg"
+            }
+          ]
+        },
+        {
+          "class" : "DepictionSpacerView",
+          "spacing" : 12
+        },
+        {
+          "class" : "DepictionTableTextView",
+          "text" : "com.iyaway.swapmem",
+          "title" : "包名"
+        },
+        {
+          "class" : "DepictionTableTextView",
+          "text" : "1.1.1",
+          "title" : "版本"
+        },
+        {
+          "class" : "DepictionTableTextView",
+          "text" : "iphoneos-arm64e",
+          "title" : "架构"
+        },
+        {
+          "action" : "https:\/\/QQ570749533.github.io\/Wu\/debs\/com.iyaway.swapmem_1.1.1_iphoneos-arm64e.deb",
+          "class" : "DepictionTableButtonView",
+          "title" : "下载 deb"
+        }
+      ]
+    }
+  ],
+  "tintColor" : "#5b5bd6"
+}
