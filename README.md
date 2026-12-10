@@ -4,7 +4,7 @@
 <!-- 源图标 -->
 <img src="https://qq570749533.github.io/Wu/CydiaIcon.png" width="120" alt="qq570749533 Repo Icon" />
 
-<h1>💫 qq570749533 越狱插件源</h1>
+<h1>qq570749533 越狱插件源</h1>
 
 <!-- 动态打字 SVG -->
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1000&amp;color=4FC3F7&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;random=false&amp;lines=qq570749533's+Repo;Self-use+Tweaks+Sharing;Rootless+%C2%B7+Roothide" alt="qq570749533's Repo" />
@@ -92,6 +92,6 @@ https://qq570749533.github.io/Wu
 
 <br /><br />
 
-<b>💫 感谢添加 qq570749533 源，好用请常回来看看 💫</b>
+<b>感谢添加 qq570749533 源，好用请常回来看看</b>
 
 </div>
