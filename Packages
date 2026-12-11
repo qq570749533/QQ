@@ -3044,6 +3044,20 @@ Description: 模仿27系统状态栏（兼容 Single VPN Wi-Fi 变色）
 Name: iOS27状态栏
 Author: 半生年华&yaowell&Benja Guo
 
+Package: com.local.kbdefault
+Architecture: iphoneos-arm64e
+Version: 0.0.1-11
+Section: Tweaks
+Depends: mobilesubstrate
+Filename: debs/com.local.kbdefault_0.0.1-10_iphoneos-arm64e.deb
+Size: 5588
+MD5sum: 04fb2371c52812c7149554709aa1ed1d
+SHA1: 4dc71d5107562175885661da85c15a3e70eadc29
+SHA256: 5ea76ac2dc33f7d3d8d213e636e5ae4b53217903ffcce281699fd4e5f80de2f2
+SHA512: 4d7f6371ce428f4b886fe8eac59bc7d30015bf2a72614c4dca78df875a888ee624af18d569e42a0c087a519b6bb493edaec19974fa85ada76b5244da5d501595
+Description: 唤起键盘时第三方输入法优先（密码/安全输入框跳过）。
+Name: 第三方输入法优先
+
 Package: com.meo.awemenoads
 Architecture: iphoneos-arm64e
 Version: 1.6-3
