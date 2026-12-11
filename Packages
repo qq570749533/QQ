@@ -4459,21 +4459,20 @@ Sponsor: admin@25mao.com
 
 Package: com.test.appusagestats
 Architecture: iphoneos-arm64e
-Version: 1.1.19
+Version: 2.2.20
 Section: Tweaks
 Maintainer: Liv
-Installed-Size: 248
-Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
-Filename: debs/com.test.appusagestats_1.1.0_iphoneos-arm64e.deb
-Size: 55098
-MD5sum: efd572b1781283ebe23f134e66064f1a
-SHA1: 362fb956f67245b02a917a75df2a95b97d7fa512
-SHA256: 4af8f20f06e719bc67bb6f4a8a74dca395af06811291c10d685a8223b454ebdc
-SHA512: cc564c0a912a628a0a530089ab3aa2a291742ebf0dd52f8fbc9ffb008dcaa1a67e8bbf5148b9e8ea98ffba42ed3111b73ea8c62a260b02c78d44e7abd58ce5b7
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.test.appusagestats_2.2.20_iphoneos-arm64e.deb
+Size: 51640
+MD5sum: 7394d2026ff2f4dbc7a616cc677c4f6c
+SHA1: 463e4522c29c0289496c547710703401a1e7b31e
+SHA256: d2bab7f3324a2777beae7275472ce08ac2885cc3ffb6068f07b152ff7bff98dd
+SHA512: 322365b7dd6aa36a087a1de4a9fd82afb1c328550cd53b23047feb8e719290549964a8831df8a19983b27e0f2653dcd473f329f680dadd155cc0cceed5bfe8cb
 Description: 统计所有应用的使用时长，支持日/周/月/累计查看
 Name: 应用使用统计
-Icon: https://raw.githubusercontent.com/livyu919/app-usage-icons/main/icon.png
 Author: Liv
+Icon: https://raw.githubusercontent.com/livyu919/app-usage-icons/main/icon.png
 
 Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64e
