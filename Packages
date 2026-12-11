@@ -6340,6 +6340,24 @@ Name: Gravitation
 Author: Kritanta
 Icon: https://s1.imagehub.cc/images/2025/12/23/55751480aa1be9607a3de0115db15421.png
 
+Package: com.doimty.urlschemeguard
+Architecture: iphoneos-arm64e
+Version: 0.6.3.1
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 1740
+Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate, preferenceloader
+Filename: debs/拦截跳转_0.6.3.1.deb
+Size: 313256
+MD5sum: c6ffa788ef15cc2ea3b8e44a5c0875a7
+SHA1: 53896c0e9b6568d36d2f3d77ea624ad3623e70d2
+SHA256: ed027e5de1914da42ec40b4cc56491c5ad38cd9638033ec2dd6af95ac1a98c14
+SHA512: 6210fff834358c2135e3e30e3eeda950154dc4b0a0f4231c9b2c6bf4be3cd49d72deae408ab44e8c9755ba16326bdbb193db914233fff069cc28f7354e182c62
+Description: 规则驱动的URL方案拦截核心。全局或按调用应用程序阻止或重定向URL方案，在调用应用程序和启动服务守护进程（lsd）中强制执行。包括一个设置窗格，其中包含已安装的应用程序和URL方案发现。
+Tag: purpose::uikit, compatible::ios14
+Name: 拦截跳转
+Author: doimty
+
 Package: com.llld.fugap
 Architecture: iphoneos-arm64e
 Version: 2.2.5
