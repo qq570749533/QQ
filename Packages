@@ -5920,18 +5920,18 @@ icon: https://huayuarc.github.io/icon/iPhoneDuoIcon.png
 
 Package: iya.banana.flashlight18
 Architecture: iphoneos-arm64e
-Version: 1.0.1
+Version: 1.2.0
 Section: Tweaks
 Maintainer: Banana
-Installed-Size: 816
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Installed-Size: 1480
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 18.0)
 Filename: debs/iya.banana.flashlight18_1.0.1_iphoneos-arm64e.deb
-Size: 82200
-MD5sum: 06e4c812e97ab271c698afcec2173a50
-SHA1: 3dd2535a0178dd671387218cf2016b5fea7df661
-SHA256: 5abab06e37c109743798d51ea653aa858b9b8fcde89b46e785d0e41db93119ab
-SHA512: 9d104826a5315713912e506c0235fe9bf028e640b1186f0c9bc1367a9d935287a40d37cafe3675e271bed9f69d91ca6645de4635b6dcecdb4901034702a205db
-Description: iOS 18风格的手电筒控制，带有iOS 15、16和17的即时启用开关。
+Size: 932412
+MD5sum: c822c4db747edf944eb82be2fc3e3617
+SHA1: 374fcb49e72f1445e827269e2ca6deb9192a9008
+SHA256: 51d808d69cd7cc5df7d9da8d17e0842a00ec28e9dce2df8981fdfa2030381eb9
+SHA512: 3a17a37984a978e59aa5d9a895d66b2c3392061c5596c34dbed5f0e0498d34f933f65a85842b27a142a2ad85def66a37dd8a03bab8756ac43955f9058ac87d65
+Description: 仿iOS18风格的手电筒控制。
 Name: Flashlight18
 Author: Banana
 
