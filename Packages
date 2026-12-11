@@ -3310,6 +3310,26 @@ Name: Swiftgram Crack
 Author: Netskao
 icon: https://huayuarc.github.io/icon/huayuarc.jpg
 
+Package: com.ning.qqencryption
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Priority: optional
+Section: Tweaks
+Maintainer: Ning
+Depends: firmware (>= 15.0)
+Conflicts: com.ning.qqphotobase64
+Replaces: com.ning.qqphotobase64
+Filename: debs/com.ning.qqencryption_1.0.1_iphoneos-arm64e.deb
+Size: 60196
+MD5sum: e425e2bec53ea043ab9013066b7aa664
+SHA1: 950237d8ae5b50055aca45d6a4f9e9fa188acaaf
+SHA256: a5c550dc17c86dd5db334a77cd727ea0258a7347c48df00f646cd3b239d6c481
+SHA512: bd0d48baeeb5e86bbc4b7cff1a2a4f357b2d81d43a7c1a31565f0ff8fa478a59580915b0ca0560855ccac96137bd2839780d1f86a2bc62f20ddca2c7e24fbbba
+Description: QQ 静态照片 Base64 容器，带圆形开关与文件解码预览。Base64 不提供加密保密性。
+Name: qqEncryption
+Author: Ning
+Icon: https://ningios.github.io/debs/icons/qqencryption.png
+
 Package: com.ning.simcontrol
 Architecture: iphoneos-arm64e
 Version: 1.0.4
