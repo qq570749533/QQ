@@ -4918,43 +4918,23 @@ Name: 系统键盘圆角
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
-Package: com.wkk.keyboardcat
-Architecture: iphoneos-arm64e
-Version: 1.0-4
-Section: Tweaks
-Maintainer: wkk
-Installed-Size: 468
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.wkk.keyboardcatx_1.0-3_iphoneos-arm64e.deb
-Size: 90936
-MD5sum: e7195786018584a9c4d7579347112207
-SHA1: 91d245e32fa393ff7cc853747aa1fdcbfcb9cce5
-SHA256: ab35a849040545f3aeb084b3b5758c871a26accb28479cbcb543e8d581b42e49
-SHA512: 1aa164a628402093393f17c5fc215b2b0a8257e47aed35f7c7f388c03ff8dc389a10b064d33331541fbbf538831cd20fe8f17c6bbf62d41ac4033e7b617868fd
-Description: 系统键盘上的一只小猫，跟随你点击的按键伸出猫爪。
-Name: 键盘小猫
-Author: wkk
-Icon: https://axs66.github.io/pro/icon/keyboardcat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
-
 Package: com.wkk.keyboardcatx
 Architecture: iphoneos-arm64e
 Version: 1.0-5
 Section: Tweaks
 Maintainer: wkk
-Installed-Size: 960
+Installed-Size: 559
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Filename: debs/com.wkk.keyboardcatx_1.0-5_iphoneos-arm64e.deb
-Size: 180088
-MD5sum: b6e25ee29a8187107d6f302b66b9238d
-SHA1: db73d3b1ca06581b091b09e0c207a84e6863b80f
-SHA256: 3323aa6c32d491f9d4fb54f3d9b8ab7b7e51683228e3a7e1bd95bb2961b923bd
-SHA512: 4120b2c87ed2c8aca483a80c17c95867194ea6b930b020008ed903e171e353ac95cebb04c579077f066e75aea2c6888181233398ba7bcc2e7e129f0d3c6cd6d6
+Size: 160116
+MD5sum: aacfdd7687006efa99cd16b08da0c423
+SHA1: c10bbf060a75715b3ec413f26e076468395ea265
+SHA256: 9ec3fe4e8700d09ea75e221834edcb08b7ad014699269a424c11f833de446fca
+SHA512: 78650c5bb332b1e238f354ec03c179b721593c76d0966b245c3310b384b8351888310c1c639cfc0162a031db283d7d20ffbc7679310eadb04b87f2bd8dbc2576
 Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
 Name: 键盘小猫
 Author: wkk
-icon: https://huayuarc.github.io/icon/keyboardcatx.png
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
 Package: com.wkk.kunicondance
 Architecture: iphoneos-arm64e
