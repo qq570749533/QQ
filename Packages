@@ -5344,21 +5344,20 @@ Author: xsxs18
 
 Package: com.xx.supervolume
 Architecture: iphoneos-arm64e
-Version: 0.1.20
+Version: 0.1.23
 Section: Tweaks
 Maintainer: xx
-Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
-Filename: debs/com.xx.supervolume_0.1.20_iphoneos-arm64e.deb
-Size: 154816
-MD5sum: 3ff9344b2129a276be3735dc91067314
-SHA1: 3ad4250dc89e80484d7bd871ec836fc331bd16ae
-SHA256: 0b3031a3a2edce905c935d2d37258b88e9ca13d2391a56c575e876fcd279699a
-SHA512: a8234ea91462099fee29880b8601d2adf75c877926d4930d74989c2e9dc00a9e52420c1cbb55975918afb2665f4d08ccbef03afd023526a568008b59d469f560
+Filename: debs/com.xx.supervolume_0.1.23_iphoneos-arm64e.deb
+Size: 371292
+MD5sum: b09d688aca56e48c6e8c9fcbaaa8d77b
+SHA1: 6fa5e8ee093f6fd03b0efae5daa104177715b5ee
+SHA256: f0355e5eca0afb18f2ef39fedea13b2a4d330310f3fe5a9dc06952589f5871f6
+SHA512: a7dd5a5574d0fe321d5a9b4a1b9c13453c2b564decb39d62da5c60e93c268b8054f4a5fe92dea3d02524502b9a2a9b5e20b7ffbc19acb9adc35aa29554bf3d72
 Description: 在iOS 16.0-17.3.1上，独立的AVPlayer和AVAudioPlayer音量，可选择播放混音。
 Name: 多路音频控制
 Author: xx
-Icon: file:///var/jb/Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+Icon: file:///Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
 
 Package: com.xybp888.callassist16.dopamine.roothide
 Architecture: iphoneos-arm64e
