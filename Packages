@@ -1158,6 +1158,23 @@ Author: Chloe
 SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/Physpringboard/js.json
 Icon: https://TrollStoreX.Github.io/sileodepiction/Physpringboard/icon.png
 
+Package: com.colby.fivegahelper
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: colby
+Installed-Size: 74
+Depends: mobilesubstrate
+Filename: debs/com.colby.fivegahelper_1.0.0_iphoneos-arm64e.deb
+Size: 8888
+MD5sum: b6ebf6a440cfe712296a8d0dcf3a0fba
+SHA1: 5d9ff0922e1c90c1d682b2d0d96ad249c3ef9831
+SHA256: 9d74b07ec6589b65da53ecefcf61a5fe97c7954a6c5474217f4e6237c3f95de7
+SHA512: 3414016cdde04ce4a8499bb5b9778c4e8c92699a100366b3b84cfceb6d2bd890f1d37c41609034e1ba90076ea81a15e68281b54f775d7301a89e640306833c1b
+Description: 将状态栏 5G、5G+ 等蜂窝标识显示为 5Ga。
+Name: FiveGAStatusBar
+Author: colby
+
 Package: com.cracklock.7513
 Architecture: iphoneos-arm64e
 Version: 1.0.5
