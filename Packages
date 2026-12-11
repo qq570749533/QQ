@@ -2064,6 +2064,26 @@ Name: AppBadge 应用胶囊
 Author: developlab
 Icon: https://TrollStoreX.Github.io/sileodepiction/AppBadge/icon.png
 
+Package: com.doimty.daynightswitch
+Architecture: iphoneos-arm64e
+Version: 1.2.4
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 600
+Provides: de.finngaida.daynightswitch
+Depends: firmware (>= 14.0), mobilesubstrate
+Conflicts: de.finngaida.daynightswitch
+Replaces: de.finngaida.daynightswitch
+Filename: debs/com.doimty.daynightswitch_1.2.4_iphoneos-arm64e.deb
+Size: 153356
+MD5sum: b0d42f3b6e478059afcf65b2f2271ad7
+SHA1: 623fd1b0ac47076073ead7ab5f373ef622ae0a6c
+SHA256: c51c7fb7d1849d48fb0e80c699579a649f5c9113929edfbb1507f433e3cd983e
+SHA512: 15027afcaa0a6d481685afa02a7b72fe9cf772fcde92fe9adc5f6575f53f9bafd4ad684df295bd41b5fe63c3f3ebc4759c5987fdbf219d67515d7c5490e19513
+Description: 为您的开关添加一些风格
+Name: DayNightSwitch
+Author: doimty
+
 Package: com.doimty.fiona
 Architecture: iphoneos-arm64e
 Version: 0.4-4
