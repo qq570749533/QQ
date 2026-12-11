@@ -486,11 +486,11 @@ Maintainer: zqbb
 Installed-Size: 940
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: debs/cn.zqbb.hello.keyboardport_1.1.2_iphoneos-arm64e.deb
-Size: 422250
-MD5sum: caba3f1f5166ef257ca5d87eff24ea76
-SHA1: b7dcce880f09b6704291c498131309985dee7e1b
-SHA256: f07c3dbdf4648ad87f6dd7e0930fff7265f3c7c81645d0d05547e837b4dcb03a
-SHA512: 9a9f655c394d64b0d196903ab43d6e4236e55bea1a9d4d6b8218a9ad2aac692379cd3f243911e48fbdb9c36b0c95eb62aca65eec9d0c96cbc752a27494305662
+Size: 289484
+MD5sum: f2984274488d045b114a9a71fcb552b7
+SHA1: 92cd891cbdd362c6a589869069486cdc8497201f
+SHA256: 3ae3c872182001a9e53c941cf94885b5137d0cf765544738802f26b845ee146b
+SHA512: 5b10ef949efed685b08431afcd9f1086dcb119dfaeda0a4275643532b1c886f988cd11578b40aaa90f906644f5c3ad46ef29590d43ad28c1364b607062b46fc4
 Description: 独立下载可编辑雾凇词表，再与本机系统基础词库离线合并
 Name: HelloKeyboardPort
 Author: zqbb
