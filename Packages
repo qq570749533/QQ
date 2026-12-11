@@ -2108,15 +2108,15 @@ Architecture: iphoneos-arm64e
 Version: 0.0.3
 Section: Bootstrap
 Maintainer: dvntm
-Installed-Size: 152
+Installed-Size: 76
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: com.dvntm.oledkeyboard
 Filename: debs/com.dvntm.oledkeyboards_0.0.3_iphoneos-arm64e.deb
-Size: 9194
-MD5sum: 93e2685710e23ac6629aaed2c1d2bfb4
-SHA1: f0f50ecdfe2b325146290a63b33fed6703431b6f
-SHA256: 64b050960337d4bb8bcc1ca877660df30784f9d812bd5f403483167e20e53f4a
-SHA512: d14c5fff9caae49a94d6362856516bd3939a9d13d81a325505032ddaf16411e751610d5e479af997b76336c1145e727fd2265e9cf56db937029827fe57ce6046
+Size: 7192
+MD5sum: b75f02a623134316006ecd2116cb147a
+SHA1: 20e895b2889553ef68933a80cad0db64efea45f0
+SHA256: 0d9b8544c9ee60491698f71947e484a0e75c8f49dc56605b1fdc25132e61473c
+SHA512: 6696c7a00bbce7a6e0e9bb7091ef86231a827faf3efe5ab1610f26e401ea4c7dc98469449d72d7d4bf8dea6aca4f6421610e9f2b05a6ddb5ead772e02ad02e64
 Description: 深色模式下键盘背景显示为纯黑
 Name: OledKeyboard 深色纯黑键盘
 Author: dvntm
