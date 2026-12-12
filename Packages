@@ -4843,25 +4843,6 @@ Name: 加速App拖拽
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
-Package: com.wkk.boardswipe
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Section: Tweaks
-Maintainer: AnubisTweaks
-Installed-Size: 1036
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.wkk.boardswipe_1.0.0_iphoneos-arm64e.deb
-Size: 33014
-MD5sum: 88a92477c1e0134c7b34fc07fd380e6d
-SHA1: fe87f2ede0fefeeb01eade7d5eaf9290e718c39b
-SHA256: 75056df2dbcca2484ae7e3af71ba99b937fe5eea25d5598c836e1cb246823cbe
-SHA512: 0b468b23e863d87dabbd4a10edec41274a904c165b6953000af2ae38a4a200bc67f1651ceb2ded0590c19c29e7c210bee4aba3604ce32a0ca71942bc5802f2f1
-Description: 向下滑动以关闭键盘，向上滑动以切换键盘，已汉化。
-Name: BoardSwipe
-Author: AnubisTweaks
-Icon: https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/icons/boardswipe/icon.png
-
 Package: com.wkk.cctunneltap
 Architecture: iphoneos-arm64e
 Version: 1.0.0
