@@ -1175,6 +1175,23 @@ Description: 将状态栏 5G、5G+ 等蜂窝标识显示为 5Ga。
 Name: FiveGAStatusBar
 Author: colby
 
+Package: com.colorblack.wetypematerialglass
+Architecture: iphoneos-arm64e
+Version: 1.2.6
+Section: 输入法皮肤
+Maintainer: colorblack
+Installed-Size: 220
+Depends: mobilesubstrate
+Filename: debs/com.colorblack.wetypematerialglass_1.2.6_iphoneos-arm64e.deb
+Size: 21874
+MD5sum: 674ea93be1199f2c2cde5f78aa185ed4
+SHA1: 05d1e1ca45510bd2d0f646dfbc8b8716e444c919
+SHA256: 7afd9e3aabc2c42b44d330d6ff1a5e0df7a024929b13802790344cfc5b62228d
+SHA512: 21d7be0107982faa7694842c0ac95b93b4876c6f515caa14d5b306396378ab49dec1ba2561e59238978d8bad02bba35d198e5814e50557a9af12501fc2bd10e8
+Description: 微信输入法启用毛玻璃效果，测试输入法版本号 3.5.0。1.2.6 独立适配浅色 Dock 风格毛玻璃，同时保留 1.2.5 暗黑模式效果。QQ群：205928931
+Name: 微信输入法_毛玻璃效果 Roothide
+Author: colorblack
+
 Package: com.cracklock.7513
 Architecture: iphoneos-arm64e
 Version: 1.0.5
@@ -5377,6 +5394,24 @@ Description: Sileo悬浮底栏
 Name: sileo悬浮底栏
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.wxkeyhook
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.wkk.wxkeyhook_1.0-1_iphoneos-arm64e.deb
+Size: 3948
+MD5sum: 5de01071c7d615f751cadc4b4ac111f0
+SHA1: 072a3145e093e1d1bd2397e430f779922e310db4
+SHA256: ffb898a1e3bc7257120ef7adc6affe8e8f0aa7309558162f0e3a04a2aa81d8da
+SHA512: d1c39b6ed850972d94e16ef8529efa5c407d99b5ee3fb8c96518fdff2aa678e69e18fbfba6ee043ddfe822f5dd2f0aeb1728a1c14198588df4d6edec250e051c
+Description: 好看的微信输入法圆角（11）
+Name: 微信输入法圆角
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2026/02/01/48e983d1701766cc8c84c7edf962c359.png
 
 Package: com.wkk.yskbhook
 Architecture: iphoneos-arm64e
