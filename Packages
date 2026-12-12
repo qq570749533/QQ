@@ -1000,6 +1000,25 @@ Icon: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/icon.png
 Depiction: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/
 SileoDepiction: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/depiction.json
 
+Package: com.boardswipe
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: AnubisTweaks
+Installed-Size: 1036
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.boardswipe_1.0.0_iphoneos-arm64e.deb
+Size: 34214
+MD5sum: ed7a3ea07f966e1b41465563a88cdcd7
+SHA1: a8c245488e2c87956f78918d12760a036934bf52
+SHA256: 085d68d5ba8de4f6e2bd71a8f2e4567d9f1575969a6f209b2f808ced936f4de5
+SHA512: b0a8724ad32de37d781339e62d501e92b87516df2cd503c67f4d46c73057391ca61c61653911eed74e5bb79cb866ceddbdc42c9c187295abdd5f1bc4be44db86
+Description: 向下滑动以关闭键盘，向上滑动以切换键盘，已装第三方输入法优先，用这个版本。
+Name: BoardSwipe
+Author: AnubisTweaks
+Icon: https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/icons/boardswipe/icon.png
+
 Package: com.boweili.colorfulwidgetpatch
 Architecture: iphoneos-arm64e
 Version: 1.0.0-1
